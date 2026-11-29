@@ -5184,10 +5184,11 @@
     },
     {
         "id": 378,
+        "original_name": "Er'vonyrah: Pieśń Władającej",
         "description": "",
         "description_meta": {
             "status": "todo",
-            "source": "Parfois appelé The Sovereign's Song, ce mod ajoute plus de 40 nouvelles cinématiques et de nombreux dialogues. Une nuit, vous faites un cauchemar et vous rêvez d'un homme qui veut passer un contrat avec vous. Le lendemain, vous vous réveillez dans votre lit, un parchemin à la main... Cette histoire insolite vous mènera du donjon d'Irenicus jusqu'à ToB"
+            "source": "Ce mod ajoute plus de 40 nouvelles cinématiques et de nombreux dialogues. Une nuit, vous faites un cauchemar et vous rêvez d'un homme qui veut passer un contrat avec vous. Le lendemain, vous vous réveillez dans votre lit, un parchemin à la main... Cette histoire insolite vous mènera du donjon d'Irenicus jusqu'à ToB."
         },
         "notes": [],
         "notes_meta": {
@@ -10252,6 +10253,7 @@
     },
     {
         "id": 748,
+        "original_name": "Nowe Opowieści z Wybrzeża Mieczy",
         "description": "",
         "description_meta": {
             "status": "todo",
@@ -12193,6 +12195,7 @@
     },
     {
         "id": 889,
+        "original_name": "Szalone Remixy",
         "description": "",
         "description_meta": {
             "status": "todo",
@@ -12392,10 +12395,11 @@
     },
     {
         "id": 903,
+        "original_name": "Runiczny Pieśniarz Klingi",
         "description": "",
         "description_meta": {
             "status": "todo",
-            "source": "Runiczny Pieśniarz Klingi, de son vrai nom, ce mod installe un kit de guerrier appelé Chantelame runique, uniquement pour les guerriers elfes. Il acquiert au fil des niveaux la capacité de lancer des mots de pouvoir."
+            "source": "Ce mod installe un kit de guerrier appelé Chantelame runique, uniquement pour les guerriers elfes. Il acquiert au fil des niveaux la capacité de lancer des mots de pouvoir."
         },
         "notes": [],
         "notes_meta": {
@@ -12420,6 +12424,7 @@
     },
     {
         "id": 905,
+        "original_name": "Rycerz Światłości",
         "description": "",
         "description_meta": {
             "status": "todo",
@@ -15841,10 +15846,8 @@
         },
         "notes": [],
         "notes_meta": {
-            "status": "todo",
-            "source": [
-                "Le mod override le fichier STATS.IDS."
-            ]
+            "status": "done",
+            "source": []
         }
     },
     {
@@ -16842,6 +16845,7 @@
     },
     {
         "id": 1225,
+        "original_name": "Władca Żywiołów",
         "team": [
             "Lord Pawello"
         ],
@@ -22863,6 +22867,7 @@
     },
     {
         "id": 1667,
+        "original_name": "Lepsze Przedmioty",
         "description": "",
         "description_meta": {
             "status": "todo",
@@ -22958,6 +22963,7 @@
     },
     {
         "id": 1674,
+        "original_name": "Przywrócenie brakującej",
         "description": "",
         "description_meta": {
             "status": "todo",
@@ -24200,6 +24206,7 @@
     },
     {
         "id": 1768,
+        "original_name": "Niezwykłe Życzenie",
         "description": "",
         "description_meta": {
             "status": "todo",
@@ -26223,7 +26230,7 @@
         "description": "",
         "description_meta": {
             "status": "todo",
-            "source": "Ce script à éditer vous même, permet en jeu de changer de set d'armes (par exemple pour passer de deux armes à un arc) en appuyant sur la touche que vous aurez configuré. Il nécessite le programme [Autokey](https://www.autohotkey.com/) pour fonctionner."
+            "source": "Ce script à éditer vous même, permet en jeu de changer de set d'armes (par exemple pour passer de deux armes à un arc) en appuyant sur la touche que vous aurez configuré."
         },
         "notes": [],
         "notes_meta": {

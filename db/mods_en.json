@@ -5339,10 +5339,10 @@
     },
     {
         "id": 378,
-        "description": "Sometimes called The Sovereign's Song, this mod adds more than 40 new cinematics and dialogs. One night, you have a nightmare and dream of a man who wants to make a deal with you. The next morning, you wake up in bed with a parchment in your hand... This unusual story will take you from the dungeon of Irenicus to ToB.",
+        "description": "This mod adds more than 40 new cinematics and dialogs. One night, you have a nightmare and dream of a man who wants to make a deal with you. The next morning, you wake up in bed with a parchment in your hand... This unusual story will take you from the dungeon of Irenicus to ToB.",
         "description_meta": {
             "status": "needs_review",
-            "source": "Parfois appelé The Sovereign's Song, ce mod ajoute plus de 40 nouvelles cinématiques et de nombreux dialogues. Une nuit, vous faites un cauchemar et vous rêvez d'un homme qui veut passer un contrat avec vous. Le lendemain, vous vous réveillez dans votre lit, un parchemin à la main... Cette histoire insolite vous mènera du donjon d'Irenicus jusqu'à ToB"
+            "source": "Ce mod ajoute plus de 40 nouvelles cinématiques et de nombreux dialogues. Une nuit, vous faites un cauchemar et vous rêvez d'un homme qui veut passer un contrat avec vous. Le lendemain, vous vous réveillez dans votre lit, un parchemin à la main... Cette histoire insolite vous mènera du donjon d'Irenicus jusqu'à ToB."
         },
         "notes": [
             "Please note: this mod is not compatible with [[1141]]'s `Cinematics and Dreams from Chapters 1 and 2 Accelerated` component due to its extensive use of cinematics."
@@ -12766,7 +12766,7 @@
         "description": "This mod installs the Chantelame runic kit, only for elven fighters. It gives them the power of magic words.",
         "description_meta": {
             "status": "needs_review",
-            "source": "Runiczny Pieśniarz Klingi, de son vrai nom, ce mod installe un kit de guerrier appelé Chantelame runique, uniquement pour les guerriers elfes. Il acquiert au fil des niveaux la capacité de lancer des mots de pouvoir."
+            "source": "Ce mod installe un kit de guerrier appelé Chantelame runique, uniquement pour les guerriers elfes. Il acquiert au fil des niveaux la capacité de lancer des mots de pouvoir."
         },
         "notes": [
             "Choose the github link for the French EE-compatible version."
@@ -16254,14 +16254,10 @@
             "status": "needs_review",
             "source": "Ce mod organise des combats d'arène contre de puissantes créatures extra planaires. Le but est simple : vaincre ou mourir ! Le combat contre le grand maître est le seul qui peut vous rapporter des objets.|Quelques puissants objets sont également en vente."
         },
-        "notes": [
-            "This mod overrides the STATS.ids file."
-        ],
+        "notes": [],
         "notes_meta": {
-            "status": "needs_review",
-            "source": [
-                "Le mod override le fichier STATS.IDS."
-            ]
+            "status": "done",
+            "source": []
         }
     },
     {
@@ -17269,7 +17265,7 @@
     },
     {
         "id": 1225,
-        "description": "This mod adds a Druid profile, the Master of the Elements.",
+        "description": "This mod adds a Druid kit, the Elemental Master.",
         "description_meta": {
             "status": "needs_review",
             "source": "Ce mod ajoute un profil de druide, le Maître des éléments."
@@ -26021,7 +26017,7 @@
     },
     {
         "id": 1857,
-        "description": "This mini-mod lets you convert the holy sword Carsomyr into either a bastard sword or a two-handed sword.",
+        "description": "This mini-mod lets you convert the holy sword Pale Justice into either a bastard sword or a two-handed sword.",
         "description_meta": {
             "status": "needs_review",
             "source": "Ce mini-mod propose de choisir une converson de l'épée sainte Pâle Justicière en épée bâtarde ou en épée à deux mains."
@@ -26856,10 +26852,10 @@
     },
     {
         "id": 1920,
-        "description": "This script, which you can edit yourself, allows you to change weapon sets in-game (for example, to switch from two weapons to a bow) by pressing the key you have configured. It requires the [Autokey](https://www.autohotkey.com/) programme to function.",
+        "description": "This script, which you can edit yourself, allows you to change weapon sets in-game (for example, to switch from two weapons to a bow) by pressing the key you have configured.",
         "description_meta": {
             "status": "needs_review",
-            "source": "Ce script à éditer vous même, permet en jeu de changer de set d'armes (par exemple pour passer de deux armes à un arc) en appuyant sur la touche que vous aurez configuré. Il nécessite le programme [Autokey](https://www.autohotkey.com/) pour fonctionner."
+            "source": "Ce script à éditer vous même, permet en jeu de changer de set d'armes (par exemple pour passer de deux armes à un arc) en appuyant sur la touche que vous aurez configuré."
         },
         "notes": [],
         "notes_meta": {
