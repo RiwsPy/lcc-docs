@@ -174,7 +174,7 @@ class TestMod:
         name_value = "Toto"
         local_name_value = "Original Toto"
         mod = create_mod_instance(name=name_value, local_name=local_name_value)
-        expected_value = f"{local_name_value} ({name_value})"
+        expected_value = f"{name_value} ({local_name_value})"
 
         assert mod.full_name == expected_value
 
