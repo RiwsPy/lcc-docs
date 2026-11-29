@@ -90,7 +90,7 @@ class Mod:
     @property
     def full_name(self) -> str:
         if self.original_name and self.original_name != self.name:
-            return f"{self.original_name} ({self.name})"
+            return f"{self.name} ({self.original_name})"
         return self.name
 
     @property
