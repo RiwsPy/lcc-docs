@@ -8,6 +8,7 @@ from settings import TranslationStateEnum
 mod_kwargs = {
     "id": 1,
     "name": "mod name",
+    "original_name": "original mod name",
     "categories": [],
     "urls": ["https://toto.com"],
     "description": "description",
@@ -168,5 +169,27 @@ class TestMod:
         expected_value = "ToB"
 
         assert mod.get_internal_link(source_value) == expected_value
+
+    def test_full_name(self, mod):
+        name_value = "Toto"
+        original_name_value = "Original Toto"
+        mod = create_mod_instance(name=name_value, original_name=original_name_value)
+        expected_value = f"{original_name_value} ({name_value})"
+
+        assert mod.full_name == expected_value
+
+    def test_full_name_without_original_name(self, mod):
+        name_value = "Toto"
+        mod = create_mod_instance(name=name_value, original_name="")
+        expected_value = name_value
+
+        assert mod.full_name == expected_value
+
+    def test_full_name_duplicate(self, mod):
+        name_value = "Toto"
+        mod = create_mod_instance(name=name_value, original_name=name_value)
+        expected_value = name_value
+
+        assert mod.full_name == expected_value
 
     # TODO: others

@@ -88,6 +88,12 @@ class Mod:
     notes_extra: list[str] | None = None
 
     @property
+    def full_name(self) -> str:
+        if self.original_name and self.original_name != self.name:
+            return f"{self.original_name} ({self.name})"
+        return self.name
+
+    @property
     def translation_state_auto(self) -> TranslationStateEnum:
         if self.translation_state == TranslationStateEnum.AUTO:
             if not self.languages:
