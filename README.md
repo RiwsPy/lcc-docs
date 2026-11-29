@@ -104,7 +104,7 @@ Outil en ligne pour valider le format de votre json : https://jsonformatter.curi
 
 ### Détails
 `id`: identifiant unique du mod\
-`name` : nom du mod\
+`name` : nom du mod (si possible, en anglais)\
 `description` : description du mod\
 `urls` : liste de lien, généralement lien de téléchargement ou/et lien du forum le présentant\
 `categories`: liste des catégories dans lesquelles le mod est placé. Valeurs possibles :
@@ -172,9 +172,10 @@ Outil en ligne pour valider le format de votre json : https://jsonformatter.curi
 `last_update` : date connue de la dernière mise à jour du mod, champ automatique, format `YYYY-MM-DD`
 
 `tp2` : nom du fichier tp2 du mod. Valeurs possibles :
- - `"nom du tp2"` : le vrai nom du tp2 (sans le setup-)
+ - `"nom du tp2"` : le vrai nom du tp2 (sans le `setup-`)
  - `"n/a"` : non concerné (notamment pour les utilitaires)
  - `"non-weidu"` : pas de fichier tp2 car non-WeiDU
 
 `embedded_in` : `id` du mod qui a absorbé celui-ci
+
 `original_name` : nom dans la langue d'origine du mod
