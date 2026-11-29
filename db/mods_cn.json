@@ -28058,9 +28058,9 @@
     {
         "id": 1987,
         "original_name": "QC宗派集合",
-        "description": "这个模组添加了受《魔兽世界》和《英雄联盟》启发的新强力宗派：战争领主（战士）、白银之手圣骑士（圣武士）、自然之心（萨满）和暗夜猎手（游荡者）。",
+        "description": "这个 mod 添加了受《魔兽世界》和《英雄联盟》启发的新强力套件：战争领主（战士）、银手圣骑士（圣骑士）、自然之心（萨满）和暗夜猎手（盗贼）。它们提供截然不同的玩法：姿态战士、使用印记和光环的圣骑士、弩手以及变形德鲁伊。每个套件都有自己的机制和高阶能力。这些套件有意比原版职业更强大，主要面向使用了提高难度 mod 的游戏。",
         "description_meta": {
-            "status": "needs_review",
+            "status": "done",
             "source": "Ce mod ajoute de nouveaux kits puissants inspirés de Wolrd of Warcraft et League of Legends : Seigneur de guerre (Guerrier), Paladin de la Main d'argent (Paladin), de Cœur de la nature (Shaman) et Chasseur nocturne (Voleur). Ils proposent des styles de jeu très différents : guerrier à postures, paladin utilisant sceaux et auras, tireur à l'arbalète et druide métamorphe. Chacun possède ses propres mécaniques et capacités de haut niveau. Volontairement plus puissants que les classes originales, ces kits sont surtout destinés aux parties utilisant des mods qui augmentent la difficulté."
         },
         "notes": [],
@@ -31420,9 +31420,9 @@
     {
         "id": 2235,
         "original_name": "洪荒巫祝",
-        "description": "",
+        "description": "一个专精于队伍支援、灵感来自中国古代神话的萨满职业套件。它通过该套件特有的法术和舞蹈来引导自然、祖先之灵和原初神祇，在人数众多的队伍中尤其有效。作为代价，它放弃萨满的一些惯常能力，尤其是通过舞蹈召唤精魂，并且只能使用相对轻便的装备。",
         "description_meta": {
-            "status": "todo",
+            "status": "done",
             "source": "Kit de chaman spécialisé dans le soutien du groupe et inspiré des anciens mythes chinois. Il canalise la nature, les esprits ancestraux et les divinités primordiales grâce à des sorts et des danses propres au kit, particulièrement efficaces au sein d'une équipe nombreuse. En contrepartie, il renonce à certaines capacités habituelles du chaman, notamment l'invocation d'esprits par la danse, et doit se contenter d'un équipement relativement léger."
         },
         "notes": [],
@@ -31434,9 +31434,9 @@
     {
         "id": 2236,
         "original_name": "法术大师",
-        "description": "",
+        "description": "一个专精于超魔法的法师职业套件，灵感来自 D&D 的大法师以及《Pathfinder: Wrath of the Righteous》中的 Spell Master。它侧重于法术操控与魔法多面性，尤其是在与其他施法者并肩作战时。作为交换，它有严重的身体弱点，并且不能正常接受神术治疗。1.04 版本还重做了它的高阶能力，其中一些现在需要牺牲一部分魔法力量。",
         "description_meta": {
-            "status": "todo",
+            "status": "done",
             "source": "Kit de mage spécialisé dans la métamagie, inspiré de l'archimage de D&D et du Spell Master de Pathfinder: Wrath of the Righteous. Il privilégie la manipulation des sorts et la polyvalence magique, notamment lorsqu'il combat aux côtés d'autres lanceurs de sorts. En échange, il souffre de graves faiblesses physiques et ne peut pas recevoir normalement les soins divins. La version 1.04 remanie également ses capacités de haut niveau, dont certaines exigent désormais de sacrifier une partie de sa puissance magique."
         },
         "notes": [],
@@ -31448,14 +31448,16 @@
     {
         "id": 2237,
         "original_name": "法师杀手强化",
-        "description": "",
+        "description": "法师杀手的增强，强化其干扰敌方施法者的能力，但不会将其变成一个新职业。他的存在会妨碍短距离内的施法，而他的高阶能力会提高其对驱散魔法的抗性，并使其能够暂时中和整个区域内的魔法。一个可选组件还会放宽装备限制。该补丁仅适用于增强版（Enhanced Editions），可以在同一套件的其他修改之后安装。",
         "description_meta": {
-            "status": "todo",
+            "status": "done",
             "source": "Amélioration du Tueur de magicien qui renforce sa capacité à perturber les lanceurs de sorts ennemis sans en faire une nouvelle classe. Sa présence gêne les incantations à courte portée, tandis que ses capacités de haut niveau améliorent sa résistance aux dissipations et lui permettent de neutraliser temporairement la magie dans une zone entière. Un composant optionnel assouplit aussi les restrictions d'équipement. Réservé aux Enhanced Editions, ce patch peut être installé après d'autres modifications du même kit."
         },
-        "notes": [],
+        "notes": [
+			"下载需要通过要求提供手机号的CAPTCHA验证。"
+		],
         "notes_meta": {
-            "status": "todo",
+            "status": "done",
             "source": [
                 "Téléchargement soumis à un CAPTCHA nécessitant un téléphone."
             ]
@@ -31463,9 +31465,9 @@
     },
     {
         "id": 2238,
-        "description": "",
+        "description": "一个古老的BG2韩文mod，添加受《暗黑破坏神》启发的物品，并大幅提高战斗难度。原本还计划加入来自《暗黑破坏神 II》的怪物动画。",
         "description_meta": {
-            "status": "todo",
+            "status": "done",
             "source": "Ancien mod coréen pour BG2 qui ajoute des objets inspirés de Diablo et augmente considérablement la difficulté des combats. L'ajout d'animations de monstres provenant de Diablo II était également prévu."
         },
         "notes": [],
