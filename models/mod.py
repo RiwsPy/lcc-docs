@@ -80,7 +80,7 @@ class Mod:
     last_update: DateFormat
     tp2: str
     compatibilities: dict[Literal["requires", "conflicts"], list[int | str]]
-    original_name: str | None = None
+    local_name: str | None = None
     embedded_in: PositiveInt | None = None
     description_meta: dict | None = None
     notes_meta: dict | None = None
@@ -89,8 +89,8 @@ class Mod:
 
     @property
     def full_name(self) -> str:
-        if self.original_name and self.original_name != self.name:
-            return f"{self.name} ({self.original_name})"
+        if self.local_name and self.local_name != self.name:
+            return f"{self.name} ({self.local_name})"
         return self.name
 
     @property
