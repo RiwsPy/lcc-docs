@@ -57,9 +57,9 @@ def main(**kwargs):
         with LANGUAGE_CONFIG.switch_language(language):
             mods = ModManager.get_mod_list(language)
 
-            mods.sort(key=lambda x: x.name.lower())
+            mods.sort(key=lambda x: x.full_name.lower())
 
-            mod_id_to_name = {mod.id: mod.name for mod in mods}
+            mod_id_to_name = {mod.id: mod.full_name for mod in mods}
 
             categories_mod = {cat: list() for cat in CategoryEnum}
             for mod in mods:
@@ -87,7 +87,7 @@ def main(**kwargs):
 
     with LANGUAGE_CONFIG.switch_language("en"):
         mods = ModManager.get_mod_list("en")
-        mod_id_to_name = {mod.id: mod.name for mod in mods}
+        mod_id_to_name = {mod.id: mod.full_name for mod in mods}
 
         for mod in mods:
             authors |= set(mod.authors)
