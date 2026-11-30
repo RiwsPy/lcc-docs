@@ -25423,9 +25423,9 @@
     },
     {
         "id": 1791,
-        "description": "这是两个模组（[[1420]] 和 [[1406]]）的融合。此模组还提供了对法师杀手宗派的改进，增加了一个被动能力和新的高级能力（HLA）；极大地提升了图腾德鲁伊的智力及其盟友动物的能力；最后是龙脉术士，增加了转世能力。",
+        "description": "这个模组融合了多个宗派模组，例如[[1420]]、[[1406]]、[[2225]]和[[2237]]。它还提供了以下改进：法师杀手宗派获得一项被动能力和新的高阶职业能力（HLA）；图腾德鲁伊大幅提升智力以及动物盟友的能力；最后，龙脉术士获得一项转生（réincarnation）能力。",
         "description_meta": {
-            "status": "needs_review",
+            "status": "done",
             "source": "Fusion de plusieurs mods de kit comme [[1420]], [[1406]], [[2225]] et [[2237]]. Ce mod propose également une amélioration du kit de Tueur de magicien avec une capacité passive et de nouvelles HLA, du Druide totémique qui améliore grandement l'intelligence et les capacités des animaux alliés et enfin du Disciple du dragon avec une capacité de réincarnation."
         },
         "notes": [],
@@ -25512,7 +25512,7 @@
         "team": [
             "Scarecrow"
         ],
-        "description": "阿尔卡尼斯（Arkanis）——油脂城堡（Château-Suif）小队成员、矮人守卫——在官方DLC《龙矛围攻》（Siege of Dragonspear）中作为潜在同伴回归。他已获晋升，如今是一名圣武士。该角色拥有友好对话、插话、玩笑，以及与非邪恶角色发展恋爱线的可能（性别和属性都不重要，但在友谊路线中你必须至少两次向他示意或给出暗示，他才会注意到你的兴趣）。你一离开博德之门，他就可以加入队伍。|力量18/53，敏捷12，体质19，智力15，智慧14，魅力11。",
+        "description": "阿坎尼斯（Arkanis）——油脂城堡（Château-Suif）小队成员、矮人守卫——在官方DLC《龙矛围攻》（Siege of Dragonspear）中作为潜在同伴回归。他已获晋升，如今是一名圣武士。该角色拥有友好对话、插话、玩笑，以及与非邪恶角色发展恋爱线的可能（性别和属性都不重要，但在友谊路线中你必须至少两次向他示意或给出暗示，他才会注意到你的兴趣）。你一离开博德之门，他就可以加入队伍。|力量18/53，敏捷12，体质19，智力15，智慧14，魅力11。",
         "description_meta": {
             "status": "done",
             "source": "Arkanis, membre de l'équipe Château-Suif et Watcher nain, revient en tant que compagnon potentiel dans le DLC officiel Siege of Dragonspear. Il a été promu et est désormais paladin. Le personnage est doté de dialogues amicaux, d'interjections, de plaisanteries et d'une possible romance avec des personnages non maléfiques (le sexe et les statistiques n'ont pas d'importance, mais vous devez lui faire signe ou lui donner des indices au moins deux fois pendant le parcours amical pour qu'il remarque votre intérêt). Il peut rejoindre le groupe dès que vous quittez Baldur's Gate.|FOR 18/53, DEX 12, CON 19, INT 15, SAG 14, CHA 11."
@@ -25525,7 +25525,7 @@
     },
     {
         "id": 1798,
-        "description": "亚多士·克朗（Eldoth Kron）在官方DLC《龙矛围攻》（Siege of Dragonspear）中回归了。他依旧那么邪恶，但既然他再也无法操纵史姬·银盾（Skie Silvershield，如今只能在偶遇时骚扰她一下），他应该就有足够时间来烦你了。他仍然是一名邪恶吟游诗人，现在可以在“精灵之歌”旅店（taverne du Chant de l'elfe）的酒窖中招募。|该角色附带一个小任务、若干对话、插话，以及与其他同伴的一些玩笑。|力量16，敏捷12，体质15，智力13，智慧10，魅力16。",
+        "description": "亚多士·克龙（Eldoth Kron）在官方DLC《龙矛围攻》（Siege of Dragonspear）中回归了。他依旧那么邪恶，但既然他再也无法操纵史姬·银盾（Skie Silvershield，如今只能在偶遇时骚扰她一下），他应该就有足够时间来烦你了。他仍然是一名邪恶吟游诗人，现在可以在“精灵之歌”旅店（taverne du Chant de l'elfe）的酒窖中招募。|该角色附带一个小任务、若干对话、插话，以及与其他同伴的一些玩笑。|力量16，敏捷12，体质15，智力13，智慧10，魅力16。",
         "description_meta": {
             "status": "done",
             "source": "Eldoth Kron est de retour dans le DLC officiel Siege of Dragonspear. Il est toujours aussi méchant, mais comme il ne peut plus manipuler Skie Silvershield (il ne peut plus que l'importuner de temps en temps, lorsqu'ils se croisent), il devrait avoir suffisamment de temps pour vous taper sur les nerfs à la place. C'est toujours un barde maléfique qui peut désormais être recruté à la taverne du Chant de l'elfe, dans la cave à vin.|Le personnage est accompagné d'une petite quête, de quelques dialogues, d'interjections et de quelques plaisanteries avec d'autres compagnons.|FOR 16, DEX 12, CON 15, INT 13, SAG 10, CHA 16."
@@ -25629,10 +25629,10 @@
     },
     {
         "id": 1806,
-        "description": "这个模组完全专注于与NPC克拉拉相关的内容，让您在与赫克塞特对决时拯救她。这是对[[1286]]的一次针对性重制，删除了原模组中所有与克拉拉无关的元素。",
+        "description": "这个模组将克拉拉转变为一个有完整刻画的NPC，允许你在克拉拉按剧情死亡后转而攻击赫克萨特、杀死她并复活克拉拉。它还通过新的互动扩展了阿诺门的黑暗面路线。",
         "description_meta": {
             "status": "done",
-            "source": "Ce mod se concentre exclusivement sur le contenu lié au PNJ Clara, vous permettant de la sauver face à Hexxat. Il s'agit d'une refonte ciblée de [[1286]], supprimant tous les éléments non liés à Clara du mod original."
+            "source": "Ce mod fait de Clara un PNJ à part entière, en vous permettant de vous retourner contre Hexxat après la mort scénarisée de Clara, de la tuer et de ramener Clara à la vie. Il enrichit également la voie du côté obscur d’Anomen avec de nouvelles interactions."
         },
         "notes": [],
         "notes_meta": {
