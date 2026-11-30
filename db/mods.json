@@ -22135,7 +22135,7 @@
     },
     {
         "id": 622,
-        "name": "Le champion de Bhaal",
+        "name": "Bhaal's champion",
         "description": "Ce mod fait partie d'un projet plus important : `Le protecteur de Baldur`, en cours de réalisation, qui est une suite de BG1 après la mort de Sarevok. L'aventure commence à l'auberge du Heaume et de la cape où vous pourrez recruter vos fidèles compagnons de BG1 (3 nouveaux PNJ sont proposés). Vous rechercherez une sortie dans un donjon entouré de mystères liés à votre père, Bhaal. Le mod contient 16 nouvelles cartes pour environ 10 heures de jeu.",
         "urls": [
             "https://www.baldursgateworld.fr/viewtopic.php?t=32721",
@@ -22428,9 +22428,7 @@
             "Erzsébet Butler"
         ],
         "team": [],
-        "notes": [
-            "Attention, ce mod est réputé bogué. Installez-le à vos risques et périls."
-        ],
+        "notes": [],
         "translation_state": "auto",
         "safe": 1,
         "languages": [
@@ -24160,7 +24158,7 @@
     },
     {
         "id": 682,
-        "name": "Menace sur le Royaume de Diamant Éternel",
+        "name": "Threat to the Kingdom of Eternal Diamond",
         "description": "Vous avez tous adoré Excalibur, mais vous êtes-vous jamais demandé pourquoi les seules femmes présentes y sont nuisibles ? Guenièvre l'adultère, Morgane la méchante... Pourquoi les Ordres de Paladins ne comportent-ils que des hommes ? Et si tout ceci n'était qu'une fable racontée par les hommes pour dissimuler la vérité ?|Ce mod tente de rétablir la vérité, du moins SA VÉRITÉ... L'aventure se situe dans une autre dimension, dans le Royaume de Diamant Éternel, dirigé par une famille de paladins que tente de renverser une paladine renégate. Cette dernière a passé un pacte plutôt spécial avec des \"forces\" pour le moins particulières... La richesse du Royaume provient de ses mines et sa puissance de la protection que lui a toujours accordée Diamantor, le (\"Demi-\" ?) Dieu Dragon d'Argent. Il s'agira ici de combattre - entre autres - des Dragons et de leur redonner toute leur place et bon nombre de leurs pouvoirs de destruction...",
         "urls": [
             "https://www.baldursgateworld.fr/viewforum.php?f=635",
@@ -24190,7 +24188,15 @@
             "unreleased"
         ],
         "last_update": "2021-02-06",
-        "compatibilities": {},
+        "compatibilities": {
+            "requires": [
+                "ToB version 26498",
+                548
+            ],
+            "conflicts": [
+                608
+            ]
+        },
         "tp2": ""
     },
     {
@@ -62769,7 +62775,7 @@
     {
         "id": 1791,
         "name": "Minor Kit Improvement",
-        "description": "Fusion de deux mods de kit comme [[1420]] et [[1406]]. Ce mod propose également une amélioration du kit de Tueur de magicien avec une capacité passive et de nouvelles HLA, du Druide totémique qui améliore grandement l'intelligence et les capacités des animaux alliés et enfin du Disciple du dragon avec une capacité de réincarnation.",
+        "description": "Fusion de plusieurs mods de kit comme [[1420]], [[1406]], [[2225]] et [[2237]]. Ce mod propose également une amélioration du kit de Tueur de magicien avec une capacité passive et de nouvelles HLA, du Druide totémique qui améliore grandement l'intelligence et les capacités des animaux alliés et enfin du Disciple du dragon avec une capacité de réincarnation.",
         "urls": [
             "https://www.gibberlings3.net/forums/topic/39918-minor-kit-improvement/",
             "https://github.com/shohysie/Minor_Kit_Improvement/"
@@ -69216,7 +69222,7 @@
         "description": "Les poètes celtiques ont renoncé à la compétence de vol à la tire, si courante chez les bardes. Ils ne peuvent lancer qu'un nombre limité de sorts, mais leur musique et leurs chants sont empreints de magie : ils peuvent inspirer leurs compagnons, envoûter leur public ou contrer les sorts lancés par la voix.",
         "urls": [
             "https://trow.cc/board/showtopic=36984",
-			"https://github.com/robvoid/Celtic_Bard"
+            "https://github.com/robvoid/Celtic_Bard"
         ],
         "categories": [
             "Kit"
@@ -69228,7 +69234,7 @@
         ],
         "authors": [
             "c4_angel",
-			"spark_gs_gs"
+            "spark_gs_gs"
         ],
         "team": [],
         "notes": [],
@@ -69249,8 +69255,8 @@
         "name": "Weapon Style Rebalance",
         "description": "Ce mod rééquilibre les quatres styles de combat (à une main, deux mains, avec bouclier, deux armes) des personnages.",
         "urls": [
-			"https://trow.cc/board/showtopic=30191",
-			"https://github.com/Sebastian-c4/Weapon_Style_Rebalance/",
+            "https://trow.cc/board/showtopic=30191",
+            "https://github.com/Sebastian-c4/Weapon_Style_Rebalance/",
             "https://github.com/trow/Weapon_Style_Rebalance"
         ],
         "categories": [
@@ -69299,7 +69305,7 @@
         ],
         "authors": [
             "c4_angel",
-			"spark_gs_gs"
+            "spark_gs_gs"
         ],
         "team": [],
         "notes": [
@@ -76926,7 +76932,7 @@
         "description": "Kit de voleur pratiquant les arts taoïstes, capable d'utiliser de nombreux « taos », des pouvoirs surnaturels plus lents à lancer que les sorts classiques, mais plus puissants. Il dispose de techniques de combat, de soins, de transformations et peut même fabriquer des élixirs. Il gagne des bonus à la CA, au TAC0 et aux jets de sauvegarde tous les quatre niveaux, mais l'utilisation de ses pouvoirs entraîne des pénalités temporaires à l'incantation, à la fatigue et aux jets de sauvegarde.",
         "urls": [
             "https://trow.cc/board/index.php?showtopic=49741",
-			"https://github.com/trow/XiuDao"
+            "https://github.com/trow/XiuDao"
         ],
         "categories": [
             "Kit"
@@ -76959,7 +76965,7 @@
         "description": "Kit de druide capable de lancer spontanément des sorts de magie naturelle, avec un répertoire enrichi de sorts offensifs, de contrôle et de soutien. Il peut se transformer en loup-garou, en dryade ou en différents élémentaires, puis acquérir leurs pouvoirs sans changer de forme. Ses capacités progressent tous les cinq niveaux et ses pouvoirs de haut niveau lui accordent de nombreuses immunités, mais il ne peut ni se jumeler ni se multiclasser.",
         "urls": [
             "https://trow.cc/board/index.php?showtopic=49741",
-			"https://github.com/trow/NatureWizard"
+            "https://github.com/trow/NatureWizard"
         ],
         "categories": [
             "Kit"
@@ -76993,7 +76999,7 @@
         "urls": [
             "https://trow.cc/board/index.php?showtopic=49741",
             "https://trow.cc/board/index.php?showtopic=50172",
-			"https://github.com/trow/ArcaneCaster"
+            "https://github.com/trow/ArcaneCaster"
         ],
         "categories": [
             "Kit"
@@ -77026,7 +77032,7 @@
         "description": "Kit utilisant un chant qui améliore la chance, la vision et accorde diverses immunités au fil des niveaux. Il dispose de techniques de combat surnaturelles mêlant téléportation, attaques puissantes et protections temporaires. À haut niveau, il peut entrer en résonance avec différents plans pour obtenir des résistances, des emplacements de sorts supplémentaires et de nouvelles capacités magiques. Aucune restriction particulière.",
         "urls": [
             "https://trow.cc/board/index.php?showtopic=49741",
-			"https://github.com/trow/Voyagers"
+            "https://github.com/trow/Voyagers"
         ],
         "categories": [
             "Kit"
@@ -77059,7 +77065,7 @@
         "description": "Kit de voleur inspiré de Dota, spécialisé dans la mobilité, l'esquive et les dégâts explosifs. Il peut se téléporter sur ses ennemis, lancer des dagues magiques, devenir invisible et infliger des dégâts considérables grâce à ses coups critiques. Il gagne des bonus à la CA, au TAC0 et aux dégâts tous les cinq niveaux, mais perd les multiplicateurs d'attaque sournoise et l'accès aux pièges avant les capacités de haut niveau.",
         "urls": [
             "https://trow.cc/board/index.php?showtopic=49741",
-			"https://github.com/trow/PhantomAssassin"
+            "https://github.com/trow/PhantomAssassin"
         ],
         "categories": [
             "Kit"
@@ -77092,7 +77098,7 @@
         "description": "Kit de soutien conçu pour le multiclassage, capable de lancer spontanément les sorts de prêtre et certains sorts de druide. Spécialisé dans les soins de groupe, il peut canaliser l'énergie positive pour soigner plusieurs alliés et lancer de nombreuses protections en une seule incantation. Il gagne des bonus aux résistances, aux jets de sauvegarde et à la vitesse d'incantation, ainsi que des immunités aux maladies et aux poisons.",
         "urls": [
             "https://trow.cc/board/index.php?showtopic=49741",
-			"https://github.com/trow/FairyLandFavoredSoul"
+            "https://github.com/trow/FairyLandFavoredSoul"
         ],
         "categories": [
             "Kit"
@@ -77125,7 +77131,7 @@
         "description": "Kit de guerrier polyvalent qui peut choisir parmi diverses techniques de combat : rage, attaques tournoyantes, encouragement des alliés ou défense renforcée. À haut niveau, il débloque des capacités plus puissantes permettant notamment de bondir sur ses ennemis, de provoquer plusieurs adversaires, de déclencher une tempête de lames ou de survivre à des coups mortels. Plus résistant qu'un guerrier classique, il sacrifie en contrepartie une partie de sa maîtrise des armes.",
         "urls": [
             "https://trow.cc/board/index.php?showtopic=49741",
-			"https://github.com/trow/FairyLandWarrior"
+            "https://github.com/trow/FairyLandWarrior"
         ],
         "categories": [
             "Kit"
@@ -77158,7 +77164,7 @@
         "description": "Kit d'ensorceleur doté de sorts exclusifs et de trois lignées magiques — arcanique, féerique et gangrenée — entre lesquelles il peut alterner pour changer ses pouvoirs. Il combine magie offensive, drain de vie, soins et transformations démoniaques, tout en bénéficiant d'une magie entropique plus favorable et sans risque de hiatus pour la plupart de ses sorts. Ses capacités de haut niveau renforcent ses pouvoirs élémentaires et ses défenses, mais remplacent les capacités de haut niveau habituelles.",
         "urls": [
             "https://trow.cc/board/index.php?showtopic=49741",
-			"https://github.com/trow/FairyLandSor"
+            "https://github.com/trow/FairyLandSor"
         ],
         "categories": [
             "Kit"
@@ -77191,7 +77197,7 @@
         "description": "Kit de paladin spécialisé dans la lutte contre les démons, les morts-vivants et les créatures qui corrompent les âmes. Il combine sorts divins spontanés, techniques de combat acrobatiques et pouvoirs défensifs, avec des capacités qui se rechargent automatiquement. À haut niveau, il peut choisir entre deux voies : un protecteur équipé d'un bouclier spirituel ou un croisé céleste privilégiant les attaques dévastatrices à deux mains.",
         "urls": [
             "https://trow.cc/board/index.php?showtopic=49741",
-			"https://github.com/trow/SoulLight"
+            "https://github.com/trow/SoulLight"
         ],
         "categories": [
             "Kit"
@@ -77224,7 +77230,7 @@
         "description": "Kit de combattant divin conçu pour protéger et soutenir son groupe, combinant sorts de prêtre spontanés, soins de zone et techniques martiales. Il peut alterner entre plusieurs styles de combat offensifs, défensifs ou favorisant l'incantation, tout en utilisant des roulades, des téléportations et des parades qui restaurent ses sorts. Particulièrement adapté aux groupes affrontant des ennemis très puissants, il peut également créer des doubles magiques pour l'aider au combat.",
         "urls": [
             "https://trow.cc/board/index.php?showtopic=49741",
-			"https://github.com/trow/FairyLandGuardian"
+            "https://github.com/trow/FairyLandGuardian"
         ],
         "categories": [
             "Kit"
@@ -77257,7 +77263,7 @@
         "description": "Kit de rôdeur mêlant exploration, compétences de voleur et maîtrise des compagnons animaux. Il peut invoquer et améliorer diverses créatures, comme des araignées éclipsantes, des basilics ou des loups des ombres, tout en utilisant des techniques de pistage, de fuite et de capture. Ses pouvoirs élémentaires lui permettent d'adapter son style de combat, tandis que ses capacités de haut niveau renforcent ses compagnons et ses talents d'explorateur.",
         "urls": [
             "https://trow.cc/board/index.php?showtopic=49741",
-			"https://github.com/trow/FairyLandExplorer"
+            "https://github.com/trow/FairyLandExplorer"
         ],
         "categories": [
             "Kit"
@@ -77365,7 +77371,7 @@
             "EET"
         ],
         "authors": [
-            "qinsisuo0606066"
+            "Qinsisuo06"
         ],
         "team": [],
         "notes": [],
@@ -77429,7 +77435,7 @@
             "EET"
         ],
         "authors": [
-            "qinsisuo0606066"
+            "Qinsisuo06"
         ],
         "team": [],
         "notes": [],
@@ -77461,7 +77467,7 @@
             "EET"
         ],
         "authors": [
-            "qinsisuo0606066"
+            "Qinsisuo06"
         ],
         "team": [],
         "notes": [
@@ -77589,7 +77595,7 @@
             "EET"
         ],
         "authors": [
-            "qinsisuo0606066"
+            "Qinsisuo06"
         ],
         "team": [],
         "notes": [],
@@ -77730,8 +77736,9 @@
             "cn"
         ],
         "status": [
-            "stable"
+            "embed"
         ],
+        "embedded_in": 1791,
         "last_update": "2025-01-18",
         "compatibilities": {},
         "tp2": ""
