@@ -27406,20 +27406,6 @@
         }
     },
     {
-        "id": 1939,
-        "local_name": "潜行者",
-        "description": "潜行者：影之同行者，这些隐匿大师精于暗中行事之术。随心所欲地塑造事态，仅在胜算最大时出手——此乃潜行者的真谛。凭借狡诈的谋略、非凡的技能以及对欺骗与隐匿的精通，潜行者在盗窃、谋杀、间谍与刺杀方面出类拔萃。",
-        "description_meta": {
-            "status": "done",
-            "source": "Les marcheurs furtifs : compagnons de l'ombre, ces maîtres de la dissimulation excellent dans l'art d'opérer dans l'ombre. Façonner les événements à leur guise et frapper uniquement lorsque les chances sont les plus favorables : tel est le véritable art du marcheur furtif. Grâce à leurs stratagèmes rusés, leurs compétences extraordinaires et leur maîtrise de la tromperie et de la dissimulation, les marcheurs furtifs excellent dans le vol, le meurtre, l'espionnage et l'assassinat."
-        },
-        "notes": [],
-        "notes_meta": {
-            "status": "done",
-            "source": []
-        }
-    },
-    {
         "id": 1940,
         "description": "理想情况下，它应当允许添加待升级的物品，或添加可作为升级基础材料的物品。",
         "description_meta": {
@@ -28053,8 +28039,8 @@
         "local_name": "QC宗派集合",
         "description": "这个 mod 添加了受《魔兽世界》和《英雄联盟》启发的新强力套件：战争领主（战士）、银手圣骑士（圣骑士）、自然之心（萨满）和暗夜猎手（盗贼）。它们提供截然不同的玩法：姿态战士、使用印记和光环的圣骑士、弩手以及变形德鲁伊。每个套件都有自己的机制和高阶能力。这些套件有意比原版职业更强大，主要面向使用了提高难度 mod 的游戏。",
         "description_meta": {
-            "status": "done",
-            "source": "Ce mod ajoute de nouveaux kits puissants inspirés de Wolrd of Warcraft et League of Legends : Seigneur de guerre (Guerrier), Paladin de la Main d'argent (Paladin), de Cœur de la nature (Shaman) et Chasseur nocturne (Voleur). Ils proposent des styles de jeu très différents : guerrier à postures, paladin utilisant sceaux et auras, tireur à l'arbalète et druide métamorphe. Chacun possède ses propres mécaniques et capacités de haut niveau. Volontairement plus puissants que les classes originales, ces kits sont surtout destinés aux parties utilisant des mods qui augmentent la difficulté."
+            "status": "needs_review",
+            "source": "Ce mod ajoute de nouveaux kits puissants inspirés de Wolrd of Warcraft et League of Legends : Seigneur de guerre (Guerrier, maintenu dans [[2228]]), Paladin de la Main d'argent (Paladin, maintenu dans [[2226]]), de Cœur de la nature (Shaman, maintenu dans [[2233]]) et Chasseur nocturne (Voleur). Ils proposent des styles de jeu très différents : guerrier à postures, paladin utilisant sceaux et auras, tireur à l'arbalète et druide métamorphe. Chacun possède ses propres mécaniques et capacités de haut niveau. Volontairement plus puissants que les classes originales, ces kits sont surtout destinés aux parties utilisant des mods qui augmentent la difficulté."
         },
         "notes": [],
         "notes_meta": {
@@ -31334,14 +31320,10 @@
             "status": "done",
             "source": "Kit de voleur de mêlée dont le fonctionnement repose sur un système de points de combo. Le personnage enchaîne attaques d’ouverture, techniques permettant d’accumuler des points et coups de finition, tout en conservant des capacités de mobilité et de survie propres aux voleurs d’élite. Trois spécialisations permettent ensuite d’accentuer le duel, l’exécution rapide ou un style plus risqué ; en contrepartie, les pièges, les attaques sournoises et certaines options d’armes sont fortement limités."
         },
-        "notes": [
-            "来源中标注的 TP2 同时也是[[2228]]的 TP2：需在存档中核实。"
-        ],
+        "notes": [],
         "notes_meta": {
             "status": "done",
-            "source": [
-                "Le TP2 indiqué dans la source est également celui de [[2228]] : à vérifier dans les archives."
-            ]
+            "source": []
         }
     },
     {

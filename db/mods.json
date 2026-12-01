@@ -67670,38 +67670,6 @@
         "tp2": "FarRealmSeer"
     },
     {
-        "id": 1939,
-        "name": "Stealth Walker",
-        "description": "Les marcheurs furtifs : compagnons de l'ombre, ces maîtres de la dissimulation excellent dans l'art d'opérer dans l'ombre. Façonner les événements à leur guise et frapper uniquement lorsque les chances sont les plus favorables : tel est le véritable art du marcheur furtif. Grâce à leurs stratagèmes rusés, leurs compétences extraordinaires et leur maîtrise de la tromperie et de la dissimulation, les marcheurs furtifs excellent dans le vol, le meurtre, l'espionnage et l'assassinat.",
-        "urls": [
-            "https://github.com/robvoid/q06kit_stalker/"
-        ],
-        "categories": [
-            "Kit"
-        ],
-        "games": [
-            "BGEE",
-            "BG2EE",
-            "EET"
-        ],
-        "authors": [
-            "Qinsisuo06"
-        ],
-        "team": [],
-        "notes": [],
-        "translation_state": "auto",
-        "safe": 2,
-        "languages": [
-            "cn"
-        ],
-        "status": [
-            "stable"
-        ],
-        "last_update": "2025-01-15",
-        "compatibilities": {},
-        "tp2": "qin06dz"
-    },
-    {
         "id": 1940,
         "name": "Crevs Items related nonsense",
         "description": "Idéalement, il devrait permettre d'ajouter des objets à améliorer ou à partir desquels améliorer d'autres objets.",
@@ -69326,7 +69294,7 @@
     {
         "id": 1987,
         "name": "Kits Rework",
-        "description": "Ce mod ajoute de nouveaux kits puissants inspirés de Wolrd of Warcraft et League of Legends : Seigneur de guerre (Guerrier), Paladin de la Main d'argent (Paladin), de Cœur de la nature (Shaman) et Chasseur nocturne (Voleur). Ils proposent des styles de jeu très différents : guerrier à postures, paladin utilisant sceaux et auras, tireur à l'arbalète et druide métamorphe. Chacun possède ses propres mécaniques et capacités de haut niveau. Volontairement plus puissants que les classes originales, ces kits sont surtout destinés aux parties utilisant des mods qui augmentent la difficulté.",
+        "description": "Ce mod ajoute de nouveaux kits puissants inspirés de Wolrd of Warcraft et League of Legends : Seigneur de guerre (Guerrier, maintenu dans [[2228]]), Paladin de la Main d'argent (Paladin, maintenu dans [[2226]]), de Cœur de la nature (Shaman, maintenu dans [[2233]]) et Chasseur nocturne (Voleur). Ils proposent des styles de jeu très différents : guerrier à postures, paladin utilisant sceaux et auras, tireur à l'arbalète et druide métamorphe. Chacun possède ses propres mécaniques et capacités de haut niveau. Volontairement plus puissants que les classes originales, ces kits sont surtout destinés aux parties utilisant des mods qui augmentent la difficulté.",
         "urls": [
             "https://trow.cc/board/index.php?showtopic=48322",
             "https://github.com/trow/Qin06Kits_Rework"
@@ -69347,7 +69315,7 @@
         "team": [],
         "notes": [],
         "translation_state": "auto",
-        "safe": 2,
+        "safe": 1,
         "languages": [
             "cn"
         ],
@@ -76115,7 +76083,7 @@
         "team": [],
         "notes": [],
         "translation_state": "auto",
-        "safe": 2,
+        "safe": 1,
         "languages": [
             "cn"
         ],
@@ -76151,7 +76119,7 @@
         "team": [],
         "notes": [],
         "translation_state": "auto",
-        "safe": 2,
+        "safe": 1,
         "languages": [
             "cn"
         ],
@@ -76183,7 +76151,7 @@
         "team": [],
         "notes": [],
         "translation_state": "auto",
-        "safe": 2,
+        "safe": 1,
         "languages": [
             "cn"
         ],
@@ -76215,13 +76183,15 @@
         "team": [],
         "notes": [],
         "translation_state": "auto",
-        "safe": 2,
+        "safe": 0,
         "languages": [
             "cn"
         ],
         "status": [
-            "stable"
+            "embed",
+            "hidden"
         ],
+        "embedded_in": 2228,
         "last_update": "2014-11-12",
         "compatibilities": {},
         "tp2": "WOWZS"
@@ -76247,7 +76217,7 @@
         "team": [],
         "notes": [],
         "translation_state": "auto",
-        "safe": 2,
+        "safe": 1,
         "languages": [
             "cn"
         ],
@@ -76279,7 +76249,7 @@
         "team": [],
         "notes": [],
         "translation_state": "auto",
-        "safe": 2,
+        "safe": 1,
         "languages": [
             "cn"
         ],
@@ -76313,7 +76283,7 @@
         "team": [],
         "notes": [],
         "translation_state": "auto",
-        "safe": 2,
+        "safe": 1,
         "languages": [
             "cn"
         ],
@@ -76345,7 +76315,7 @@
         "team": [],
         "notes": [],
         "translation_state": "auto",
-        "safe": 2,
+        "safe": 1,
         "languages": [
             "cn"
         ],
@@ -76377,7 +76347,7 @@
         "team": [],
         "notes": [],
         "translation_state": "auto",
-        "safe": 2,
+        "safe": 1,
         "languages": [
             "cn"
         ],
@@ -76409,7 +76379,7 @@
         "team": [],
         "notes": [],
         "translation_state": "auto",
-        "safe": 2,
+        "safe": 1,
         "languages": [
             "cn"
         ],
@@ -76443,7 +76413,7 @@
             "Téléchargement soumis à un CAPTCHA nécessitant un téléphone."
         ],
         "translation_state": "auto",
-        "safe": 2,
+        "safe": 1,
         "languages": [
             "cn"
         ],
@@ -76478,7 +76448,7 @@
             "L’ancien lien 3DM indiqué dans la source est signalé comme recyclé et n’a pas été repris."
         ],
         "translation_state": "auto",
-        "safe": 2,
+        "safe": 1,
         "languages": [
             "cn"
         ],
@@ -77361,7 +77331,7 @@
         "description": "Paladin de soutien très personnalisable, conçu comme un combattant de première ligne capable d’améliorer les capacités de tout le groupe. Il alterne entre différentes auras non cumulables, complétées par des bénédictions et des sceaux, et dispose d’une progression de haut niveau permettant de l’orienter vers plusieurs rôles. En contrepartie, son autodiscipline permanente impose d’importantes restrictions sur les styles d’armes et certains équipements.",
         "urls": [
             "https://trow.cc/board/index.php?showtopic=53807",
-			"https://github.com/trow/qin06qs"
+            "https://github.com/trow/qin06qs"
         ],
         "categories": [
             "Kit"
@@ -77426,7 +77396,7 @@
         "description": "Guerrier lourd dont le combat repose sur trois postures : à deux mains, à deux armes ou avec un bouclier. Chacune transforme son rôle sur le champ de bataille et possède sa propre progression. À haut niveau, il doit choisir une spécialisation avancée correspondant à l’un de ces styles. Le kit privilégie donc l’adaptation et la personnalisation plutôt que la maîtrise traditionnelle des armes, et n’est compatible qu’avec les Enhanced Editions.",
         "urls": [
             "https://trow.cc/board/index.php?showtopic=53796",
-			"https://github.com/trow/qin06zs"
+            "https://github.com/trow/qin06zs"
         ],
         "categories": [
             "Kit"
@@ -77459,7 +77429,7 @@
         "description": "Kit de voleur de mêlée dont le fonctionnement repose sur un système de points de combo. Le personnage enchaîne attaques d’ouverture, techniques permettant d’accumuler des points et coups de finition, tout en conservant des capacités de mobilité et de survie propres aux voleurs d’élite. Trois spécialisations permettent ensuite d’accentuer le duel, l’exécution rapide ou un style plus risqué ; en contrepartie, les pièges, les attaques sournoises et certaines options d’armes sont fortement limités.",
         "urls": [
             "https://trow.cc/board/index.php?showtopic=53231",
-			"https://github.com/trow/qin06dz"
+            "https://github.com/trow/qin06dz"
         ],
         "categories": [
             "Kit"
@@ -77473,9 +77443,7 @@
             "Qinsisuo06"
         ],
         "team": [],
-        "notes": [
-            "Le TP2 indiqué dans la source est également celui de [[2228]] : à vérifier dans les archives."
-        ],
+        "notes": [],
         "translation_state": "auto",
         "safe": 2,
         "languages": [
@@ -77588,7 +77556,7 @@
         "description": "Druide inspiré du Rêve d’Émeraude, dont le style de jeu repose sur trois formes complémentaires consacrées au soutien, à la résistance et au combat félin. Chaque forme possède ses propres mécaniques et ressources, tandis que des sorts et talents exclusifs permettent de spécialiser le personnage dans les soins, la magie naturelle ou le combat sauvage. Cette polyvalence se paie par plusieurs restrictions sur les capacités et l’équipement du druide classique.",
         "urls": [
             "https://trow.cc/board/index.php?showtopic=53368",
-			"https://github.com/trow/qin06xd"
+            "https://github.com/trow/qin06xd"
         ],
         "categories": [
             "Kit"
