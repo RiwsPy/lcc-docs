@@ -77360,7 +77360,8 @@
         "name": "Rose Knight",
         "description": "Paladin de soutien très personnalisable, conçu comme un combattant de première ligne capable d’améliorer les capacités de tout le groupe. Il alterne entre différentes auras non cumulables, complétées par des bénédictions et des sceaux, et dispose d’une progression de haut niveau permettant de l’orienter vers plusieurs rôles. En contrepartie, son autodiscipline permanente impose d’importantes restrictions sur les styles d’armes et certains équipements.",
         "urls": [
-            "https://trow.cc/board/index.php?showtopic=53807"
+            "https://trow.cc/board/index.php?showtopic=53807",
+			"https://github.com/trow/qin06qs"
         ],
         "categories": [
             "Kit"
@@ -77424,7 +77425,8 @@
         "name": "Warrior",
         "description": "Guerrier lourd dont le combat repose sur trois postures : à deux mains, à deux armes ou avec un bouclier. Chacune transforme son rôle sur le champ de bataille et possède sa propre progression. À haut niveau, il doit choisir une spécialisation avancée correspondant à l’un de ces styles. Le kit privilégie donc l’adaptation et la personnalisation plutôt que la maîtrise traditionnelle des armes, et n’est compatible qu’avec les Enhanced Editions.",
         "urls": [
-            "https://trow.cc/board/index.php?showtopic=53796"
+            "https://trow.cc/board/index.php?showtopic=53796",
+			"https://github.com/trow/qin06zs"
         ],
         "categories": [
             "Kit"
@@ -77453,10 +77455,11 @@
     },
     {
         "id": 2229,
-        "name": "Stalker 2.03EE",
+        "name": "Stalker",
         "description": "Kit de voleur de mêlée dont le fonctionnement repose sur un système de points de combo. Le personnage enchaîne attaques d’ouverture, techniques permettant d’accumuler des points et coups de finition, tout en conservant des capacités de mobilité et de survie propres aux voleurs d’élite. Trois spécialisations permettent ensuite d’accentuer le duel, l’exécution rapide ou un style plus risqué ; en contrepartie, les pièges, les attaques sournoises et certaines options d’armes sont fortement limités.",
         "urls": [
-            "https://trow.cc/board/index.php?showtopic=53231"
+            "https://trow.cc/board/index.php?showtopic=53231",
+			"https://github.com/trow/qin06dz"
         ],
         "categories": [
             "Kit"
@@ -77481,9 +77484,9 @@
         "status": [
             "stable"
         ],
-        "last_update": "2026-05-25",
+        "last_update": "2026-08-07",
         "compatibilities": {},
-        "tp2": "qin06zs"
+        "tp2": "qin06dz"
     },
     {
         "id": 2230,
@@ -77584,7 +77587,8 @@
         "name": "Emerald Druid",
         "description": "Druide inspiré du Rêve d’Émeraude, dont le style de jeu repose sur trois formes complémentaires consacrées au soutien, à la résistance et au combat félin. Chaque forme possède ses propres mécaniques et ressources, tandis que des sorts et talents exclusifs permettent de spécialiser le personnage dans les soins, la magie naturelle ou le combat sauvage. Cette polyvalence se paie par plusieurs restrictions sur les capacités et l’équipement du druide classique.",
         "urls": [
-            "https://trow.cc/board/index.php?showtopic=53368"
+            "https://trow.cc/board/index.php?showtopic=53368",
+			"https://github.com/trow/qin06xd"
         ],
         "categories": [
             "Kit"
