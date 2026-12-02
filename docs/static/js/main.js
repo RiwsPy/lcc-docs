@@ -85,7 +85,11 @@ function filterByName(mods) {
   let modsFiltered = null
   if (input.value !== "") {
     let inputValue = input.value.toLowerCase()
-    modsFiltered = Array.from(mods).filter(mod => mod.querySelector(".name").textContent.toLowerCase().includes(inputValue))
+    modsFiltered = Array.from(mods).filter(mod =>
+      mod.querySelector(".name").textContent.toLowerCase().includes(inputValue) ||
+      mod.querySelector(".team").textContent.toLowerCase().includes(inputValue) ||
+      mod.querySelector(".translator").textContent.toLowerCase().includes(inputValue)
+    )
   }
   return modsFiltered
 }
