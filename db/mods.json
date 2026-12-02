@@ -77717,33 +77717,39 @@
     },
     {
         "id": 2238,
-        "name": "Diablo Mod",
-        "description": "Ancien mod coréen pour BG2 qui ajoute des objets inspirés de Diablo et augmente considérablement la difficulté des combats. L'ajout d'animations de monstres provenant de Diablo II était également prévu.",
+        "name": "Uncommon Commoners",
+        "description": "Ce mod introduit le kit de `Roturier`, qui est dans la moyenne à presque tous les égards, sauf quand ce n'est pas le cas. Ce kit est disponible pour les classes de guerrier, de clerc, de voleur et de mage.|Ce sont des citadins ordinaires qui incarnent généralement des personnages du quotidien — aubergistes, forgerons, pèlerins, crieurs publics, et bien d'autres encore — et qui se révèlent souvent vulnérables au combat. Il leur arrive parfois de se mettre en tête de devenir aventuriers. Cependant, ne disposant ni de l'expérience ni des compétences nécessaires pour survivre en dehors de la sécurité des remparts, ils ont appris à contourner ou à déjouer les obstacles qui se dressent sur leur chemin.",
         "urls": [
-            "https://baldursgate2.co.kr/"
+            "https://www.gibberlings3.net/forums/topic/41749-mod-uncommon-commoners-an-average-kit-for-the-average-adventurer",
+            "https://forums.beamdog.com/discussion/90912/",
+            "https://github.com/Argent77/A7-Commoners"
         ],
         "categories": [
-            "Gameplay"
+            "Kit"
         ],
         "games": [
-            "BG2",
-            "BGT"
+            "BGEE",
+            "SoD",
+            "BG2EE",
+            "EET",
+            "IWDEE"
         ],
         "authors": [
-            "Wolfedge"
+            "Argent77"
         ],
         "team": [],
         "notes": [],
-        "translation_state": "n/a",
-        "safe": 0,
+        "translation_state": "auto",
+        "safe": 2,
         "languages": [
-            "ko"
+            "en",
+            "de"
         ],
         "status": [
-            "missing"
+            "stable"
         ],
-        "last_update": "",
+        "last_update": "2026-12-02",
         "compatibilities": {},
-        "tp2": ""
+        "tp2": "A7-Commoners"
     }
 ]
