@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-05-14 20:45+0200\n"
-"PO-Revision-Date: 2026-08-17 08:46+0200\n"
+"POT-Creation-Date: 2026-12-02 18:41+0100\n"
+"PO-Revision-Date: 2026-12-02 18:43+0100\n"
 "Last-Translator: Riws <toto.streak289@passinbox.com>\n"
 "Language-Team: English\n"
 "Language: en\n"
@@ -118,12 +118,12 @@ msgstr "Party customisation"
 msgid "GemRB"
 msgstr "GemRB"
 
-#: models/mod.py:206
+#: models/mod.py:215
 #, python-brace-format
 msgid "Inclus dans [[{mod_id}]]."
 msgstr "Included in [[{mod_id}]]."
 
-#: models/mod.py:213
+#: models/mod.py:220
 #, python-brace-format
 msgid ""
 "⚠️ EE : La dernière mise à jour date de {year}. Ce mod pourrait ne pas "
@@ -132,7 +132,7 @@ msgstr ""
 "⚠️ EE: The last update was in {year}. This mod may not work with the latest "
 "version of the game."
 
-#: models/mod.py:220
+#: models/mod.py:227
 msgid ""
 "⚠️ WeiDU : Ce mod écrase les fichiers et ne peut être désinstallé. Installez-"
 "le à vos risques et périls."
@@ -140,7 +140,7 @@ msgstr ""
 "⚠️ WeiDU: This mod overwrites files and cannot be uninstalled. Install it at "
 "your own risk.."
 
-#: models/mod.py:226
+#: models/mod.py:233
 msgid ""
 "Ce mod a été archivé par son auteur/mainteneur qui ne semble pas vouloir lui "
 "donner suite."
@@ -148,35 +148,35 @@ msgstr ""
 "This mod has been archived by its author/maintainer, who does not seem to "
 "want to continue developing it."
 
-#: models/mod.py:230
+#: models/mod.py:237
 msgid "Ce mod est toujours en cours de réalisation."
 msgstr "This mod is still in progress."
 
-#: models/mod.py:232
+#: models/mod.py:239
 msgid "Ce mod est en cours de finition."
 msgstr "This mod is still in beta."
 
-#: models/mod.py:237
+#: models/mod.py:244
 #, python-brace-format
 msgid "Ce mod a disparu de <a href='{url}' target='_blank'>{url}</a>."
 msgstr ""
 "This mod has disappeared from <a href='{url}' target='_blank'>{url}</a>."
 
-#: models/mod.py:240
+#: models/mod.py:247
 msgid "Ce mod a disparu."
 msgstr "This mod has disappeared."
 
-#: models/mod.py:252
+#: models/mod.py:259
 #, python-brace-format
 msgid "Disponible en {language}."
 msgstr "Available in {language}."
 
-#: models/mod.py:261
+#: models/mod.py:268
 #, python-brace-format
 msgid "Nécessite : {mods}"
 msgstr "Requires: {mods}"
 
-#: models/mod.py:267
+#: models/mod.py:274
 #, python-brace-format
 msgid "Incompatible avec : {mods}"
 msgstr "Incompatible with: {mods}"
@@ -355,12 +355,15 @@ msgstr ""
 "pl/download/bg2/kits/` should be combined with `Runiczny_v2.0.zip`."
 
 #: i18n.py:123
-msgid "Nom du mod"
-msgstr "Mod name"
+msgid "Nom de mod, d'auteur ou de traducteur"
+msgstr "Mod name, author or translator"
 
 #: i18n.py:124
 msgid "Légende :"
 msgstr "Legend:"
+
+#~ msgid "Nom du mod"
+#~ msgstr "Mod name"
 
 #, python-brace-format
 #~ msgid "Fichier `{filename}`."

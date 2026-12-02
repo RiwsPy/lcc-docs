@@ -120,7 +120,7 @@ TEMPLATE_TRANSLATIONS = {
             'Par sécurité, tous les liens qui proposent un téléchargement direct sont coupés en deux. La première partie est dans le lien et la seconde dans la description, sous la dénomination `Fichier xxx.yy`. Pour avoir un lien valide il peut être nécessaire de reconstituer les deux. Par exemple, pour le mod <a href="#m903">Runic Bladesinger Elven Kit</a>, le lien `https://baldur.cob-bg.pl/download/bg2/kits/` est à regrouper avec `Runiczny_v2.0.zip`.'
         )
     ],
-    "mod_name": _g("Nom du mod"),
+    "search_text_placeholder": _g("Nom de mod, d'auteur ou de traducteur"),
     "legend": _g("Légende :"),
     "weidu_mod": _g("Mod Weidu"),
 }
