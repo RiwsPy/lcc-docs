@@ -2471,6 +2471,9 @@
         "compatibilities": {
             "conflicts": [
                 292
+            ],
+            "requires": [
+                "ToB version 26498"
             ]
         },
         "tp2": "luvnalia"
@@ -8958,17 +8961,14 @@
             "Sort et objet"
         ],
         "games": [
-            "BGEE",
-            "BG2EE",
-            "SoD"
+            "BG",
+            "BGEE"
         ],
         "authors": [
             "Freche"
         ],
         "team": [],
-        "notes": [
-            "Dans BG2:EE, il est sensé ajouter ses objets dans le Donjon d'Irenicus et chez le marchand de flèches sur la Promenade de Waukyne, mais le code n'a pas été écrit..."
-        ],
+        "notes": [],
         "translation_state": "auto",
         "safe": 1,
         "languages": [
@@ -9169,9 +9169,11 @@
             "https://www.gibberlings3.net/forums/topic/32894-corrected-calendar-mod-for-bg1-and-soa/"
         ],
         "categories": [
-            "Gameplay"
+            "Patch non officiel"
         ],
         "games": [
+            "BG",
+            "Tutu",
             "BG2",
             "BGT",
             "BGEE",
@@ -9183,9 +9185,7 @@
             "temnix"
         ],
         "team": [],
-        "notes": [
-            "Malheureusement, comme souvent avec la production de cet auteur, la qualité de ce mod laisse à désirer. De plus, il a tendance à affirmer que ces mods sont compatibles avec tous les types de jeu ; ce qui s'avère souvent faux... À installer à vos risques et périls."
-        ],
+        "notes": [],
         "translation_state": "n/a",
         "safe": 1,
         "languages": [
@@ -10435,7 +10435,7 @@
     {
         "id": 292,
         "name": "de'Arnise Romance",
-        "description": "Enfin, la possibilité réelle de pouvoir romancer l'aristocrate voleuse de Shadows of Amn ! L'antique version (Nalia Romance) était tellement boguée qu'elle laissait les fans de la jeune rouquine sur leur faim. Qu'ils soient enfin comblés avec cette version (uniquement prévue pour SoA) du mod qui pourra faire vaciller la belle Nalia.",
+        "description": "Enfin, la possibilité réelle de pouvoir romancer l'aristocrate voleuse de Shadows of Amn ! L'antique version ([[69]]) était tellement boguée qu'elle laissait les fans de la jeune rouquine sur leur faim. Qu'ils soient enfin comblés avec cette version (uniquement prévue pour SoA) du mod qui pourra faire vaciller la belle Nalia.",
         "urls": [
             "https://www.pocketplane.net/dearnise-romance/",
             "https://github.com/Pocket-Plane-Group/deArnise_Romance"
@@ -27575,7 +27575,7 @@
     {
         "id": 778,
         "name": "Oozelord Cleric Kit",
-        "description": "Ce mod ajoute un profil de prêtre inspiré de la classe de prestige Slime Lord de Pathfinder.",
+        "description": "Ce mod ajoute un profil de prêtre inspiré de la classe de prestige [Slime Lord](https://www.d20pfsrd.com/classes/3rd-party-prestige-classes/alluria-publishing/slime-lord/) de Pathfinder.",
         "urls": [
             "https://forums.beamdog.com/discussion/80469/",
             "https://github.com/ZhalekXishailri/Oozelord-Cleric/"
@@ -28622,7 +28622,7 @@
     {
         "id": 809,
         "name": "Pirate Kit",
-        "description": "Création originale d'Huxaltec, ce profil de voleur (très bien documenté et inspiré) est exclusivement réservé au personnage principal et permet d'incarner un pirate de la Côte des Épées. Un don régional, selon l'origine géographique du pirate (choisie à l'installation du kit), lui octroie certains avantages. Comme tout pirate qui se respecte, il a son propre perroquet (capable d'aller chercher des trésors aléatoires une fois par jour) et stocke son trésor dans un coffre qu'il emporte partout.",
+        "description": "Ce profil de voleur (très bien documenté et inspiré) est exclusivement réservé au personnage principal et permet d'incarner un pirate de la Côte des Épées. Un don régional, selon l'origine géographique du pirate (choisie à l'installation du kit), lui octroie certains avantages. Comme tout pirate qui se respecte, il a son propre perroquet (capable d'aller chercher des trésors aléatoires une fois par jour) et stocke son trésor dans un coffre qu'il emporte partout.",
         "urls": [
             "https://weiducommando.forumgaming.fr/t389-sortie-du-pirate-kit-mod-version-1-1",
             "https://www.baldursgateworld.fr/viewtopic.php?t=31643",
@@ -38595,7 +38595,7 @@
         ],
         "last_update": "2010-05-31",
         "compatibilities": {},
-        "tp2": "portable-hole"
+        "tp2": "portablehole"
     },
     {
         "id": 1082,
@@ -38829,7 +38829,7 @@
     {
         "id": 1088,
         "name": "The Stone of Askavar",
-        "description": "The Stone of Askavar `La pierre d'Askavar` est un mod pour Baldur's Gate I : Tales of the Sword Coast qui comprend une quête principale et plusieurs quêtes secondaires, apporte de nouvelles zones, de nouveaux objets et sorts et aussi de nombreuses nouvelles créatures à combattre. Il vous envoie à la recherche d'une gemme puissante située dans une ancienne communauté elfique d'Askavar. Il ressemble à la quête de la gemme Cœur de pierre d'Icewind Dale, mais ici il s'agit de trouver la gemme avant les membres du Gantelet Noir. Après avoir inondé les mines de Bois-Manteau, votre aventure commence juste au nord de Nashkel, où vous serez attaqués par des chevaliers du Gantelet Noir.",
+        "description": "The Stone of Askavar est un mod qui comprend une quête principale et plusieurs quêtes secondaires, apporte de nouvelles zones, de nouveaux objets et sorts et aussi de nombreuses nouvelles créatures à combattre. Il vous envoie à la recherche d'une gemme puissante située dans une ancienne communauté elfique d'Askavar. Il ressemble à la quête de la gemme Cœur de pierre d'Icewind Dale, mais ici il s'agit de trouver la gemme avant les membres du Gantelet Noir. Après avoir inondé les mines de Bois-Manteau, votre aventure commence juste au nord de Nashkel, où vous serez attaqués par des chevaliers du Gantelet Noir.",
         "urls": [
             "http://www.users.totalise.co.uk/~bluerift/",
             "https://forums.beamdog.com/discussion/42168/",
@@ -38927,9 +38927,7 @@
             "Badgert"
         ],
         "team": [],
-        "notes": [
-            "Choisissez le lien github pour la version EE et l'autre lien pour la version originelle."
-        ],
+        "notes": [],
         "translation_state": "auto",
         "safe": 2,
         "languages": [

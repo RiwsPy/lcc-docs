@@ -3606,14 +3606,10 @@
             "status": "done",
             "source": "Ce petit mod ajoute des sacs de contenance dans le jeu : un carquois, un étui, un sac d'abondance, et une ceinture de munitions dans la Forge de Grondemarteau à Bérégost."
         },
-        "notes": [
-            "在博德之门Ⅱ：增强版中，它本应将物品添加到艾瑞尼卡斯监狱和渥金商场的箭矢商贩那里，但代码并未编写完成..."
-        ],
+        "notes": [],
         "notes_meta": {
             "status": "done",
-            "source": [
-                "Dans BG2:EE, il est sensé ajouter ses objets dans le Donjon d'Irenicus et chez le marchand de flèches sur la Promenade de Waukyne, mais le code n'a pas été écrit..."
-            ]
+            "source": []
         }
     },
     {
@@ -3695,14 +3691,10 @@
             "status": "done",
             "source": "Selon l'auteur, dans le premier Baldur's Gate, nous sommes clairement au début de l'automne, mais le jeu commence le 2 Myrtul (l'équivalent du mois de mai). La suite se déroule à une saison indéterminée mais verdoyante, très probablement au printemps ou à l'été de l'année suivante. La campagne SoD doit donc se dérouler pendant l'hiver dans le Nord. Techniquement, le deuxième jeu commence aussi le 2 de Myrtul, mais c'est clairement un oubli, simplement une date non corrigée.|Ce mod modifie donc le calendrier des deux jeux pour mieux rendre compte de la cohérence de l'enchaînement des événements. CHARNAME quittera Château-Suif le 10 de Marpenoth (septembre) et se retrouvera dans le donjon d'Irenicus le 25 de Flamerule (juillet) l'année suivante."
         },
-        "notes": [
-            "不幸的是，和这位作者的其他作品一样，这个模组的质量不尽如人意。此外，他倾向于声称这些模组与所有类型的游戏都兼容；但结果往往是错误的... 请自行承担风险安装。"
-        ],
+        "notes": [],
         "notes_meta": {
             "status": "done",
-            "source": [
-                "Malheureusement, comme souvent avec la production de cet auteur, la qualité de ce mod laisse à désirer. De plus, il a tendance à affirmer que ces mods sont compatibles avec tous les types de jeu ; ce qui s'avère souvent faux... À installer à vos risques et périls."
-            ]
+            "source": []
         }
     },
     {
@@ -4198,8 +4190,8 @@
         "id": 292,
         "description": "终于，终于可以真正地与安姆阴影中的贵族盗贼娜里亚发展恋情了！古老的版本（娜里亚恋情）充满了bug，让这位红发少女的粉丝们大失所望。这个只为SoA设计的模组版本终于能让他们心满意足，它足以让美丽的娜里亚动摇。",
         "description_meta": {
-            "status": "done",
-            "source": "Enfin, la possibilité réelle de pouvoir romancer l'aristocrate voleuse de Shadows of Amn ! L'antique version (Nalia Romance) était tellement boguée qu'elle laissait les fans de la jeune rouquine sur leur faim. Qu'ils soient enfin comblés avec cette version (uniquement prévue pour SoA) du mod qui pourra faire vaciller la belle Nalia."
+            "status": "needs_review",
+            "source": "Enfin, la possibilité réelle de pouvoir romancer l'aristocrate voleuse de Shadows of Amn ! L'antique version ([[69]]) était tellement boguée qu'elle laissait les fans de la jeune rouquine sur leur faim. Qu'ils soient enfin comblés avec cette version (uniquement prévue pour SoA) du mod qui pourra faire vaciller la belle Nalia."
         },
         "notes": [
             "[[1382]]中提供了ToB的续作。"
@@ -11090,8 +11082,8 @@
         "id": 778,
         "description": "此模组添加了一个受《Pathfinder》的“史莱姆领主”职业启发的牧师职业档案。",
         "description_meta": {
-            "status": "done",
-            "source": "Ce mod ajoute un profil de prêtre inspiré de la classe de prestige Slime Lord de Pathfinder."
+            "status": "needs_review",
+            "source": "Ce mod ajoute un profil de prêtre inspiré de la classe de prestige [Slime Lord](https://www.d20pfsrd.com/classes/3rd-party-prestige-classes/alluria-publishing/slime-lord/) de Pathfinder."
         },
         "notes": [
             "作者建议同时安装[[171]]。"
@@ -11527,8 +11519,8 @@
         "id": 809,
         "description": "这是Huxaltec的原创作品，这个盗贼档案（文档详实且富有灵感）专为主角保留，让您扮演一位剑湾海盗。根据海盗的地理起源（在安装宗派时选择），他会获得一个地域专长，从而获得某些优势。像所有自重海盗一样，他有自己的鹦鹉（每天可以随机寻找一次宝藏），并将他的宝藏存放在一个随身携带的箱子里。",
         "description_meta": {
-            "status": "done",
-            "source": "Création originale d'Huxaltec, ce profil de voleur (très bien documenté et inspiré) est exclusivement réservé au personnage principal et permet d'incarner un pirate de la Côte des Épées. Un don régional, selon l'origine géographique du pirate (choisie à l'installation du kit), lui octroie certains avantages. Comme tout pirate qui se respecte, il a son propre perroquet (capable d'aller chercher des trésors aléatoires une fois par jour) et stocke son trésor dans un coffre qu'il emporte partout."
+            "status": "needs_review",
+            "source": "Ce profil de voleur (très bien documenté et inspiré) est exclusivement réservé au personnage principal et permet d'incarner un pirate de la Côte des Épées. Un don régional, selon l'origine géographique du pirate (choisie à l'installation du kit), lui octroie certains avantages. Comme tout pirate qui se respecte, il a son propre perroquet (capable d'aller chercher des trésors aléatoires une fois par jour) et stocke son trésor dans un coffre qu'il emporte partout."
         },
         "notes": [],
         "notes_meta": {
@@ -15594,8 +15586,8 @@
         "id": 1088,
         "description": "阿斯卡瓦之石《The Stone of Askavar》是一个为博德之门I：剑湾传奇设计的一款模组，包含一条主线任务与多条支线任务，引入了新区域、新物品与法术，以及大量可供战斗的新生物。它将引领你前往古老的精灵社区阿斯卡瓦，寻找一颗强大的宝石。其玩法类似于《冰风谷》中寻找“石之心”宝石的任务，但在此处，你的目标是在黑手套组织的成员之前找到宝石。在淹没了斗篷森林的矿坑后，你的冒险始于那西凯正北，在那里你将遭到黑手套骑士的袭击。|对于中文用户，setup-soa.exe需要用1333kb的weidu版本替换。",
         "description_meta": {
-            "status": "done",
-            "source": "The Stone of Askavar `La pierre d'Askavar` est un mod pour Baldur's Gate I : Tales of the Sword Coast qui comprend une quête principale et plusieurs quêtes secondaires, apporte de nouvelles zones, de nouveaux objets et sorts et aussi de nombreuses nouvelles créatures à combattre. Il vous envoie à la recherche d'une gemme puissante située dans une ancienne communauté elfique d'Askavar. Il ressemble à la quête de la gemme Cœur de pierre d'Icewind Dale, mais ici il s'agit de trouver la gemme avant les membres du Gantelet Noir. Après avoir inondé les mines de Bois-Manteau, votre aventure commence juste au nord de Nashkel, où vous serez attaqués par des chevaliers du Gantelet Noir."
+            "status": "needs_review",
+            "source": "The Stone of Askavar est un mod qui comprend une quête principale et plusieurs quêtes secondaires, apporte de nouvelles zones, de nouveaux objets et sorts et aussi de nombreuses nouvelles créatures à combattre. Il vous envoie à la recherche d'une gemme puissante située dans une ancienne communauté elfique d'Askavar. Il ressemble à la quête de la gemme Cœur de pierre d'Icewind Dale, mais ici il s'agit de trouver la gemme avant les membres du Gantelet Noir. Après avoir inondé les mines de Bois-Manteau, votre aventure commence juste au nord de Nashkel, où vous serez attaqués par des chevaliers du Gantelet Noir."
         },
         "notes": [],
         "notes_meta": {
