@@ -3606,14 +3606,10 @@
             "status": "done",
             "source": "Ce petit mod ajoute des sacs de contenance dans le jeu : un carquois, un étui, un sac d'abondance, et une ceinture de munitions dans la Forge de Grondemarteau à Bérégost."
         },
-        "notes": [
-            "在博德之门Ⅱ：增强版中，它本应将物品添加到艾瑞尼卡斯监狱和渥金商场的箭矢商贩那里，但代码并未编写完成..."
-        ],
+        "notes": [],
         "notes_meta": {
             "status": "done",
-            "source": [
-                "Dans BG2:EE, il est sensé ajouter ses objets dans le Donjon d'Irenicus et chez le marchand de flèches sur la Promenade de Waukyne, mais le code n'a pas été écrit..."
-            ]
+            "source": []
         }
     },
     {
@@ -3695,14 +3691,10 @@
             "status": "done",
             "source": "Selon l'auteur, dans le premier Baldur's Gate, nous sommes clairement au début de l'automne, mais le jeu commence le 2 Myrtul (l'équivalent du mois de mai). La suite se déroule à une saison indéterminée mais verdoyante, très probablement au printemps ou à l'été de l'année suivante. La campagne SoD doit donc se dérouler pendant l'hiver dans le Nord. Techniquement, le deuxième jeu commence aussi le 2 de Myrtul, mais c'est clairement un oubli, simplement une date non corrigée.|Ce mod modifie donc le calendrier des deux jeux pour mieux rendre compte de la cohérence de l'enchaînement des événements. CHARNAME quittera Château-Suif le 10 de Marpenoth (septembre) et se retrouvera dans le donjon d'Irenicus le 25 de Flamerule (juillet) l'année suivante."
         },
-        "notes": [
-            "不幸的是，和这位作者的其他作品一样，这个模组的质量不尽如人意。此外，他倾向于声称这些模组与所有类型的游戏都兼容；但结果往往是错误的... 请自行承担风险安装。"
-        ],
+        "notes": [],
         "notes_meta": {
             "status": "done",
-            "source": [
-                "Malheureusement, comme souvent avec la production de cet auteur, la qualité de ce mod laisse à désirer. De plus, il a tendance à affirmer que ces mods sont compatibles avec tous les types de jeu ; ce qui s'avère souvent faux... À installer à vos risques et périls."
-            ]
+            "source": []
         }
     },
     {
@@ -4184,7 +4176,7 @@
         },
         "notes": [
             "对于增强版（EE），请使用 GitHub 链接。",
-            "该模组尚未在《异域镇魂曲：增强版》下进行过测试。"
+            "该模组尚未在《异域风景：苦难》增强版下进行过测试。"
         ],
         "notes_meta": {
             "status": "done",
@@ -4196,10 +4188,10 @@
     },
     {
         "id": 292,
-        "description": "终于，终于可以真正地与安姆阴影中的贵族盗贼娜里亚发展恋情了！古老的版本（娜里亚恋情）充满了bug，让这位红发少女的粉丝们大失所望。这个只为SoA设计的模组版本终于能让他们心满意足，它足以让美丽的娜里亚动摇。",
+        "description": "终于，真正可以攻略《安姆阴影》中那位贵族女盗贼了！旧版本（[[69]]）漏洞太多，让这位年轻红发姑娘的粉丝们始终意犹未尽。愿他们终于能通过这个（仅面向《安姆阴影》）的模组版本得偿所愿——这个版本足以让美丽的娜里亚动摇。",
         "description_meta": {
             "status": "done",
-            "source": "Enfin, la possibilité réelle de pouvoir romancer l'aristocrate voleuse de Shadows of Amn ! L'antique version (Nalia Romance) était tellement boguée qu'elle laissait les fans de la jeune rouquine sur leur faim. Qu'ils soient enfin comblés avec cette version (uniquement prévue pour SoA) du mod qui pourra faire vaciller la belle Nalia."
+            "source": "Enfin, la possibilité réelle de pouvoir romancer l'aristocrate voleuse de Shadows of Amn ! L'antique version ([[69]]) était tellement boguée qu'elle laissait les fans de la jeune rouquine sur leur faim. Qu'ils soient enfin comblés avec cette version (uniquement prévue pour SoA) du mod qui pourra faire vaciller la belle Nalia."
         },
         "notes": [
             "[[1382]]中提供了ToB的续作。"
@@ -11088,10 +11080,10 @@
     },
     {
         "id": 778,
-        "description": "此模组添加了一个受《Pathfinder》的“史莱姆领主”职业启发的牧师职业档案。",
+        "description": "这个模组添加了一个牧师宗派，其灵感来源于 Pathfinder 的进阶职业[Slime Lord](https://www.d20pfsrd.com/classes/3rd-party-prestige-classes/alluria-publishing/slime-lord/)。",
         "description_meta": {
             "status": "done",
-            "source": "Ce mod ajoute un profil de prêtre inspiré de la classe de prestige Slime Lord de Pathfinder."
+            "source": "Ce mod ajoute un profil de prêtre inspiré de la classe de prestige [Slime Lord](https://www.d20pfsrd.com/classes/3rd-party-prestige-classes/alluria-publishing/slime-lord/) de Pathfinder."
         },
         "notes": [
             "作者建议同时安装[[171]]。"
@@ -11525,10 +11517,10 @@
     },
     {
         "id": 809,
-        "description": "这是Huxaltec的原创作品，这个盗贼档案（文档详实且富有灵感）专为主角保留，让您扮演一位剑湾海盗。根据海盗的地理起源（在安装宗派时选择），他会获得一个地域专长，从而获得某些优势。像所有自重海盗一样，他有自己的鹦鹉（每天可以随机寻找一次宝藏），并将他的宝藏存放在一个随身携带的箱子里。",
+        "description": "这个盗贼宗派（考据详实且富有灵感）专供主角使用，可扮演一名剑湾海盗。根据海盗的地理出身（在安装宗派时选择），一项地区专长会赋予其某些优势。像任何名副其实的海盗一样，他有一只自己的鹦鹉（每天能去寻找随机宝藏一次），并把宝藏存放在一个随身携带的箱子里。",
         "description_meta": {
             "status": "done",
-            "source": "Création originale d'Huxaltec, ce profil de voleur (très bien documenté et inspiré) est exclusivement réservé au personnage principal et permet d'incarner un pirate de la Côte des Épées. Un don régional, selon l'origine géographique du pirate (choisie à l'installation du kit), lui octroie certains avantages. Comme tout pirate qui se respecte, il a son propre perroquet (capable d'aller chercher des trésors aléatoires une fois par jour) et stocke son trésor dans un coffre qu'il emporte partout."
+            "source": "Ce profil de voleur (très bien documenté et inspiré) est exclusivement réservé au personnage principal et permet d'incarner un pirate de la Côte des Épées. Un don régional, selon l'origine géographique du pirate (choisie à l'installation du kit), lui octroie certains avantages. Comme tout pirate qui se respecte, il a son propre perroquet (capable d'aller chercher des trésors aléatoires une fois par jour) et stocke son trésor dans un coffre qu'il emporte partout."
         },
         "notes": [],
         "notes_meta": {
@@ -15592,10 +15584,10 @@
     },
     {
         "id": 1088,
-        "description": "阿斯卡瓦之石《The Stone of Askavar》是一个为博德之门I：剑湾传奇设计的一款模组，包含一条主线任务与多条支线任务，引入了新区域、新物品与法术，以及大量可供战斗的新生物。它将引领你前往古老的精灵社区阿斯卡瓦，寻找一颗强大的宝石。其玩法类似于《冰风谷》中寻找“石之心”宝石的任务，但在此处，你的目标是在黑手套组织的成员之前找到宝石。在淹没了斗篷森林的矿坑后，你的冒险始于那西凯正北，在那里你将遭到黑手套骑士的袭击。|对于中文用户，setup-soa.exe需要用1333kb的weidu版本替换。",
+        "description": "《阿斯卡瓦之石》（The Stone of Askavar）是一个模组，包含一条主线任务和若干支线任务，新增区域、物品、法术，以及许多可供战斗的新生物。它会派你前往古老的精灵聚落阿斯卡瓦，寻找一颗强大的宝石。这个任务类似于《冰风谷》中“心石”宝石的任务，但在这里，你需要在“黑手套”（Gantelet Noir）成员之前找到宝石。在淹没了“斗篷林”矿坑（mines de Bois-Manteau）之后，你的冒险将从纳什凯尔（Nashkel）以北开始，在那里你会遭到黑手套骑士的袭击。",
         "description_meta": {
             "status": "done",
-            "source": "The Stone of Askavar `La pierre d'Askavar` est un mod pour Baldur's Gate I : Tales of the Sword Coast qui comprend une quête principale et plusieurs quêtes secondaires, apporte de nouvelles zones, de nouveaux objets et sorts et aussi de nombreuses nouvelles créatures à combattre. Il vous envoie à la recherche d'une gemme puissante située dans une ancienne communauté elfique d'Askavar. Il ressemble à la quête de la gemme Cœur de pierre d'Icewind Dale, mais ici il s'agit de trouver la gemme avant les membres du Gantelet Noir. Après avoir inondé les mines de Bois-Manteau, votre aventure commence juste au nord de Nashkel, où vous serez attaqués par des chevaliers du Gantelet Noir."
+            "source": "The Stone of Askavar est un mod qui comprend une quête principale et plusieurs quêtes secondaires, apporte de nouvelles zones, de nouveaux objets et sorts et aussi de nombreuses nouvelles créatures à combattre. Il vous envoie à la recherche d'une gemme puissante située dans une ancienne communauté elfique d'Askavar. Il ressemble à la quête de la gemme Cœur de pierre d'Icewind Dale, mais ici il s'agit de trouver la gemme avant les membres du Gantelet Noir. Après avoir inondé les mines de Bois-Manteau, votre aventure commence juste au nord de Nashkel, où vous serez attaqués par des chevaliers du Gantelet Noir."
         },
         "notes": [],
         "notes_meta": {
@@ -28037,9 +28029,9 @@
     {
         "id": 1987,
         "local_name": "QC宗派集合",
-        "description": "这个 mod 添加了受《魔兽世界》和《英雄联盟》启发的新强力套件：战争领主（战士）、银手圣骑士（圣骑士）、自然之心（萨满）和暗夜猎手（盗贼）。它们提供截然不同的玩法：姿态战士、使用印记和光环的圣骑士、弩手以及变形德鲁伊。每个套件都有自己的机制和高阶能力。这些套件有意比原版职业更强大，主要面向使用了提高难度 mod 的游戏。",
+        "description": "这个模组添加了受《魔兽世界》和《英雄联盟》启发的新强力宗派：战争领主（战士，维护于[[2228]]）、白银之手圣骑士（圣武士，维护于[[2226]]）、自然之心（萨满，维护于[[2233]]）以及暗夜猎手（盗贼）。它们提供截然不同的玩法风格：姿态战士、使用封印和光环的圣武士、弩手以及变形德鲁伊。每个宗派都拥有自己的机制和高阶能力。这些宗派刻意比原版职业更强大，主要面向使用了提高难度模组的游戏流程。",
         "description_meta": {
-            "status": "needs_review",
+            "status": "done",
             "source": "Ce mod ajoute de nouveaux kits puissants inspirés de Wolrd of Warcraft et League of Legends : Seigneur de guerre (Guerrier, maintenu dans [[2228]]), Paladin de la Main d'argent (Paladin, maintenu dans [[2226]]), de Cœur de la nature (Shaman, maintenu dans [[2233]]) et Chasseur nocturne (Voleur). Ils proposent des styles de jeu très différents : guerrier à postures, paladin utilisant sceaux et auras, tireur à l'arbalète et druide métamorphe. Chacun possède ses propres mécaniques et capacités de haut niveau. Volontairement plus puissants que les classes originales, ces kits sont surtout destinés aux parties utilisant des mods qui augmentent la difficulté."
         },
         "notes": [],
@@ -28641,7 +28633,7 @@
     },
     {
         "id": 2031,
-        "description": "以下是适用于《异域镇魂曲：增强版》的模组精选。这些组件可以单独选择，彼此不依赖。请自行选择！",
+        "description": "以下是适用于《异域风景：苦难》增强版的模组精选。这些组件可以单独选择，彼此不依赖。请自行选择！",
         "description_meta": {
             "status": "done",
             "source": "Voici une sélection de mods pour PSTEE. Ces composants peuvent être sélectionnés individuellement et ne dépendent pas les uns des autres. Faites votre choix !"
@@ -31444,9 +31436,9 @@
     },
     {
         "id": 2238,
-        "description": "",
+        "description": "这个模组引入了“平民”（Roturier）宗派，它在几乎所有方面都表现平平——除非情况并非如此。该宗派可用于战士、牧师、盗贼和法师职业。|他们是普通市民，通常扮演日常人物——旅店老板、铁匠、朝圣者、街头公告员，以及许多其他角色——在战斗中往往显得脆弱。他们有时也会萌生成为冒险者的念头。然而，由于既没有经验，也不具备在城墙保护之外生存所需的技能，他们学会了绕过或挫败挡在路上的障碍。",
         "description_meta": {
-            "status": "todo",
+            "status": "done",
             "source": "Ce mod introduit le kit de `Roturier`, qui est dans la moyenne à presque tous les égards, sauf quand ce n'est pas le cas. Ce kit est disponible pour les classes de guerrier, de clerc, de voleur et de mage.|Ce sont des citadins ordinaires qui incarnent généralement des personnages du quotidien — aubergistes, forgerons, pèlerins, crieurs publics, et bien d'autres encore — et qui se révèlent souvent vulnérables au combat. Il leur arrive parfois de se mettre en tête de devenir aventuriers. Cependant, ne disposant ni de l'expérience ni des compétences nécessaires pour survivre en dehors de la sécurité des remparts, ils ont appris à contourner ou à déjouer les obstacles qui se dressent sur leur chemin."
         },
         "notes": [],
