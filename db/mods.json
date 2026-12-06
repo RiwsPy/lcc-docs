@@ -11384,7 +11384,7 @@
     {
         "id": 318,
         "name": "Dorn Friendship",
-        "description": "",
+        "description": "Ce mod ajoute une série de dialogues à Dorn. Une fois ce mod installé, vous devriez pouvoir profiter de jusqu'à 15 conversations dans SoA et de jusqu'à 7 dialogues dans ToB.",
         "urls": [
             "https://www.shsforums.net/topic/61619-dorn-friendship-soa-tob/",
             "https://forums.beamdog.com/discussion/86742/",
@@ -16738,7 +16738,7 @@
     },
     {
         "id": 469,
-        "name": "Harden Coonors BG1Tutu-Add-On",
+        "name": "Harden Cooner's BG1Tutu-Add-On",
         "description": "",
         "urls": [
             "http://www.rosenranken.de/index.php?board=36;action=display;threadid=4719"
@@ -16758,7 +16758,8 @@
             "de"
         ],
         "status": [
-            "missing"
+            "missing",
+            "hidden"
         ],
         "last_update": "",
         "compatibilities": {},
@@ -52263,7 +52264,8 @@
             "en"
         ],
         "status": [
-            "unreleased"
+            "unreleased",
+            "hidden"
         ],
         "last_update": "2020-04-16",
         "compatibilities": {},
@@ -64776,7 +64778,7 @@
             "https://github.com/Grammarsalad/Spells_and_Magic/"
         ],
         "categories": [
-            "Gameplay"
+            "Sort et objet"
         ],
         "games": [
             "BGEE",
@@ -65492,7 +65494,7 @@
     {
         "id": 1874,
         "name": "Worldmap IWD EET",
-        "description": "",
+        "description": "C'est un mod conçu pour intégrer les zones et les icônes des campagnes IWD et IWD2 sur la carte du monde de EET.",
         "urls": [
             "https://arcanecoast.ru/forum/viewtopic.php?f=31&t=1247",
             "https://github.com/The-Gate-Project/Worldmap_IWD_EET/"
@@ -66700,7 +66702,7 @@
     {
         "id": 1910,
         "name": "Desire",
-        "description": "",
+        "description": "Desire est une demi-elfe, guerrière/voleuse d'alignement chaotique neutre. Elle pourra rejoindre le groupe dès le prologue.|FOR 15, DEX 14, CON 14, INT 14, SAG 12, CHA 14.",
         "urls": [
             "https://github.com/cmorganbg/Desire_NPC/"
         ],
