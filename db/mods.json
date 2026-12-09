@@ -3885,6 +3885,7 @@
         "description": "Ce mod rapproche 11 PNJ éloignés de la route directe vers Nashkel (Ajantis, Alora, Coran, Eldoth, Faldorn, Kivan, Quayle, Safana, Shar-Teel, Tiax, Viconia) pour faciliter leur recrutement au début du jeu afin de pouvoir davantage varier les équipes. Vous trouverez plus de détails [ici](https://www.anomaly-studios.fr/mods/bg1npcbeg/lisezmoi.html).|Si vous souhaitez installer [[25]], [[1011]] et/ou [[1141]], veuillez installer ces modules avant BG1 NPCs at Beginning. Cela évitera à ce dernier de vous proposer de déplacer des PNJ qui ont déjà été déplacés par un de ces 3 mods avant lui, si vous avez choisi de le faire.",
         "urls": [
             "https://www.baldursgateworld.fr/viewtopic.php?t=25115",
+            "https://www.shsforums.net/topic/54750-bg1-npcs-at-beginning-v30-for-bg1-bgt-and-bgee/",
             "https://www.anomaly-studios.fr/mods/"
         ],
         "categories": [
@@ -19367,8 +19368,7 @@
         "urls": [
             "https://trow.cc/board/showtopic=5471",
             "https://sorcerers.net/Games/dl.php?s=BG2&f=BG2/Improved_Summons.rar",
-            "https://github.com/Plutonium-X/SORTS_Summons",
-			"https://github.com/trow/ImprovedSummons"
+            "https://github.com/trow/ImprovedSummons"
         ],
         "categories": [
             "Sort et objet"
@@ -19390,10 +19390,7 @@
         "safe": 1,
         "languages": [
             "cn",
-            "en",
-            "fr",
-            "ru",
-            "es"
+            "en"
         ],
         "status": [
             "stable"
@@ -20585,7 +20582,7 @@
         "urls": [
             "https://trow.cc/board/showtopic=9083",
             "https://sorcerers.net/Games/dl.php?s=BG2&f=BG2/Jedi_and_Sith.rar",
-			"https://github.com/trow/Jedi-Sith"
+            "https://github.com/trow/Jedi-Sith"
         ],
         "categories": [
             "Kit"
@@ -22344,8 +22341,7 @@
         "description": "Ce mod ajoute cinq nouveaux profils tirés des chapitres interdits (D&D 3e édition) : Disciple de Dispater (guerrier), Disciple de Mammon (voleur), Disciple de Méphistophélès (guerrier), Disciple de Belzébuth (voleur) et Disciple d'Asmodée (prêtre).",
         "urls": [
             "https://trow.cc/board/showtopic=15191",
-            "https://www.shsforums.net/topic/55145-bwp-v112-released/page-6#entry557184",
-			"https://github.com/trow/LOHMod"
+            "https://github.com/trow/LOHMod"
         ],
         "categories": [
             "Kit"
@@ -23406,7 +23402,7 @@
         "description": "Il s'agit de l'un des trois mods de Macholy visant à rendre le jeu plus réaliste. Celui-ci fournit un système de règles permettant aux personnages de se nourrir et de boire. Sans cela, leur constitution diminuera avec le temps.",
         "urls": [
             "https://trow.cc/board/showtopic=20348",
-			"https://github.com/trow/NML"
+            "https://github.com/trow/NML"
         ],
         "categories": [
             "Gameplay"
@@ -23440,7 +23436,7 @@
         "urls": [
             "https://trow.cc/board/showtopic=14514",
             "https://forums.beamdog.com/discussion/88763/",
-			"https://github.com/trow/NMT"
+            "https://github.com/trow/NMT"
         ],
         "categories": [
             "Quête"
@@ -60846,7 +60842,7 @@
             "https://forums.beamdog.com/discussion/74255#Comment_1062831"
         ],
         "categories": [
-            "Gameplay"
+            "Forgeron et marchand"
         ],
         "games": [
             "BG2EE"
@@ -70582,7 +70578,11 @@
             "obsolete"
         ],
         "last_update": "2012-04-01",
-        "compatibilities": {},
+        "compatibilities": {
+            "requires": [
+                799
+            ]
+        },
         "tp2": "anofr"
     },
     {
@@ -77594,7 +77594,7 @@
         "description": "Petit mod de combat inspiré du roman chinois 亵渎 de 烟雨江南. Il ajoute à Shadows of Amn un premier adversaire près de la fontaine de la promenade de Waukyne. Sa défaite permet d’obtenir un anneau de téléportation donnant accès au domaine glacé de Fengyue, où attend un groupe d’ennemis bien plus redoutables, destiné à des personnages du niveau de Throne of Bhaal. Le mod ne comporte pratiquement aucune intrigue et se concentre sur des combats difficiles et des récompenses très puissantes. La composition du groupe ennemi varie selon le niveau de difficulté, certains adversaires n’apparaissant qu’aux difficultés les plus élevées.",
         "urls": [
             "https://trow.cc/board/showtopic=7856",
-			"https://github.com/trow/xiedu"
+            "https://github.com/trow/xiedu"
         ],
         "categories": [
             "Quête"
