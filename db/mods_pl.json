@@ -9992,7 +9992,7 @@
         "description": "",
         "description_meta": {
             "status": "todo",
-            "source": "Ce mod s'efforce de rendre les relations entre PNJ beaucoup plus faciles à gérer, et donc à éviter les conflits."
+            "source": "Ce mod patch le mod [[867]] en permettant de choisir la valeur initiale des relations entre les PNJ et le personnage principal. Cela affectera de nombreuses interactions, à installer en connaissance de cause."
         },
         "notes": [],
         "notes_meta": {
@@ -10732,10 +10732,8 @@
         },
         "notes": [],
         "notes_meta": {
-            "status": "todo",
-            "source": [
-                "Malheureusement, comme souvent avec la production de cet auteur, la qualité de ce mod laisse à désirer."
-            ]
+            "status": "done",
+            "source": []
         }
     },
     {
@@ -22937,6 +22935,7 @@
     },
     {
         "id": 1673,
+        "local_name": "Kontinuální sesílání kouzel",
         "description": "",
         "description_meta": {
             "status": "todo",

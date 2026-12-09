@@ -4747,13 +4747,14 @@
         "description": "Ce mod harmonise et modifie de nombreux PNJ du jeu. Vous pouvez leur attribuer un portrait unique pour l'ensemble de la saga, modifier leur classe ou leur kit.",
         "urls": [
             "https://forums.beamdog.com/discussion/58941/",
-            "https://github.com/mleduque/s9-S9BGEENPCTWEAKS"
+            "https://github.com/smeagolheart/S9BGEENPCTweaks"
         ],
         "categories": [
             "PNJ (autre)"
         ],
         "games": [
             "BGEE",
+            "SoD",
             "BG2EE",
             "EET"
         ],
@@ -4763,14 +4764,14 @@
         "team": [],
         "notes": [],
         "translation_state": "auto",
-        "safe": 1,
+        "safe": 2,
         "languages": [
             "en"
         ],
         "status": [
             "stable"
         ],
-        "last_update": "2021-07-25",
+        "last_update": "2026-11-21",
         "compatibilities": {},
         "tp2": "S9BGEENPCTweaks"
     },
@@ -23472,7 +23473,8 @@
         "name": "Macholy's Teammates fight scripts",
         "description": "Ce mod revisite des scripts de combat, les agrémentant de quelques touches rapides et modes semi-automatiques.",
         "urls": [
-            "https://trow.cc/board/showtopic=15651"
+            "https://trow.cc/board/showtopic=15651",
+            "https://github.com/trow/NMRF-PC"
         ],
         "categories": [
             "Script et tactique"
@@ -23505,7 +23507,8 @@
         "name": "Macholy's Tweak Pack",
         "description": "Il s'agit de l'un des trois mods de Macholy visant à rendre le jeu plus réaliste. Ce mod ajoute de nombreux ajustements au jeu.",
         "urls": [
-            "https://trow.cc/board/showtopic=16579"
+            "https://trow.cc/board/showtopic=16579",
+            "https://github.com/trow/NMTP"
         ],
         "categories": [
             "Gameplay"
@@ -23529,7 +23532,7 @@
         "status": [
             "stable"
         ],
-        "last_update": "2010-12-01",
+        "last_update": "2010-12-19",
         "compatibilities": {},
         "tp2": "NMTP"
     },
@@ -25862,10 +25865,9 @@
     {
         "id": 729,
         "name": "NMR-HAPPY Patch",
-        "description": "Ce mod s'efforce de rendre les relations entre PNJ beaucoup plus faciles à gérer, et donc à éviter les conflits.",
+        "description": "Ce mod patch le mod [[867]] en permettant de choisir la valeur initiale des relations entre les PNJ et le personnage principal. Cela affectera de nombreuses interactions, à installer en connaissance de cause.",
         "urls": [
-            "https://trow.cc/board/showtopic=15430",
-            "https://www.shsforums.net/topic/42220-fixes-for-the-big-fixpack/page-44#entry554012"
+            "https://trow.cc/board/showtopic=15430"
         ],
         "categories": [
             "Gameplay"
@@ -25879,18 +25881,21 @@
         ],
         "team": [],
         "notes": [],
-        "translation_state": "auto",
-        "safe": 0,
+        "translation_state": "n/a",
+        "safe": 2,
         "languages": [
             "cn",
             "en"
         ],
         "status": [
-            "embed"
+            "stable"
         ],
-        "last_update": "2013-01-18",
-        "compatibilities": {},
-        "embedded_in": 1141,
+        "last_update": "2011-04-02",
+        "compatibilities": {
+            "requires": [
+                867
+            ]
+        },
         "tp2": "NMR-HAPPY"
     },
     {
@@ -27766,9 +27771,7 @@
             "temnix"
         ],
         "team": [],
-        "notes": [
-            "Malheureusement, comme souvent avec la production de cet auteur, la qualité de ce mod laisse à désirer."
-        ],
+        "notes": [],
         "translation_state": "auto",
         "safe": 1,
         "languages": [
@@ -28227,7 +28230,7 @@
             "https://github.com/Spellhold-Studios/Miscellaneous/raw/refs/heads/main/mods/parting_ways-v1.exe"
         ],
         "categories": [
-            "Gameplay"
+            "PNJ (autre)"
         ],
         "games": [
             "Tutu",
@@ -28390,7 +28393,7 @@
             "https://www.gibberlings3.net/forums/topic/31431-perilous-streets-mod/"
         ],
         "categories": [
-            "Gameplay"
+            "Script et tactique"
         ],
         "games": [
             "BG",
@@ -28568,7 +28571,7 @@
             "https://forums.beamdog.com/discussion/54950/"
         ],
         "categories": [
-            "Gameplay"
+            "Sort et objet"
         ],
         "games": [
             "BG2EE",
@@ -30743,10 +30746,11 @@
         "name": "Relationship",
         "description": "Il s'agit de l'un des trois mods de Macholy visant à rendre le jeu plus réaliste. Il ajoute un nouveau système qui définit la relation entre le protagoniste et les membres du groupe. À tout moment, vous pouvez entamer une relation d'amitié avec n'importe quel PNJ du jeu. Dans le jeu original, de nombreux ennemis appellent leurs alliés à l'aide. Maintenant, si votre relation avec l'allié de l'ennemi est assez bonne, il n'aidera pas votre ennemi à vous attaquer.|Le mod comprend également une mise à jour du comportement des dragons, des familiers, des spectateurs et de nombreuses autres créatures.",
         "urls": [
-            "https://trow.cc/board/showtopic=15430"
+            "https://trow.cc/board/showtopic=15430",
+            "https://github.com/trow/NMR"
         ],
         "categories": [
-            "Gameplay"
+            "PNJ (autre)"
         ],
         "games": [
             "BG2",
@@ -30766,7 +30770,7 @@
         "status": [
             "stable"
         ],
-        "last_update": "2012-11-16",
+        "last_update": "2011-05-30",
         "compatibilities": {},
         "tp2": "NMR"
     },
@@ -40946,7 +40950,7 @@
             "https://github.com/Spellhold-Studios/Miscellaneous/raw/refs/heads/main/mods/USARF_EN_BETA_V0.01.zip"
         ],
         "categories": [
-            "Gameplay"
+            "Kit"
         ],
         "games": [
             "BG2",
@@ -41767,7 +41771,7 @@
             "https://forums.beamdog.com/discussion/26240/"
         ],
         "categories": [
-            "Gameplay"
+            "Sort et objet"
         ],
         "games": [
             "BG2EE"
@@ -43514,8 +43518,7 @@
             "https://github.com/UnearthedArcana/Will_to_Power/"
         ],
         "categories": [
-            "Kit",
-            "Gameplay"
+            "Kit"
         ],
         "games": [
             "BGEE",
@@ -44964,7 +44967,7 @@
             "https://github.com/ThorThunderfist/Passive-Warrior-HLAs"
         ],
         "categories": [
-            "Gameplay"
+            "Sort et objet"
         ],
         "games": [
             "BG2EE",
@@ -51359,7 +51362,7 @@
             "https://www.nexusmods.com/baldursgate2ee/mods/84"
         ],
         "categories": [
-            "Gameplay"
+            "Sort et objet"
         ],
         "games": [
             "BGEE",
@@ -52312,7 +52315,7 @@
             "https://www.shsforums.net/topic/59233-mod-npc-opine-again/"
         ],
         "categories": [
-            "Gameplay"
+            "PNJ (autre)"
         ],
         "games": [
             "BG"
@@ -52480,7 +52483,7 @@
             "https://github.com/Skitia/SkitiaBG2RomanceTweaks"
         ],
         "categories": [
-            "Gameplay"
+            "PNJ (autre)"
         ],
         "games": [
             "BG2EE"
@@ -53015,7 +53018,7 @@
             "https://github.com/bucketfulofsunshine/bfs-reactivity-pack"
         ],
         "categories": [
-            "Gameplay"
+            "PNJ (autre)"
         ],
         "games": [
             "BGEE",
@@ -53709,7 +53712,8 @@
         "name": "YLItems pack",
         "description": "Ce mod ajoute un marchand aux Cinq Chopes (SoA) et aux Archives de Lazarus (ToB). Celui-ci vend des objets puissants mais pour y accéder, votre réputation doit être très élevée. Notez que ce marchand ne vous présentera ses marchandises qu'une seule et unique fois. Quelques composants supplémentaires sont également proposés.",
         "urls": [
-            "https://trow.cc/board/showtopic=10173"
+            "https://trow.cc/board/showtopic=10173",
+            "https://github.com/trow/YLITEMS"
         ],
         "categories": [
             "Forgeron et marchand"
@@ -56550,7 +56554,7 @@
             "https://github.com/mleduque/kjeron_poison_no_bypass"
         ],
         "categories": [
-            "Gameplay"
+            "Patch non officiel"
         ],
         "games": [
             "BGEE",
@@ -57165,7 +57169,7 @@
             "https://www.gibberlings3.net/forums/topic/25760-multistronghold-components/"
         ],
         "categories": [
-            "Gameplay"
+            "Quête"
         ],
         "games": [
             "BG2",
@@ -58993,7 +58997,7 @@
     },
     {
         "id": 1673,
-        "name": "Kontinuální sesílání kouzel (really force casting)",
+        "name": "Permanent alacrity",
         "description": "Un mod qui donne l'Enchaînement permanent aux mages du groupe. Fichiers à copier dans l'override puis code à taper à la console.",
         "urls": [
             "https://www.sigil.cz/download-modifikace/kontinualni-sesilani-kouzel/"
@@ -61227,7 +61231,7 @@
             "https://forums.beamdog.com/discussion/87125"
         ],
         "categories": [
-            "Gameplay"
+            "Sort et objet"
         ],
         "games": [
             "EET",
@@ -62273,7 +62277,7 @@
             "https://github.com/Gibberlings3/Project_Javelin/"
         ],
         "categories": [
-            "Gameplay"
+            "Sort et objet"
         ],
         "games": [
             "Tutu",
@@ -64430,7 +64434,7 @@
             "https://github.com/Llewren/SmolderingTweaks/"
         ],
         "categories": [
-            "Gameplay"
+            "Sort et objet"
         ],
         "games": [
             "BGEE",
@@ -66291,7 +66295,7 @@
             "https://github.com/the-overdriven/bg-random-loot/"
         ],
         "categories": [
-            "Gameplay"
+            "PNJ (autre)"
         ],
         "games": [
             "BGEE"
@@ -66905,7 +66909,7 @@
             "https://github.com/lambda-dom/spell_rev_rev/"
         ],
         "categories": [
-            "Gameplay"
+            "Sort et objet"
         ],
         "games": [
             "BGEE",
@@ -66941,7 +66945,7 @@
             "https://github.com/lambda-dom/spell_revisions/"
         ],
         "categories": [
-            "Gameplay"
+            "Sort et objet"
         ],
         "games": [
             "BGEE",
@@ -72663,7 +72667,7 @@
             "https://github.com/TheArtisanBG/Artisan-HLAs"
         ],
         "categories": [
-            "Gameplay"
+            "Sort et objet"
         ],
         "games": [
             "BG2EE",
@@ -72701,8 +72705,7 @@
             "https://github.com/TheArtisanBG/The-Artisan-s-Armory"
         ],
         "categories": [
-            "Sort et objet",
-            "Gameplay"
+            "Sort et objet"
         ],
         "games": [
             "BGEE",
@@ -75887,7 +75890,7 @@
             "https://trow.cc/board/showtopic=6173"
         ],
         "categories": [
-            "Gameplay"
+            "Kit"
         ],
         "games": [
             "BG2"
@@ -76540,7 +76543,7 @@
         ],
         "categories": [
             "Forgeron et marchand",
-            "Gameplay"
+            "Sort et objet"
         ],
         "games": [
             "BG2EE",
@@ -77692,7 +77695,7 @@
             "https://trow.cc/board/showtopic=53162"
         ],
         "categories": [
-            "Gameplay"
+            "Kit"
         ],
         "games": [
             "BGEE",

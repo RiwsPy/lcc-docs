@@ -10388,8 +10388,8 @@
         "id": 729,
         "description": "这个模组致力于简化NPC之间的关系管理，从而避免冲突。",
         "description_meta": {
-            "status": "done",
-            "source": "Ce mod s'efforce de rendre les relations entre PNJ beaucoup plus faciles à gérer, et donc à éviter les conflits."
+            "status": "needs_review",
+            "source": "Ce mod patch le mod [[867]] en permettant de choisir la valeur initiale des relations entre les PNJ et le personnage principal. Cela affectera de nombreuses interactions, à installer en connaissance de cause."
         },
         "notes": [],
         "notes_meta": {
@@ -11158,14 +11158,10 @@
             "status": "done",
             "source": "Ce petit mod limite à 1 heure de jeu le temps que vous pouvez passer à Château-Suif avant de le quitter. Passé ce délai, vous aurez une très mauvaise surprise."
         },
-        "notes": [
-            "不幸的是，和这位作者的其他作品一样，这个模组的质量不尽如人意。"
-        ],
+        "notes": [],
         "notes_meta": {
             "status": "done",
-            "source": [
-                "Malheureusement, comme souvent avec la production de cet auteur, la qualité de ce mod laisse à désirer."
-            ]
+            "source": []
         }
     },
     {

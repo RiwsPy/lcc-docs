@@ -10274,10 +10274,13 @@
     },
     {
         "id": 729,
-        "description": "This mod strives to make relationships between NPCs much easier to manage, and thus avoid conflicts.",
+        "team": [
+            "Nameless One"
+        ],
+        "description": "This mod patches mod [[867]], allowing you to choose the initial value of the relationships between the NPCs and the main character. This will affect numerous interactions, so please install it with full awareness of the implications.",
         "description_meta": {
             "status": "needs_review",
-            "source": "Ce mod s'efforce de rendre les relations entre PNJ beaucoup plus faciles à gérer, et donc à éviter les conflits."
+            "source": "Ce mod patch le mod [[867]] en permettant de choisir la valeur initiale des relations entre les PNJ et le personnage principal. Cela affectera de nombreuses interactions, à installer en connaissance de cause."
         },
         "notes": [],
         "notes_meta": {
@@ -11037,14 +11040,10 @@
             "status": "needs_review",
             "source": "Ce petit mod limite à 1 heure de jeu le temps que vous pouvez passer à Château-Suif avant de le quitter. Passé ce délai, vous aurez une très mauvaise surprise."
         },
-        "notes": [
-            "Unfortunately, as is often the case with this author's work, the quality of this mod leaves much to be desired."
-        ],
+        "notes": [],
         "notes_meta": {
-            "status": "needs_review",
-            "source": [
-                "Malheureusement, comme souvent avec la production de cet auteur, la qualité de ce mod laisse à désirer."
-            ]
+            "status": "done",
+            "source": []
         }
     },
     {
@@ -23496,7 +23495,7 @@
     },
     {
         "id": 1673,
-        "description": "A mod that gives permanent chaining to party mages. Files to be copied into the override, then code to be typed at the console.",
+        "description": "A mod that gives permanent Alacrity to party mages. Files to be copied into the override, then code to be typed at the console.",
         "description_meta": {
             "status": "needs_review",
             "source": "Un mod qui donne l'Enchaînement permanent aux mages du groupe. Fichiers à copier dans l'override puis code à taper à la console."
