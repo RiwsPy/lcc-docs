@@ -155,3 +155,9 @@ class Test_minify_url:
         expected_value = url
 
         assert minify_url(url) == expected_value
+
+    def test_trow_forum(self):
+        url = "https://trow.cc/board/index.php?showtopic=1234"
+        expected_value = "https://trow.cc/board/showtopic=1234"
+
+        assert minify_url(url) == expected_value

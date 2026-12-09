@@ -182,6 +182,8 @@ def minify_url(url: str) -> str:
         url = gib_net.sub(r"\1l", url)
     elif url.startswith("https://shsforums.net/"):
         url = shs_net.sub(r"\1l", url)
+    elif url.startswith("https://trow.cc/board/index.php?"):
+        url = url.replace("https://trow.cc/board/index.php?", "https://trow.cc/board/")
 
     return url.removesuffix("/")
 
