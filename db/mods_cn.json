@@ -560,8 +560,8 @@
         ],
         "description": "这个模组也可以独立于 [[1157]] 安装，但其目的是恢复后者未使用的内容；从这个意义上说，将它与 [[1157]] 配合使用是很有趣的。",
         "description_meta": {
-            "status": "done",
-            "source": "Pouvant être également installé indépendamment d'[[1157]], ce mod a toutefois pour vocation de restaurer du contenu non exploité par ce dernier ; dans ce sens il est donc intéressant de le coupler à [[1157]]."
+            "status": "needs_review",
+            "source": "Ce mod rétablit littéralement tous les sons inutilisés ainsi que certains personnages ou lieux mineurs qui avaient été supprimés. Dans ses dernières versions, il est devenu le second plus jeune et plus impétueux de [[1157]]."
         },
         "notes": [],
         "notes_meta": {
@@ -5028,8 +5028,8 @@
         "id": 352,
         "description": "这个模组允许在所有IE游戏（博德之门，博德之门Ⅱ，冰风谷，冰风谷2和异域风景：苦难）中获得每级最高生命值，并且法术学习不会失败。",
         "description_meta": {
-            "status": "done",
-            "source": "Ce mod permettait d'obtenir un maximum de PV par niveau et aucun échec dans l'apprentissage des sorts dans tous les jeux IE (BG, BG2, IWD, IWD2 et PsT)."
+            "status": "needs_review",
+            "source": "Ce mod permet d'obtenir un maximum de PV par niveau et aucun échec dans l'apprentissage des sorts."
         },
         "notes": [],
         "notes_meta": {
@@ -5718,14 +5718,10 @@
             "status": "done",
             "source": "Version allégée du mod [[408]], ce mod est destiné à ceux qui veulent jouer à Baldur's Gate sans souffrir de la faible vitesse de déplacement des personnages en modifiant la vitesse de déplacement des personnages équipés de bottes. Il reprend aussi une partie des capacités de l'original (notamment les portraits, le niveau de recrutement des PNJ, les limites de stockage...)."
         },
-        "notes": [
-            "它可以通过 IEES 或 IE Editor Pro 安装。"
-        ],
+        "notes": [],
         "notes_meta": {
             "status": "done",
-            "source": [
-                "Il s'installe avec IEES ou IE Editor Pro."
-            ]
+            "source": []
         }
     },
     {
@@ -5830,14 +5826,10 @@
             "status": "done",
             "source": "Ce mod modifie plusieurs éléments du jeu : les personnages sont tous recrutés à leur niveau le plus faible (pas d'adaptation au niveau du personnage principal), les tomes de caractéristiques sont remplacés par des objets spécifiques à chaque classe, les bijoux offrent tous des bonus (CA, résistance...), les bottes ajoutent des bonus de vitesse de déplacement. Il ajoute aussi des portraits de personnage repris de BG2, de nouveaux objets répartis un peu partout (notamment sur des adversaires ou dans des magasins). Il améliore certains adversaires pour corser les combats. Il modifie les animations de quelques sorts.|Enfin le mod augmente la capacité de stockage des munitions, augmente la limite d'expérience, permet de gagner le maximum de points de vie au changement de niveau. Il intègre également le patch [[2017]]."
         },
-        "notes": [
-            "它可以通过 IEES 或 IE Editor Pro 安装。"
-        ],
+        "notes": [],
         "notes_meta": {
             "status": "done",
-            "source": [
-                "Le mod s'installe avec IEES ou IE Editor Pro."
-            ]
+            "source": []
         }
     },
     {
@@ -13988,14 +13980,10 @@
             "status": "done",
             "source": "Ce mod ajoute le nouveau sort \"Puissance des Arcanes\" qui permet à un magicien de se rappeler un sort de niveau 9 déjà lancé."
         },
-        "notes": [
-            "这个模组是.tbg格式，需要IEEP才能安装。"
-        ],
+        "notes": [],
         "notes_meta": {
             "status": "done",
-            "source": [
-                "Ce mod est au format tbg et nécessite IEEP pour s'installer."
-            ]
+            "source": []
         }
     },
     {
@@ -16526,8 +16514,8 @@
         "id": 1157,
         "description": "此模组旨在弥补BioWare计划中从未实现的一些任务的缺失，例如布布的绑架事件。它还添加了两个职业配置（复仇者和嗜血者）和一些肖像。",
         "description_meta": {
-            "status": "done",
-            "source": "Ce mod a pour but de pallier l'absence de certaines quêtes prévues par Bioware et qui n'ont jamais été réalisées, comme l'enlèvement de Bouh. Il ajoute également deux profils (Justicier et Sanguinaire) kits et quelques portraits."
+            "status": "needs_review",
+            "source": "Ce mod a pour but de pallier les quêtes laissées en suspens, à régler les détails non terminés et à redonner tout son sens au contenu qui avait été simplifié à l'extrême, comme l'enlèvement de Bouh. Il ajoute également deux kits (Justicier et Sanguinaire) et quelques portraits."
         },
         "notes": [],
         "notes_meta": {
@@ -21253,8 +21241,8 @@
         "id": 1490,
         "description": "此模组非常模块化地解决了你对伏击免疫的偏好问题。人们常常抱怨无法伏击刺杀许多敌人，即使在《巴尔王座》中也是如此，这削弱了本已偏弱的盗贼（尤其是单一职业盗贼）的威力，而这些攻击是他们卓越并能在战斗中做出重大贡献的主要，甚至是唯一手段。",
         "description_meta": {
-            "status": "done",
-            "source": "Ce mod répond de façon très modulaire à vos préférences en ce qui concerne l'immunité aux attaques sournoises. On se plaint souvent de ne pas pouvoir sournoisement poignarder de nombreux ennemis, y compris dans ToB, ce qui réduit la puissance des Voleurs (surtout en classe unique), qui sont déjà sous-puissants, alors que ces coups sont l'un des principaux, voire le seul moyen d'exceller et d'apporter une contribution majeure au combat."
+            "status": "needs_review",
+            "source": "Ce mod répond de façon très modulaire à vos préférences en ce qui concerne l'immunité aux attaques sournoises. On se plaint souvent de ne pas pouvoir sournoisement poignarder de nombreux ennemis, y compris dans ToB, ce qui réduit la puissance des Voleurs (surtout mono-classé), qui sont déjà sous-puissants, alors que ces coups sont l'un des principaux, voire le seul moyen d'exceller et d'apporter une contribution majeure au combat."
         },
         "notes": [],
         "notes_meta": {
@@ -24021,8 +24009,8 @@
         "id": 1689,
         "description": "入侵已经开始了……这个模组将烛堡中的一些NPC和生物替换为眼魔。|下载链接在主题的最后几条留言中。",
         "description_meta": {
-            "status": "done",
-            "source": "L'invasion a commencé... Ce mod replace certains pnjs et créature de Château-Suif par des Tyrannoeils.|Le lien de téléchargement se trouve dans les derniers messages du fil."
+            "status": "needs_review",
+            "source": "L'invasion a commencé... Ce mod replace certains pnjs et créatures de Château-Suif par des Tyrannœils."
         },
         "notes": [],
         "notes_meta": {
@@ -24152,7 +24140,7 @@
         "description": "这个模组在博德之门增强版中重现了“狂怒之心”的规则。既然博德之门增强版已经包含了《巴尔王座》的难度模式，为什么还要用这个模组？首先，因为这个模组允许在游戏中更改难度，而《巴尔王座》模式不允许。其次，作者在同一主题中发布了一个“精简版”模组，其中怪物的生命值减半。",
         "description_meta": {
             "status": "done",
-            "source": "Ce mod recrée les règles de Heart of Fury dans BGEE. Pourquoi utiliser ce mod alors que BGEE inclut le mode de difficulté Legacy of Bhaal ?. Premièrement parce que ce mod autorise à changer la difficulté en jeu, ce que LOB n'autorise pas. Deuxièmement parce que l'auteur à posté dans le même sujet un mod en version \"lite\" dans lequel les points de vie des monstres sont divisés par deux."
+            "source": "Ce mod recrée les règles de Heart of Fury dans BGEE. Pourquoi utiliser ce mod alors que BGEE inclut le mode de difficulté Legacy of Bhaal ? Premièrement parce que ce mod autorise à changer la difficulté en jeu, ce que LOB n'autorise pas. Deuxièmement parce que l'auteur a posté dans le même sujet un mod en version \"lite\" dans lequel les points de vie des monstres sont divisés par deux."
         },
         "notes": [],
         "notes_meta": {
@@ -24165,7 +24153,7 @@
         "description": "这个模组修正了“偷袭者短剑”，使其符合其《龙与地下城》桌面版规则。它变成了一把+2的武器，如果由盗贼佩戴，会施加额外的加值：偷袭命中+2，偷袭攻击调整值+1。",
         "description_meta": {
             "status": "done",
-            "source": "Ce mod corrige l'Epée courte d'attaque sournoise pour quelle corresponde à ses caractéristique pnp. Elle devient une arme +2 qui applique des bonus supplémentaires si elle est portée par un voleur : +2 supplémentaire au toucher et +1 au modificateur d'attaque sournoise."
+            "source": "Ce mod corrige l'Epée courte d'attaque sournoise pour quelle corresponde à ses caractéristiques pnp. Elle devient une arme +2 qui applique des bonus supplémentaires si elle est portée par un voleur : +2 supplémentaire au toucher et +1 au modificateur d'attaque sournoise."
         },
         "notes": [],
         "notes_meta": {
@@ -24605,8 +24593,8 @@
         "id": 1734,
         "description": "这本书可以通过控制台或[[345]]给予，可以让你随心所欲地施放任何奥术或神术法术，或者获得如连锁攻击、即时行动或永久凯伊等能力。",
         "description_meta": {
-            "status": "done",
-            "source": "Ce livre à se donner à la console ou avec [[345]] permet de lancer n'importe quel sort arcanique ou clerical à volonté ou de se donner des capacités telles que Enchaînement, UAI ou Kaï permanentes."
+            "status": "needs_review",
+            "source": "Ce livre à se donner à la console (`a#spbook`) ou avec [[345]] permet de lancer n'importe quel sort arcanique ou clerical à volonté ou de se donner des capacités telles que Enchaînement, Utilisation d'objet ou Kaï."
         },
         "notes": [],
         "notes_meta": {
@@ -27077,8 +27065,8 @@
         "id": 1915,
         "description": "这是一个基于模组[[608]]（该模组目前似乎已被弃用）进行修订和调整职业的模组。目前，仅涉及圣武士和游侠职业。",
         "description_meta": {
-            "status": "done",
-            "source": "Un mod qui révise et ajuste les classes, dans la lignée du mod [[608]], désormais apparemment abandonné. Pour l'instant, seuls les paladins et les rôdeurs sont concernés."
+            "status": "needs_review",
+            "source": "Un mod qui révise et ajuste les classes, dans la lignée du mod [[608]], visiblement abandonné. Pour l'instant, seuls les paladins et les rôdeurs sont intégralement traités, tandis que les HLA des Mages et des Sorciers comportent des ajustements inspirés de [[865]]."
         },
         "notes": [],
         "notes_meta": {

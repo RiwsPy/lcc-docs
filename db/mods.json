@@ -369,7 +369,8 @@
         "languages": [],
         "status": [
             "missing",
-            "embed"
+            "embed",
+            "hidden"
         ],
         "last_update": "2015-03-14",
         "compatibilities": {},
@@ -1337,13 +1338,13 @@
     {
         "id": 38,
         "name": "Almateria's Restoration Project",
-        "description": "Pouvant être également installé indépendamment d'[[1157]], ce mod a toutefois pour vocation de restaurer du contenu non exploité par ce dernier ; dans ce sens il est donc intéressant de le coupler à [[1157]].",
+        "description": "Ce mod rétablit littéralement tous les sons inutilisés ainsi que certains personnages ou lieux mineurs qui avaient été supprimés. Dans ses dernières versions, il est devenu le second plus jeune et plus impétueux de [[1157]].",
         "urls": [
             "https://www.shsforums.net/topic/60092-almaterias-restoration-project-overwiev/",
             "https://github.com/Spellhold-Studios/Almateria-Restoration-Project/"
         ],
         "categories": [
-            "Gameplay"
+            "Patch non officiel"
         ],
         "games": [
             "BG2",
@@ -5232,7 +5233,7 @@
         "name": "Baldur's Gate Fixpack",
         "description": "Ce projet avait pour ambition de corriger les divers bugs et dysfonctionnements trouvés dans BG et son extension. Bien que pas terminé, ce pack regroupe tous les correctifs de [[2017]] et certains ajustements du [[336]].",
         "urls": [
-            "https://github.com/Sasha-alTherin/BGFixPack"
+            "https://github.com/BinBashBanana/BGFixPack"
         ],
         "categories": [
             "Patch non officiel"
@@ -7660,7 +7661,7 @@
             "https://github.com/Spellhold-Studios/Miscellaneous/raw/refs/heads/main/mods/Cerberus-v1.06.zip"
         ],
         "categories": [
-            "Gameplay"
+            "PNJ One Day"
         ],
         "games": [
             "BG2",
@@ -8096,8 +8097,7 @@
             "https://github.com/Spellhold-Studios/Check-the-Bodies"
         ],
         "categories": [
-            "Quête",
-            "Gameplay"
+            "Quête"
         ],
         "games": [
             "BG2",
@@ -10613,8 +10613,7 @@
             "https://github.com/Raduziel/Deities-Of-Faerun"
         ],
         "categories": [
-            "Kit",
-            "Gameplay"
+            "Kit"
         ],
         "games": [
             "BGEE",
@@ -12557,7 +12556,7 @@
     {
         "id": 352,
         "name": "Easy Core Rules",
-        "description": "Ce mod permettait d'obtenir un maximum de PV par niveau et aucun échec dans l'apprentissage des sorts dans tous les jeux IE (BG, BG2, IWD, IWD2 et PsT).",
+        "description": "Ce mod permet d'obtenir un maximum de PV par niveau et aucun échec dans l'apprentissage des sorts.",
         "urls": [
             "https://forum.sigil.cz/viewtopic.php?t=894",
             "https://www.sigil.cz/download-modifikace/easy-core-rules/"
@@ -14166,7 +14165,7 @@
         ],
         "categories": [
             "Kit",
-            "Gameplay"
+            "Sort et objet"
         ],
         "games": [
             "BGEE",
@@ -14209,7 +14208,7 @@
             "https://github.com/Spellhold-Studios/Miscellaneous/raw/refs/heads/main/mods/fakeimport.zip"
         ],
         "categories": [
-            "Gameplay"
+            "Sort et objet"
         ],
         "games": [
             "BG2",
@@ -14317,9 +14316,7 @@
             "Eirinjas"
         ],
         "team": [],
-        "notes": [
-            "Il s'installe avec IEES ou IE Editor Pro."
-        ],
+        "notes": [],
         "translation_state": "n/a",
         "safe": 0,
         "languages": [],
@@ -14327,7 +14324,11 @@
             "obsolete"
         ],
         "last_update": "2005-11-01",
-        "compatibilities": {},
+        "compatibilities": {
+            "requires": [
+                "IEES/IEEP"
+            ]
+        },
         "tp2": "non-weidu"
     },
     {
@@ -14586,9 +14587,7 @@
             "Jason Higgins"
         ],
         "team": [],
-        "notes": [
-            "Le mod s'installe avec IEES ou IE Editor Pro."
-        ],
+        "notes": [],
         "translation_state": "n/a",
         "safe": 0,
         "languages": [],
@@ -14596,7 +14595,11 @@
             "obsolete"
         ],
         "last_update": "2008-01-01",
-        "compatibilities": {},
+        "compatibilities": {
+            "requires": [
+                "IEES/IEEP"
+            ]
+        },
         "tp2": "non-weidu"
     },
     {
@@ -19993,7 +19996,7 @@
             "https://github.com/FredrikLindgren/randomiser"
         ],
         "categories": [
-            "Gameplay"
+            "Sort et objet"
         ],
         "games": [
             "BG",
@@ -34859,9 +34862,7 @@
             "Finrod Felagund"
         ],
         "team": [],
-        "notes": [
-            "Ce mod est au format tbg et nécessite IEEP pour s'installer."
-        ],
+        "notes": [],
         "translation_state": "auto",
         "safe": 0,
         "languages": [
@@ -41274,13 +41275,13 @@
     {
         "id": 1157,
         "name": "Unfinished Business",
-        "description": "Ce mod a pour but de pallier l'absence de certaines quêtes prévues par Bioware et qui n'ont jamais été réalisées, comme l'enlèvement de Bouh. Il ajoute également deux profils (Justicier et Sanguinaire) kits et quelques portraits.",
+        "description": "Ce mod a pour but de pallier les quêtes laissées en suspens, à régler les détails non terminés et à redonner tout son sens au contenu qui avait été simplifié à l'extrême, comme l'enlèvement de Bouh. Il ajoute également deux kits (Justicier et Sanguinaire) et quelques portraits.",
         "urls": [
             "https://www.pocketplane.net/unfinished-business/",
             "https://github.com/Pocket-Plane-Group/UnfinishedBusiness"
         ],
         "categories": [
-            "Quête",
+            "Patch non officiel",
             "Kit"
         ],
         "games": [
@@ -44519,7 +44520,7 @@
             "https://github.com/btigi/iiKeyNames"
         ],
         "categories": [
-            "Gameplay"
+            "Sort et objet"
         ],
         "games": [
             "BG2",
@@ -45455,7 +45456,7 @@
             "https://github.com/BardezAnAvatar/BGEE-Caster-Crafting"
         ],
         "categories": [
-            "Gameplay"
+            "Sort et objet"
         ],
         "games": [
             "BGEE",
@@ -49740,7 +49741,7 @@
             "https://forums.beamdog.com/discussion/30322/"
         ],
         "categories": [
-            "Gameplay"
+            "PNJ (autre)"
         ],
         "games": [
             "BGEE"
@@ -52909,7 +52910,7 @@
     {
         "id": 1490,
         "name": "Can I stab you?",
-        "description": "Ce mod répond de façon très modulaire à vos préférences en ce qui concerne l'immunité aux attaques sournoises. On se plaint souvent de ne pas pouvoir sournoisement poignarder de nombreux ennemis, y compris dans ToB, ce qui réduit la puissance des Voleurs (surtout en classe unique), qui sont déjà sous-puissants, alors que ces coups sont l'un des principaux, voire le seul moyen d'exceller et d'apporter une contribution majeure au combat.",
+        "description": "Ce mod répond de façon très modulaire à vos préférences en ce qui concerne l'immunité aux attaques sournoises. On se plaint souvent de ne pas pouvoir sournoisement poignarder de nombreux ennemis, y compris dans ToB, ce qui réduit la puissance des Voleurs (surtout mono-classé), qui sont déjà sous-puissants, alors que ces coups sont l'un des principaux, voire le seul moyen d'exceller et d'apporter une contribution majeure au combat.",
         "urls": [
             "https://www.gibberlings3.net/forums/topic/38971-kaelyns-backstab-immunity-tweaks-zs_canistabyou/",
             "https://github.com/szaumoor/ZS_CanIStabYou-Mod"
@@ -53606,7 +53607,7 @@
             "https://github.com/Spellhold-Studios/BGT-Spawn-Tweak"
         ],
         "categories": [
-            "Gameplay"
+            "Script et tactique"
         ],
         "games": [
             "BGT"
@@ -59195,7 +59196,7 @@
             "https://forums.beamdog.com/discussion/83289"
         ],
         "categories": [
-            "Gameplay"
+            "Script et tactique"
         ],
         "games": [
             "PSTEE"
@@ -59484,12 +59485,12 @@
     {
         "id": 1689,
         "name": "Beholder Invasion",
-        "description": "L'invasion a commencé... Ce mod replace certains pnjs et créature de Château-Suif par des Tyrannoeils.|Le lien de téléchargement se trouve dans les derniers messages du fil.",
+        "description": "L'invasion a commencé... Ce mod replace certains pnjs et créatures de Château-Suif par des Tyrannœils.",
         "urls": [
             "https://forums.beamdog.com/discussion/22147"
         ],
         "categories": [
-            "Gameplay"
+            "Script et tactique"
         ],
         "games": [
             "BGEE"
@@ -59800,7 +59801,7 @@
     {
         "id": 1699,
         "name": "Heart of Fury mode emulator",
-        "description": "Ce mod recrée les règles de Heart of Fury dans BGEE. Pourquoi utiliser ce mod alors que BGEE inclut le mode de difficulté Legacy of Bhaal ?. Premièrement parce que ce mod autorise à changer la difficulté en jeu, ce que LOB n'autorise pas. Deuxièmement parce que l'auteur à posté dans le même sujet un mod en version \"lite\" dans lequel les points de vie des monstres sont divisés par deux.",
+        "description": "Ce mod recrée les règles de Heart of Fury dans BGEE. Pourquoi utiliser ce mod alors que BGEE inclut le mode de difficulté Legacy of Bhaal ? Premièrement parce que ce mod autorise à changer la difficulté en jeu, ce que LOB n'autorise pas. Deuxièmement parce que l'auteur a posté dans le même sujet un mod en version \"lite\" dans lequel les points de vie des monstres sont divisés par deux.",
         "urls": [
             "https://forums.beamdog.com/discussion/33942"
         ],
@@ -59828,7 +59829,7 @@
     {
         "id": 1700,
         "name": "Short Sword of Backstabbing (PnP)",
-        "description": "Ce mod corrige l'Epée courte d'attaque sournoise pour quelle corresponde à ses caractéristique pnp. Elle devient une arme +2 qui applique des bonus supplémentaires si elle est portée par un voleur : +2 supplémentaire au toucher et +1 au modificateur d'attaque sournoise.",
+        "description": "Ce mod corrige l'Epée courte d'attaque sournoise pour quelle corresponde à ses caractéristiques pnp. Elle devient une arme +2 qui applique des bonus supplémentaires si elle est portée par un voleur : +2 supplémentaire au toucher et +1 au modificateur d'attaque sournoise.",
         "urls": [
             "https://forums.beamdog.com/discussion/64157"
         ],
@@ -60870,7 +60871,7 @@
     {
         "id": 1734,
         "name": "Infinite Spells for BG2EE/EET",
-        "description": "Ce livre à se donner à la console ou avec [[345]] permet de lancer n'importe quel sort arcanique ou clerical à volonté ou de se donner des capacités telles que Enchaînement, UAI ou Kaï permanentes.",
+        "description": "Ce livre à se donner à la console (`a#spbook`) ou avec [[345]] permet de lancer n'importe quel sort arcanique ou clerical à volonté ou de se donner des capacités telles que Enchaînement, Utilisation d'objet ou Kaï.",
         "urls": [
             "https://forums.beamdog.com/discussion/75309"
         ],
@@ -62883,7 +62884,7 @@
         ],
         "categories": [
             "Interface",
-            "Gameplay"
+            "Sort et objet"
         ],
         "games": [
             "BGEE",
@@ -64712,7 +64713,6 @@
             "https://github.com/Grammarsalad/EE_Crafting/"
         ],
         "categories": [
-            "Gameplay",
             "Sort et objet"
         ],
         "games": [
@@ -66864,7 +66864,7 @@
     {
         "id": 1915,
         "name": "Class Revisions",
-        "description": "Un mod qui révise et ajuste les classes, dans la lignée du mod [[608]], désormais apparemment abandonné. Pour l'instant, seuls les paladins et les rôdeurs sont concernés.",
+        "description": "Un mod qui révise et ajuste les classes, dans la lignée du mod [[608]], visiblement abandonné. Pour l'instant, seuls les paladins et les rôdeurs sont intégralement traités, tandis que les HLA des Mages et des Sorciers comportent des ajustements inspirés de [[865]].",
         "urls": [
             "https://github.com/lambda-dom/class_revisions/"
         ],
@@ -66882,12 +66882,12 @@
         "team": [],
         "notes": [],
         "translation_state": "auto",
-        "safe": 2,
+        "safe": 1,
         "languages": [
             "en"
         ],
         "status": [
-            "stable"
+            "beta"
         ],
         "last_update": "2026-01-09",
         "compatibilities": {
@@ -68897,8 +68897,7 @@
             "https://www.nexusmods.com/baldursgate/mods/89/"
         ],
         "categories": [
-            "Sort et objet",
-            "Gameplay"
+            "Sort et objet"
         ],
         "games": [
             "BGEE"
@@ -70416,7 +70415,7 @@
             "https://forums.beamdog.com/discussion/61898/tressets-choice-tweaks/p5/#Comment_1164166"
         ],
         "categories": [
-            "Gameplay"
+            "Sort et objet"
         ],
         "games": [
             "BGEE",
@@ -74853,7 +74852,7 @@
             "https://github.com/Greener-Mods/High-Level-Ability-Revision"
         ],
         "categories": [
-            "Gameplay"
+            "Sort et objet"
         ],
         "games": [
             "BG2EE"

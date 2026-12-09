@@ -91,7 +91,7 @@
     },
     {
         "id": 7,
-        "description": "This little mod has two components:|- The first removes \"main area\" status from certain maps, removing the need to reunite the party to go elsewhere. Note that this also disables automatic registration when changing areas. This concerns Tazok's tent in the bandit camp (combat inside can be continued outside, with enemies pursuing characters if the inside area is still active - there's always a party member inside). The Thieves' Maze becomes an extension of the Thieves' Guild upstairs, and you can lead difficult monsters to the Thieves' Swords. You can also take your party in and out of the Friendly Arm Inn separately (Tarnesh can chase you there). Ditto for the Temple of Bhaal in the Underground City (you can lure Sarevok and his henchmen outside).|- the second modifies all detectable traps on the ground so that they also react to the passage of enemies and NPCs, not just to the party: free to plan ambushes.",
+        "description": "This little mod has two components:|- The first removes \"master area\" status from certain maps, removing the need to reunite the party to go elsewhere. Note that this also disables automatic registration when changing areas. This concerns Tazok's tent in the bandit camp (combat inside can be continued outside, with enemies pursuing characters if the inside area is still active - there's always a party member inside). The Thieves' Maze becomes an extension of the Thieves' Guild upstairs, and you can lead difficult monsters to the Thieves' Swords. You can also take your party in and out of the Friendly Arm Inn separately (Tarnesh can chase you there). Ditto for the Temple of Bhaal in the Underground City (you can lure Sarevok and his henchmen outside).|- the second modifies all detectable traps on the ground so that they also react to the passage of enemies and NPCs, not just to the party: free to plan ambushes.",
         "description_meta": {
             "status": "needs_review",
             "source": "Ce petit mod dispose de deux composants :|- Le premier enlève le statut de \"zone principale\" à certaines cartes, supprimant ainsi l'obligation de réunir le groupe pour aller ailleurs. Notez que cela désactive aussi l'enregistrement automatique lors du changement de zone. Cela concerne la tente de Tazok dans le camp de bandits (Le combat à l'intérieur peut être continué à l'extérieur, les ennemis poursuivant des personnages si la zone intérieure est toujours active - il y a toujours un membre du groupe à l'intérieur). Le labyrinthe des voleurs devient une extension de la guilde des voleurs à l'étage, et vous pouvez conduire des monstres difficiles jusqu'aux épées des voleurs. Vous pouvez aussi faire entrer et sortir séparément les membres de votre groupe de l'auberge du Bras amical (Tarnesh peut vous y poursuivre). Idem pour le Temple de Bhaal dans la Cité souterraine (vous pouvez attirer Sarevok et ses sbires à l'extérieur).|- le second modifie tous les pièges détectables au sol pour qu'ils réagissent aussi au passage des ennemis et des PNJ, pas seulement au groupe : libre à vous de planifier des embuscades."
@@ -545,10 +545,10 @@
     },
     {
         "id": 38,
-        "description": "This mod can also be installed independently of [[1157]], but its purpose is to restore content not exploited by the latter; in this sense, it's worth pairing it with [[1157]].",
+        "description": "This mod restores literally all unused sounds as well as some minor cut characters or locations. In recent iterations it evolved into the younger, brasher sidekick of [[1157]].",
         "description_meta": {
-            "status": "needs_review",
-            "source": "Pouvant être également installé indépendamment d'[[1157]], ce mod a toutefois pour vocation de restaurer du contenu non exploité par ce dernier ; dans ce sens il est donc intéressant de le coupler à [[1157]]."
+            "status": "done",
+            "source": "Ce mod rétablit littéralement tous les sons inutilisés ainsi que certains personnages ou lieux mineurs qui avaient été supprimés. Dans ses dernières versions, il est devenu le second plus jeune et plus impétueux de [[1157]]."
         },
         "notes": [],
         "notes_meta": {
@@ -2204,16 +2204,16 @@
     },
     {
         "id": 154,
-        "description": "This mod was written in recognition of the fact that players sometimes find themselves without money. Next to the Iron Throne headquarters is a locked building teeming with ogre mages. This is the ducal bank at Baldur's Gate, which was out of commission following a robbery by ogres. Return to the building a day after killing the ogres, and the bank will be operational again. Go upstairs and open an account with Manager Billboo. After the Siege of Dragonspear campaign opens, he'll be waiting for you by the bank, so you can withdraw your money if you wish.",
+        "description": "The main idea of this mod is a thought, that often player is left without money. And it's stupid that there is not a single bank in the big city of Baldur's Gate.|Near the Iron Throne Headquarters, there is a locked dwelling with ogre magi inside. This is the Ducal Bank of Baldur's Gate, that was blocked due to robbing by ogres. Return after one day passed, and find that bank returned to work. Go to second floor and open an account by talking to director Billboo. You can deposit or withdraw your money at any time.|Director will be waiting for you near bank after initial happenings of Siege of Dragonspear, so you can withdraw your money from your account if needed.",
         "description_meta": {
-            "status": "needs_review",
+            "status": "done",
             "source": "Ce mod a été écrit à partir du constat que le joueur se retrouve parfois sans argent. De plus, il est incompréhensible qu'une grande ville comme La Porte de Baldur ne possède aucune banque.|À côté du quartier général du Trône de Fer se trouve un bâtiment verrouillé grouillant d'ogres mages. Il s'agit de la banque ducale de la Porte de Baldur qui était hors service suite à un cambriolage effectué par les ogres. Retournez dans le bâtiment une journée après avoir tué les ogres, et la banque sera de nouveau opérationnelle. Montez à l'étage et ouvrez un compte auprès du directeur Billboo. Vous pourrez déposer ou retirer de l'argent à tout moment.|Après l'ouverture de la campagne de Siege of Dragonspear, il vous attendra près de la banque et vous pourrez ainsi retirer votre argent si vous le souhaitez."
         },
         "notes": [
-            "Please note: in the BG2 campaign, you'll need to install another mod that allows you to return to Baldur's Gate to collect your money from the bank."
+            "Please note: in BG2 campaign, if you want to go to the bank and retrieve your money, you need to install a separate mod that enables visiting Baldur's Gate city."
         ],
         "notes_meta": {
-            "status": "needs_review",
+            "status": "done",
             "source": [
                 "Attention : Dans la campagne de BG2, vous devrez installer un autre mod qui vous permette de retourner dans la Porte de Baldur pour y récupérer votre argent dans la banque."
             ]
@@ -2651,7 +2651,7 @@
     },
     {
         "id": 187,
-        "description": "This mod makes Bouh a character in his own right.",
+        "description": "This mod makes Boo a character in his own right.",
         "description_meta": {
             "status": "needs_review",
             "source": "Ce mod permet d'avoir Bouh comme un personnage à part entière."
@@ -4961,10 +4961,10 @@
     },
     {
         "id": 352,
-        "description": "This mod provided maximum HP per level and no spell learning failures in all IE games (BG, BG2, IWD, IWD2 and PsT).",
+        "description": "This mod provide maximum HP per level and no spell learning failures.",
         "description_meta": {
             "status": "needs_review",
-            "source": "Ce mod permettait d'obtenir un maximum de PV par niveau et aucun échec dans l'apprentissage des sorts dans tous les jeux IE (BG, BG2, IWD, IWD2 et PsT)."
+            "source": "Ce mod permet d'obtenir un maximum de PV par niveau et aucun échec dans l'apprentissage des sorts."
         },
         "notes": [],
         "notes_meta": {
@@ -5642,14 +5642,10 @@
             "status": "needs_review",
             "source": "Version allégée du mod [[408]], ce mod est destiné à ceux qui veulent jouer à Baldur's Gate sans souffrir de la faible vitesse de déplacement des personnages en modifiant la vitesse de déplacement des personnages équipés de bottes. Il reprend aussi une partie des capacités de l'original (notamment les portraits, le niveau de recrutement des PNJ, les limites de stockage...)."
         },
-        "notes": [
-            "It installs with IEES or IE Editor Pro."
-        ],
+        "notes": [],
         "notes_meta": {
-            "status": "needs_review",
-            "source": [
-                "Il s'installe avec IEES ou IE Editor Pro."
-            ]
+            "status": "done",
+            "source": []
         }
     },
     {
@@ -5754,14 +5750,10 @@
             "status": "needs_review",
             "source": "Ce mod modifie plusieurs éléments du jeu : les personnages sont tous recrutés à leur niveau le plus faible (pas d'adaptation au niveau du personnage principal), les tomes de caractéristiques sont remplacés par des objets spécifiques à chaque classe, les bijoux offrent tous des bonus (CA, résistance...), les bottes ajoutent des bonus de vitesse de déplacement. Il ajoute aussi des portraits de personnage repris de BG2, de nouveaux objets répartis un peu partout (notamment sur des adversaires ou dans des magasins). Il améliore certains adversaires pour corser les combats. Il modifie les animations de quelques sorts.|Enfin le mod augmente la capacité de stockage des munitions, augmente la limite d'expérience, permet de gagner le maximum de points de vie au changement de niveau. Il intègre également le patch [[2017]]."
         },
-        "notes": [
-            "The mod can be installed with IEES or IE Editor Pro."
-        ],
+        "notes": [],
         "notes_meta": {
-            "status": "needs_review",
-            "source": [
-                "Le mod s'installe avec IEES ou IE Editor Pro."
-            ]
+            "status": "done",
+            "source": []
         }
     },
     {
@@ -13839,14 +13831,10 @@
             "status": "needs_review",
             "source": "Ce mod ajoute le nouveau sort \"Puissance des Arcanes\" qui permet à un magicien de se rappeler un sort de niveau 9 déjà lancé."
         },
-        "notes": [
-            "This mod is in tbg format and requires IEEP to install."
-        ],
+        "notes": [],
         "notes_meta": {
-            "status": "needs_review",
-            "source": [
-                "Ce mod est au format tbg et nécessite IEEP pour s'installer."
-            ]
+            "status": "done",
+            "source": []
         }
     },
     {
@@ -16328,10 +16316,10 @@
     },
     {
         "id": 1157,
-        "description": "The purpose of this mod is to compensate for the absence of certain quests planned by Bioware but never carried out, such as the kidnapping of Bouh. It also adds two kits (Justice and Blood) kits and a few portraits.",
+        "description": "This mod aims to resolve unresolved plotlines, tie up loose ends and restore the full meaning to content that had been simplified to the extreme, such as the kidnapping of Boo. It also adds two kits (Justifier and Feralan) and a few portraits.",
         "description_meta": {
             "status": "needs_review",
-            "source": "Ce mod a pour but de pallier l'absence de certaines quêtes prévues par Bioware et qui n'ont jamais été réalisées, comme l'enlèvement de Bouh. Il ajoute également deux profils (Justicier et Sanguinaire) kits et quelques portraits."
+            "source": "Ce mod a pour but de pallier les quêtes laissées en suspens, à régler les détails non terminés et à redonner tout son sens au contenu qui avait été simplifié à l'extrême, comme l'enlèvement de Bouh. Il ajoute également deux kits (Justicier et Sanguinaire) et quelques portraits."
         },
         "notes": [],
         "notes_meta": {
@@ -20971,10 +20959,10 @@
     },
     {
         "id": 1490,
-        "description": "This mod is a highly modular response to your preferences regarding immunity to sneak attacks. A common complaint is that many enemies, including those in ToB, can't be stabbed with sneak attacks, which reduces the power of Thieves (especially single-class Thieves), who are already underpowered, when these moves are one of the main, if not the only way to excel and make a major contribution to combat.",
+        "description": "This mod addresses in a very modular way your preferences as far as who gets to be immune to backstabs. It's a common complaint that we don't get to backstab many enemies, including many in ToB, which reduces the already underpowered Thieves (especially single-classed), where backstabs are one of the main and sometimes only way of excelling and contributing majorly in combat.",
         "description_meta": {
-            "status": "needs_review",
-            "source": "Ce mod répond de façon très modulaire à vos préférences en ce qui concerne l'immunité aux attaques sournoises. On se plaint souvent de ne pas pouvoir sournoisement poignarder de nombreux ennemis, y compris dans ToB, ce qui réduit la puissance des Voleurs (surtout en classe unique), qui sont déjà sous-puissants, alors que ces coups sont l'un des principaux, voire le seul moyen d'exceller et d'apporter une contribution majeure au combat."
+            "status": "done",
+            "source": "Ce mod répond de façon très modulaire à vos préférences en ce qui concerne l'immunité aux attaques sournoises. On se plaint souvent de ne pas pouvoir sournoisement poignarder de nombreux ennemis, y compris dans ToB, ce qui réduit la puissance des Voleurs (surtout mono-classé), qui sont déjà sous-puissants, alors que ces coups sont l'un des principaux, voire le seul moyen d'exceller et d'apporter une contribution majeure au combat."
         },
         "notes": [],
         "notes_meta": {
@@ -21270,9 +21258,9 @@
     },
     {
         "id": 1511,
-        "description": "This little mod for [[148]] lets you change the spawn point settings in the area to change the difficulty of encounters.",
+        "description": "This little mod for [[148]] allows you to tweak the parameters of the area spawn points to change the difficulty of the encounters.",
         "description_meta": {
-            "status": "needs_review",
+            "status": "done",
             "source": "Ce petit mod pour [[148]] vous permet de modifier les paramètres des points de spawn de la zone afin de changer la difficulté des rencontres."
         },
         "notes": [],
@@ -23728,10 +23716,10 @@
     },
     {
         "id": 1689,
-        "description": "The invasion has begun... This mod replaces some of Candlekeep's npcs and creatures with Tyrannoeils.|The download link can be found in the last posts of the thread.",
+        "description": "The invasion has begun... This mod replaces some creatures from Candlekeep so they become Beholders",
         "description_meta": {
             "status": "needs_review",
-            "source": "L'invasion a commencé... Ce mod replace certains pnjs et créature de Château-Suif par des Tyrannoeils.|Le lien de téléchargement se trouve dans les derniers messages du fil."
+            "source": "L'invasion a commencé... Ce mod replace certains pnjs et créatures de Château-Suif par des Tyrannœils."
         },
         "notes": [],
         "notes_meta": {
@@ -23861,7 +23849,7 @@
         "description": "This mod recreates the Heart of Fury rules in BGEE. Why use this mod when BGEE includes the Legacy of Bhaal difficulty mode? Firstly, because this mod allows you to change the difficulty in-game, which LOB does not. Secondly, the author has posted a \"lite\" mod in the same topic, in which monster hit points are halved.",
         "description_meta": {
             "status": "needs_review",
-            "source": "Ce mod recrée les règles de Heart of Fury dans BGEE. Pourquoi utiliser ce mod alors que BGEE inclut le mode de difficulté Legacy of Bhaal ?. Premièrement parce que ce mod autorise à changer la difficulté en jeu, ce que LOB n'autorise pas. Deuxièmement parce que l'auteur à posté dans le même sujet un mod en version \"lite\" dans lequel les points de vie des monstres sont divisés par deux."
+            "source": "Ce mod recrée les règles de Heart of Fury dans BGEE. Pourquoi utiliser ce mod alors que BGEE inclut le mode de difficulté Legacy of Bhaal ? Premièrement parce que ce mod autorise à changer la difficulté en jeu, ce que LOB n'autorise pas. Deuxièmement parce que l'auteur a posté dans le même sujet un mod en version \"lite\" dans lequel les points de vie des monstres sont divisés par deux."
         },
         "notes": [],
         "notes_meta": {
@@ -23874,7 +23862,7 @@
         "description": "This mod corrects the sneak attack Short Sword to match its pnp characteristic. It becomes a +2 weapon that applies extra bonuses if carried by a thief: +2 extra to touch and +1 to sneak attack modifier.",
         "description_meta": {
             "status": "needs_review",
-            "source": "Ce mod corrige l'Epée courte d'attaque sournoise pour quelle corresponde à ses caractéristique pnp. Elle devient une arme +2 qui applique des bonus supplémentaires si elle est portée par un voleur : +2 supplémentaire au toucher et +1 au modificateur d'attaque sournoise."
+            "source": "Ce mod corrige l'Epée courte d'attaque sournoise pour quelle corresponde à ses caractéristiques pnp. Elle devient une arme +2 qui applique des bonus supplémentaires si elle est portée par un voleur : +2 supplémentaire au toucher et +1 au modificateur d'attaque sournoise."
         },
         "notes": [],
         "notes_meta": {
@@ -24312,10 +24300,10 @@
     },
     {
         "id": 1734,
-        "description": "This book, to be given at the console or with [[345]], lets you cast any arcane or clerical spell at will, or give yourself permanent abilities such as Enchain, UAI or Kaï.",
+        "description": "This book, to be given at the console (`a#spbook`) or with [[345]], lets you cast any wizard or cleric spell at will, or give yourself permanent abilities such as Alacrity, Use Any Item or Kai.",
         "description_meta": {
             "status": "needs_review",
-            "source": "Ce livre à se donner à la console ou avec [[345]] permet de lancer n'importe quel sort arcanique ou clerical à volonté ou de se donner des capacités telles que Enchaînement, UAI ou Kaï permanentes."
+            "source": "Ce livre à se donner à la console (`a#spbook`) ou avec [[345]] permet de lancer n'importe quel sort arcanique ou clerical à volonté ou de se donner des capacités telles que Enchaînement, Utilisation d'objet ou Kaï."
         },
         "notes": [],
         "notes_meta": {
@@ -26771,10 +26759,10 @@
     },
     {
         "id": 1915,
-        "description": "A mod revising and tweaking classes, following the, now seemingly abandoned, [[608]] mod. For now, only Paladins and Rangers are covered.",
+        "description": "A mod revising and tweaking classes, following the, now seemingly abandoned, [[608]] mod. For now, only Paladins and Rangers are covered in full, while Mage and Sorcerer HLA's have tweaks inspired from [[865]].",
         "description_meta": {
             "status": "done",
-            "source": "Un mod qui révise et ajuste les classes, dans la lignée du mod [[608]], désormais apparemment abandonné. Pour l'instant, seuls les paladins et les rôdeurs sont concernés."
+            "source": "Un mod qui révise et ajuste les classes, dans la lignée du mod [[608]], visiblement abandonné. Pour l'instant, seuls les paladins et les rôdeurs sont intégralement traités, tandis que les HLA des Mages et des Sorciers comportent des ajustements inspirés de [[865]]."
         },
         "notes": [],
         "notes_meta": {
