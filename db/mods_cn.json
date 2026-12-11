@@ -558,9 +558,9 @@
             "Sebastian C",
             "Lzw104522773"
         ],
-        "description": "这个模组也可以独立于 [[1157]] 安装，但其目的是恢复后者未使用的内容；从这个意义上说，将它与 [[1157]] 配合使用是很有趣的。",
+        "description": "这个模组字面意义上恢复了所有未使用的声音，以及某些曾被删除的次要角色或地点。在其最新版本中，它已成为[[1157]]的第二个更年轻、更冲动的版本。",
         "description_meta": {
-            "status": "needs_review",
+            "status": "done",
             "source": "Ce mod rétablit littéralement tous les sons inutilisés ainsi que certains personnages ou lieux mineurs qui avaient été supprimés. Dans ses dernières versions, il est devenu le second plus jeune et plus impétueux de [[1157]]."
         },
         "notes": [],
@@ -5026,9 +5026,9 @@
     },
     {
         "id": 352,
-        "description": "这个模组允许在所有IE游戏（博德之门，博德之门Ⅱ，冰风谷，冰风谷2和异域风景：苦难）中获得每级最高生命值，并且法术学习不会失败。",
+        "description": "这个模组允许每级获得最大生命值（PV），并且法术学习不会失败。",
         "description_meta": {
-            "status": "needs_review",
+            "status": "done",
             "source": "Ce mod permet d'obtenir un maximum de PV par niveau et aucun échec dans l'apprentissage des sorts."
         },
         "notes": [],
@@ -10386,9 +10386,9 @@
     },
     {
         "id": 729,
-        "description": "这个模组致力于简化NPC之间的关系管理，从而避免冲突。",
+        "description": "这个模组为[[867]]号模组打补丁，允许你选择NPC与主角之间关系的初始数值。这会影响大量互动，请在了解后果的情况下安装。",
         "description_meta": {
-            "status": "needs_review",
+            "status": "done",
             "source": "Ce mod patch le mod [[867]] en permettant de choisir la valeur initiale des relations entre les PNJ et le personnage principal. Cela affectera de nombreuses interactions, à installer en connaissance de cause."
         },
         "notes": [],
@@ -16508,9 +16508,9 @@
     },
     {
         "id": 1157,
-        "description": "此模组旨在弥补BioWare计划中从未实现的一些任务的缺失，例如布布的绑架事件。它还添加了两个职业配置（复仇者和嗜血者）和一些肖像。",
+        "description": "这个模组旨在弥补悬而未决的任务、处理未完成的细节，并让曾被极度简化的内容重新恢复其完整意义，例如布布（Bouh）被绑架事件。它还添加了两个宗派（复仇者 Justicier 和嗜血者 Sanguinaire）以及若干肖像。",
         "description_meta": {
-            "status": "needs_review",
+            "status": "done",
             "source": "Ce mod a pour but de pallier les quêtes laissées en suspens, à régler les détails non terminés et à redonner tout son sens au contenu qui avait été simplifié à l'extrême, comme l'enlèvement de Bouh. Il ajoute également deux kits (Justicier et Sanguinaire) et quelques portraits."
         },
         "notes": [],
@@ -21235,9 +21235,9 @@
     },
     {
         "id": 1490,
-        "description": "此模组非常模块化地解决了你对伏击免疫的偏好问题。人们常常抱怨无法伏击刺杀许多敌人，即使在《巴尔王座》中也是如此，这削弱了本已偏弱的盗贼（尤其是单一职业盗贼）的威力，而这些攻击是他们卓越并能在战斗中做出重大贡献的主要，甚至是唯一手段。",
+        "description": "这个模组以高度模块化的方式，回应你对偷袭免疫的偏好。人们常常抱怨无法对许多敌人进行偷袭，包括在《巴尔王座》（ToB）中也是如此，这削弱了盗贼（尤其是单职业盗贼）的实力——他们本就不够强，而偷袭正是他们在战斗中表现出色并做出重大贡献的主要、甚至唯一手段。",
         "description_meta": {
-            "status": "needs_review",
+            "status": "done",
             "source": "Ce mod répond de façon très modulaire à vos préférences en ce qui concerne l'immunité aux attaques sournoises. On se plaint souvent de ne pas pouvoir sournoisement poignarder de nombreux ennemis, y compris dans ToB, ce qui réduit la puissance des Voleurs (surtout mono-classé), qui sont déjà sous-puissants, alors que ces coups sont l'un des principaux, voire le seul moyen d'exceller et d'apporter une contribution majeure au combat."
         },
         "notes": [],
@@ -24003,9 +24003,9 @@
     },
     {
         "id": 1689,
-        "description": "入侵已经开始了……这个模组将烛堡中的一些NPC和生物替换为眼魔。|下载链接在主题的最后几条留言中。",
+        "description": "入侵开始了……这个模组将烛堡的某些NPC和生物替换为眼魔（Tyrannœils）。",
         "description_meta": {
-            "status": "needs_review",
+            "status": "done",
             "source": "L'invasion a commencé... Ce mod replace certains pnjs et créatures de Château-Suif par des Tyrannœils."
         },
         "notes": [],
@@ -24587,9 +24587,9 @@
     },
     {
         "id": 1734,
-        "description": "这本书可以通过控制台或[[345]]给予，可以让你随心所欲地施放任何奥术或神术法术，或者获得如连锁攻击、即时行动或永久凯伊等能力。",
+        "description": "这本可通过控制台（`a#spbook`）或借助[[345]]给予的书，允许随意施放任何奥术或神术法术，或赋予诸如“连锁”（Enchaînement）、“使用物品”（Utilisation d'objet）或“气”（Kaï）等能力。",
         "description_meta": {
-            "status": "needs_review",
+            "status": "done",
             "source": "Ce livre à se donner à la console (`a#spbook`) ou avec [[345]] permet de lancer n'importe quel sort arcanique ou clerical à volonté ou de se donner des capacités telles que Enchaînement, Utilisation d'objet ou Kaï."
         },
         "notes": [],
@@ -27059,9 +27059,9 @@
     },
     {
         "id": 1915,
-        "description": "这是一个基于模组[[608]]（该模组目前似乎已被弃用）进行修订和调整职业的模组。目前，仅涉及圣武士和游侠职业。",
+        "description": "一个修订并调整职业的模组，延续[[608]]号模组的思路，而该模组显然已被弃置。目前只有圣武士和游侠得到了完整处理，而法师和术士的高阶职业能力（HLA）则包含受[[865]]启发的调整。",
         "description_meta": {
-            "status": "needs_review",
+            "status": "done",
             "source": "Un mod qui révise et ajuste les classes, dans la lignée du mod [[608]], visiblement abandonné. Pour l'instant, seuls les paladins et les rôdeurs sont intégralement traités, tandis que les HLA des Mages et des Sorciers comportent des ajustements inspirés de [[865]]."
         },
         "notes": [],
