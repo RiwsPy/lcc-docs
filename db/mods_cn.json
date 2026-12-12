@@ -1110,9 +1110,9 @@
     },
     {
         "id": 77,
-        "description": "这是一个包含两个模组的整合包：请先安装宗派部分，因为阿斯卡莉亚需要它。|- 混沌骑士宗派：该模组新增了混沌骑士宗派，以及雅各布这位可招募NPC，他出现在贝尔苟斯特的宅邸附近，灵感来源于《魔兽争霸3》中的Dota。 |- 阿斯卡莉亚任务NPC：在贝尔苟斯特的费尔德的旅店二楼，阿斯卡莉亚会请求你帮助她对付强盗。消灭强盗后，她会加入你，一同寻找她的父母。",
+        "description": "一位名叫阿斯卡莉亚（Askaria）的年轻女孩在贝尔苟斯特（Bérégost）的菲尔德波斯特旅店（auberge Feldpost）入口处请求你帮她对抗强盗。击败这些歹徒后，她会加入你的队伍，你们将踏上一段旅程，去查明她父母神秘举动背后的真相。",
         "description_meta": {
-            "status": "needs_review",
+            "status": "done",
             "source": "Une jeune fille nommée Askaria demande de l'aider à combattre des bandits à l'entrée de l'auberge Feldpost à Bérégost. Après avoir vaincu ces malfrats, elle rejoindra votre groupe et vous vous lancez dans un périple pour découvrir la vérité sur le comportement mystérieux de ses parents."
         },
         "notes": [],
@@ -31021,16 +31021,16 @@
     {
         "id": 2211,
         "local_name": "为Minsc特制宗派。狂暴游侠",
-        "description": "这个宗派专为明斯克（Minsc）设计，将他不可控的狂暴替换为一种在战斗中更便于利用的狂暴形态。它保留了该角色凶悍游侠的身份，同时移除了游侠某些较为经典的能力。该模组不会直接替换明斯克的文件，以避免冲突：这个宗派必须单独分配给他，例如使用 Shadow Keeper。",
+        "description": "专为明斯克（Minsc）设计的宗派，将他无法控制的狂暴替换为一种在战斗中更便于利用的狂战形态。它保留了该角色凶悍游侠的身份，同时移除了游侠某些较为经典的能力。",
         "description_meta": {
-            "status": "needs_review",
+            "status": "done",
             "source": "Kit conçu spécialement pour Minsc, qui remplace sa rage incontrôlable par une forme de berserk plus exploitable en combat. Il conserve l’identité de rôdeur brutal du personnage tout en supprimant certains pouvoirs plus classiques du rôdeur."
         },
         "notes": [
-            "该宗派必须单独赋予明斯克，例如使用 Shadow Keeper。"
+            "该宗派必须单独赋予明斯克，例如使用[[935]]。"
         ],
         "notes_meta": {
-            "status": "needs_review",
+            "status": "done",
             "source": [
                 "Le kit doit être attribué à Minsc séparément, par exemple avec [[935]]."
             ]
@@ -31419,9 +31419,9 @@
     },
     {
         "id": 2239,
-        "description": "",
+        "description": "一个包含两个组件的插件：|战斗统计：显示每名队伍成员造成、承受和治疗了多少。带有界面面板（F8）以及用于可视化每轮伤害的图表。|过量伤害平衡：将模组中某些过强的伤害重新平衡到合理数值。",
         "description_meta": {
-            "status": "todo",
+            "status": "done",
             "source": "Un plugin avec deux composants:|Statistiques de combat : ce que chaque membre du groupe a infligé, subi et soigné. Avec un panneau d'interface (F8) et des graphiques pour visualiser les dégâts par tour.|Équilibrage de l'overkill : rééquilibre certains dégâts surpuissants des mods à des valeurs raisonnables."
         },
         "notes": [],
@@ -31432,9 +31432,9 @@
     },
     {
         "id": 2240,
-        "description": "",
+        "description": "一个模组，用于显示游戏计算出来但通常被隐藏的数字。它会显示每个角色命中目标所需的骰子投掷、计入抗性后实际造成的伤害、法术或一轮攻击的进度，并解释某个法术或武器为何没有产生效果。它还会在你尝试之前，显示你开锁、扒窃或入店行窃的成功几率。",
         "description_meta": {
-            "status": "todo",
+            "status": "done",
             "source": "Un mod qui affiche les chiffres calculés par le jeu mais qui restent normalement masqués. Il indique le jet de dé nécessaire à chaque personnage pour toucher sa cible, les dégâts infligés après prise en compte des résistances, la progression d'un sort ou d'un round d'attaque, et explique pourquoi un sort ou une arme n'a pas eu d'effet. Il affiche également vos chances de crocheter une serrure, de voler dans une poche ou de cambrioler un magasin avant même que vous n'essayiez."
         },
         "notes": [],
@@ -31445,9 +31445,9 @@
     },
     {
         "id": 2241,
-        "description": "",
+        "description": "在多人模式下，与剧情相关的成就通常只对主机（房主）解锁。这个模组允许为所有已连接的玩家解锁这些成就。",
         "description_meta": {
-            "status": "todo",
+            "status": "done",
             "source": "En mode multijoueur, les succès liés à l'histoire ne se débloquent généralement que pour l'hôte. Ce mod permet de les débloquer pour tous les joueurs connectés."
         },
         "notes": [],
@@ -31458,9 +31458,9 @@
     },
     {
         "id": 2242,
-        "description": "",
+        "description": "在“巴尔遗产”（Legacy of Bhaal）模式下，某些极端情况或某些计算可能导致角色的基础豁免检定出现“负溢出”（underflow）类错误。这个模组旨在修正该问题，确保基础豁免检定的最低值永远不低于0，从而保证游戏基础机制的正常运作与公平性。",
         "description_meta": {
-            "status": "todo",
+            "status": "done",
             "source": "En mode Legacy of Bhaal, certaines situations extrêmes ou certains calculs peuvent entraîner un bug de type « débordement négatif » (underflow) au niveau des jets de sauvegarde de base des personnages. Ce mod vise à corriger ce problème en garantissant que la valeur minimale des jets de sauvegarde de base ne soit jamais inférieure à 0, afin d'assurer le bon fonctionnement et l'équité des mécanismes fondamentaux du jeu."
         },
         "notes": [],
@@ -31471,9 +31471,9 @@
     },
     {
         "id": 2243,
-        "description": "",
+        "description": "这个模组添加了混沌骑士（Chevalier du Chaos）宗派，以及雅各布（Jacob）——一名可在贝尔苟斯特（Bérégost）宅邸附近招募的NPC，其灵感来源于《魔兽争霸3》中的Dota。",
         "description_meta": {
-            "status": "todo",
+            "status": "done",
             "source": "Ce mod ajoute le profil de Chevalier du Chaos et Jacob, un PNJ recrutable près du manoir de Bérégost, inspiré de Dota dans WoW3."
         },
         "notes": [],
