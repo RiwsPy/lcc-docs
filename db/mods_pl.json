@@ -29947,7 +29947,7 @@
         "description": "",
         "description_meta": {
             "status": "todo",
-            "source": "Adaptation en kit de voleur du Horizon Walker / Earth Traveler de D&D 3e. À mesure qu’il progresse, le personnage choisit les terrains naturels ou planaires qu’il maîtrise et reçoit des avantages permanents ainsi qu’une meilleure efficacité contre les dangers et créatures associés. Il peut se spécialiser fortement dans quelques environnements ou devenir un voyageur polyvalent, ce qui en fait un kit très modulable."
+            "source": "Adaptation en kit de voleur du Horizon Walker / Horizon Traveler de D&D 3e. À mesure qu’il progresse, le personnage choisit les terrains naturels ou planaires qu’il maîtrise et reçoit des avantages permanents ainsi qu’une meilleure efficacité contre les dangers et créatures associés. Il peut se spécialiser fortement dans quelques environnements ou devenir un voyageur polyvalent, ce qui en fait un kit très modulable."
         },
         "notes": [],
         "notes_meta": {
@@ -30383,6 +30383,58 @@
         "description_meta": {
             "status": "todo",
             "source": "Ce mod introduit le kit de `Roturier`, qui est dans la moyenne à presque tous les égards, sauf quand ce n'est pas le cas. Ce kit est disponible pour les classes de guerrier, de clerc, de voleur et de mage.|Ce sont des citadins ordinaires qui incarnent généralement des personnages du quotidien — aubergistes, forgerons, pèlerins, crieurs publics, et bien d'autres encore — et qui se révèlent souvent vulnérables au combat. Il leur arrive parfois de se mettre en tête de devenir aventuriers. Cependant, ne disposant ni de l'expérience ni des compétences nécessaires pour survivre en dehors de la sécurité des remparts, ils ont appris à contourner ou à déjouer les obstacles qui se dressent sur leur chemin."
+        },
+        "notes": [],
+        "notes_meta": {
+            "status": "done",
+            "source": []
+        }
+    },
+    {
+        "id": 2239,
+        "description": "",
+        "description_meta": {
+            "status": "todo",
+            "source": "Un plugin avec deux composants:|Statistiques de combat : ce que chaque membre du groupe a infligé, subi et soigné. Avec un panneau d'interface (F8) et des graphiques pour visualiser les dégâts par tour.|Équilibrage de l'overkill : rééquilibre certains dégâts surpuissants des mods à des valeurs raisonnables."
+        },
+        "notes": [],
+        "notes_meta": {
+            "status": "done",
+            "source": []
+        }
+    },
+    {
+        "id": 2240,
+        "description": "",
+        "description_meta": {
+            "status": "todo",
+            "source": "Un mod qui affiche les chiffres calculés par le jeu mais qui restent normalement masqués. Il indique le jet de dé nécessaire à chaque personnage pour toucher sa cible, les dégâts infligés après prise en compte des résistances, la progression d'un sort ou d'un round d'attaque, et explique pourquoi un sort ou une arme n'a pas eu d'effet. Il affiche également vos chances de crocheter une serrure, de voler dans une poche ou de cambrioler un magasin avant même que vous n'essayiez."
+        },
+        "notes": [],
+        "notes_meta": {
+            "status": "done",
+            "source": []
+        }
+    },
+    {
+        "id": 2241,
+        "description": "",
+        "description_meta": {
+            "status": "todo",
+            "source": "En mode multijoueur, les succès liés à l'histoire ne se débloquent généralement que pour l'hôte. Ce mod permet de les débloquer pour tous les joueurs connectés."
+        },
+        "notes": [],
+        "notes_meta": {
+            "status": "done",
+            "source": []
+        }
+    },
+    {
+        "id": 2242,
+        "description": "",
+        "description_meta": {
+            "status": "todo",
+            "source": "En mode Legacy of Bhaal, certaines situations extrêmes ou certains calculs peuvent entraîner un bug de type « débordement négatif » (underflow) au niveau des jets de sauvegarde de base des personnages. Ce mod vise à corriger ce problème en garantissant que la valeur minimale des jets de sauvegarde de base ne soit jamais inférieure à 0, afin d'assurer le bon fonctionnement et l'équité des mécanismes fondamentaux du jeu."
         },
         "notes": [],
         "notes_meta": {

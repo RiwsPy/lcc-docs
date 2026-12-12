@@ -62654,7 +62654,7 @@
         "name": "mixedtweaks",
         "description": "Ce tweakpack possèdent plusieurs composants assez variés, des modifications de comportements des pnj, à des améliorations visuelles des objets de quêtes en passant par l'ajout de gain d'expérience lors des quêtes. Il propose aussi de nouveaux scripts pour vos coéquipiers.",
         "urls": [
-            "https://forums.beamdog.com/discussion/82314/#Comment_1224545"
+            "https://forums.beamdog.com/discussion/82314/#Comment_1226820"
         ],
         "categories": [
             "Gameplay"
@@ -62678,7 +62678,7 @@
         "status": [
             "stable"
         ],
-        "last_update": "2021-06-14",
+        "last_update": "2026-12-02",
         "compatibilities": {},
         "tp2": "nathanstweaks"
     },
@@ -77782,5 +77782,155 @@
         "last_update": "2026-12-02",
         "compatibilities": {},
         "tp2": "A7-Commoners"
+    },
+    {
+        "id": 2239,
+        "name": "Combat Stats",
+        "description": "Un plugin avec deux composants:|Statistiques de combat : ce que chaque membre du groupe a infligé, subi et soigné. Avec un panneau d'interface (F8) et des graphiques pour visualiser les dégâts par tour.|Équilibrage de l'overkill : rééquilibre certains dégâts surpuissants des mods à des valeurs raisonnables.",
+        "urls": [
+            "https://trow.cc/board/showtopic=54444",
+            "https://forums.beamdog.com/discussion/90925/",
+            "https://github.com/robvoid/bg-eeex-combat-stats"
+        ],
+        "categories": [
+            "Utilitaire"
+        ],
+        "games": [
+            "BG2EE",
+            "EET"
+        ],
+        "authors": [
+            "spark_gs_gs"
+        ],
+        "team": [],
+        "notes": [],
+        "translation_state": "auto",
+        "safe": 2,
+        "languages": [
+            "en",
+            "cn"
+        ],
+        "status": [
+            "stable"
+        ],
+        "last_update": "2026-12-12",
+        "compatibilities": {
+            "requires": [
+                "EE version >= 2.6",
+                348
+            ]
+        },
+        "tp2": "gsCombatStats"
+    },
+    {
+        "id": 2240,
+        "name": "Battle Sense",
+        "description": "Un mod qui affiche les chiffres calculés par le jeu mais qui restent normalement masqués. Il indique le jet de dé nécessaire à chaque personnage pour toucher sa cible, les dégâts infligés après prise en compte des résistances, la progression d'un sort ou d'un round d'attaque, et explique pourquoi un sort ou une arme n'a pas eu d'effet. Il affiche également vos chances de crocheter une serrure, de voler dans une poche ou de cambrioler un magasin avant même que vous n'essayiez.",
+        "urls": [
+            "https://www.gibberlings3.net/forums/topic/41736-battle-sense-%E2%80%93-see-what-is-really-happening-in-a-fight-eeex-looking-for-beta-testers/",
+            "https://forums.beamdog.com/discussion/90908/",
+            "https://github.com/JasZy/BattleSense"
+        ],
+        "categories": [
+            "Utilitaire"
+        ],
+        "games": [
+            "BGEE",
+            "SoD",
+            "BG2EE",
+            "EET",
+            "IWDEE"
+        ],
+        "authors": [
+            "JasZy"
+        ],
+        "team": [],
+        "notes": [],
+        "translation_state": "auto",
+        "safe": 1,
+        "languages": [
+            "en"
+        ],
+        "status": [
+            "beta"
+        ],
+        "last_update": "2026-12-09",
+        "compatibilities": {
+            "requires": [
+                348
+            ]
+        },
+        "tp2": "BattleSense"
+    },
+    {
+        "id": 2241,
+        "name": "Co-op Achievements for Every Player",
+        "description": "En mode multijoueur, les succès liés à l'histoire ne se débloquent généralement que pour l'hôte. Ce mod permet de les débloquer pour tous les joueurs connectés.",
+        "urls": [
+            "https://forums.beamdog.com/discussion/90920/",
+            "https://www.nexusmods.com/baldursgateenhancededition/mods/37",
+            "https://www.nexusmods.com/baldursgate2ee/mods/181",
+            "https://www.nexusmods.com/icewinddaleenhancededition/mods/12",
+            "https://github.com/Rhiyo/infinity-engine-ee-coop-achievements"
+        ],
+        "categories": [
+            "Patch non officiel"
+        ],
+        "games": [
+            "BGEE",
+            "SoD",
+            "BG2EE",
+            "EET",
+            "IWDEE"
+        ],
+        "authors": [
+            "Rhiyo"
+        ],
+        "team": [],
+        "notes": [],
+        "translation_state": "n/a",
+        "safe": 1,
+        "languages": [
+            "en"
+        ],
+        "status": [
+            "beta"
+        ],
+        "last_update": "2026-12-07",
+        "compatibilities": {},
+        "tp2": "coopach_bg"
+    },
+    {
+        "id": 2242,
+        "name": "qin06FixLegacySave",
+        "description": "En mode Legacy of Bhaal, certaines situations extrêmes ou certains calculs peuvent entraîner un bug de type « débordement négatif » (underflow) au niveau des jets de sauvegarde de base des personnages. Ce mod vise à corriger ce problème en garantissant que la valeur minimale des jets de sauvegarde de base ne soit jamais inférieure à 0, afin d'assurer le bon fonctionnement et l'équité des mécanismes fondamentaux du jeu.",
+        "urls": [
+            "https://github.com/trow/qin06FixLegacySave"
+        ],
+        "categories": [
+            "Patch non officiel"
+        ],
+        "games": [
+            "BGEE",
+            "SoD",
+            "BG2EE",
+            "EET"
+        ],
+        "authors": [
+            "Qinsisuo06"
+        ],
+        "team": [],
+        "notes": [],
+        "translation_state": "n/a",
+        "safe": 2,
+        "languages": [
+            "cn"
+        ],
+        "status": [
+            "stable"
+        ],
+        "last_update": "2026-12-01",
+        "compatibilities": {},
+        "tp2": "qin06FixLegacySave"
     }
 ]
