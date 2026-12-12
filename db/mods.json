@@ -5257,7 +5257,7 @@
         "status": [
             "stable"
         ],
-        "last_update": "2012-04-07",
+        "last_update": "2025-07-15",
         "compatibilities": {},
         "tp2": "BGFixPack"
     },
@@ -10307,12 +10307,13 @@
             "cn",
             "ru",
             "es",
-            "it"
+            "it",
+            "kr"
         ],
         "status": [
             "stable"
         ],
-        "last_update": "2026-09-18",
+        "last_update": "2026-12-06",
         "compatibilities": {},
         "tp2": "Tidings"
     },
@@ -19403,7 +19404,7 @@
         "status": [
             "stable"
         ],
-        "last_update": "2024-12-29",
+        "last_update": "2026-12-09",
         "compatibilities": {
             "conflicts": [
                 521,
@@ -20613,7 +20614,7 @@
         "status": [
             "stable"
         ],
-        "last_update": "2008-01-01",
+        "last_update": "2026-12-09",
         "compatibilities": {
             "requires": [
                 "ToB"
@@ -21959,7 +21960,7 @@
         "status": [
             "stable"
         ],
-        "last_update": "2026-11-12",
+        "last_update": "2026-12-01",
         "compatibilities": {},
         "tp2": "derats_magasin_2"
     },
@@ -22375,7 +22376,7 @@
         "status": [
             "stable"
         ],
-        "last_update": "2013-01-20",
+        "last_update": "2026-12-09",
         "compatibilities": {},
         "tp2": "LOHMod"
     },
@@ -23433,7 +23434,7 @@
         "status": [
             "stable"
         ],
-        "last_update": "2010-12-01",
+        "last_update": "2026-12-09",
         "compatibilities": {},
         "tp2": "NML"
     },
@@ -23468,7 +23469,7 @@
         "status": [
             "stable"
         ],
-        "last_update": "2024-09-29",
+        "last_update": "2026-12-09",
         "compatibilities": {},
         "tp2": "NMT"
     },
@@ -23502,7 +23503,7 @@
         "status": [
             "stable"
         ],
-        "last_update": "2011-03-07",
+        "last_update": "2026-12-09",
         "compatibilities": {},
         "tp2": "NMRF-PC"
     },
@@ -23536,7 +23537,7 @@
         "status": [
             "stable"
         ],
-        "last_update": "2010-12-19",
+        "last_update": "2026-12-09",
         "compatibilities": {},
         "tp2": "NMTP"
     },
@@ -30774,7 +30775,7 @@
         "status": [
             "stable"
         ],
-        "last_update": "2011-05-30",
+        "last_update": "2026-12-09",
         "compatibilities": {},
         "tp2": "NMR"
     },
@@ -33709,7 +33710,7 @@
         "status": [
             "stable"
         ],
-        "last_update": "2026-10-12",
+        "last_update": "2026-12-01",
         "compatibilities": {},
         "tp2": "Sheena"
     },
@@ -36711,7 +36712,7 @@
         "status": [
             "stable"
         ],
-        "last_update": "2026-01-10",
+        "last_update": "2026-11-28",
         "compatibilities": {},
         "tp2": "TangledIsle"
     },
@@ -41276,7 +41277,7 @@
         "status": [
             "stable"
         ],
-        "last_update": "2021-03-04",
+        "last_update": "2026-12-03",
         "compatibilities": {},
         "tp2": "Undivided"
     },
@@ -41925,7 +41926,8 @@
             "fr",
             "es",
             "it",
-            "ru"
+            "ru",
+            "cn"
         ],
         "status": [
             "stable"
@@ -44368,7 +44370,7 @@
         "status": [
             "stable"
         ],
-        "last_update": "2026-11-27",
+        "last_update": "2026-12-06",
         "compatibilities": {},
         "tp2": "ZELINK"
     },
@@ -47387,26 +47389,15 @@
         "translation_state": "auto",
         "safe": 1,
         "languages": [
-            "cz",
-            "de",
             "en",
-            "es",
             "fr",
-            "hu",
-            "it",
-            "jp",
-            "kr",
-            "no",
-            "pl",
-            "br",
             "ru",
-            "ua",
             "cn"
         ],
         "status": [
             "beta"
         ],
-        "last_update": "2026-11-04",
+        "last_update": "2026-12-04",
         "compatibilities": {},
         "tp2": "eefixpack"
     },
@@ -48401,7 +48392,7 @@
         "status": [
             "beta"
         ],
-        "last_update": "2026-11-14",
+        "last_update": "2026-11-29",
         "compatibilities": {},
         "tp2": "zbpod"
     },
@@ -48430,7 +48421,8 @@
         "translation_state": "auto",
         "safe": 2,
         "languages": [
-            "en"
+            "en",
+            "cn"
         ],
         "status": [
             "stable"
@@ -48575,7 +48567,8 @@
         "translation_state": "auto",
         "safe": 2,
         "languages": [
-            "en"
+            "en",
+            "cn"
         ],
         "status": [
             "stable"
@@ -48617,12 +48610,13 @@
             "pt",
             "pl",
             "it",
-            "fr"
+            "fr",
+            "kr"
         ],
         "status": [
             "stable"
         ],
-        "last_update": "2026-10-17",
+        "last_update": "2026-12-03",
         "compatibilities": {},
         "tp2": "Godcall"
     },
@@ -48928,7 +48922,7 @@
         "status": [
             "stable"
         ],
-        "last_update": "2026-11-25",
+        "last_update": "2026-12-11",
         "compatibilities": {
             "requires": [
                 "Windows"
@@ -49313,6 +49307,8 @@
             "PNJ (autre)"
         ],
         "games": [
+            "BG2",
+            "BGT",
             "BG2EE",
             "EET"
         ],
@@ -49324,13 +49320,17 @@
         "translation_state": "auto",
         "safe": 2,
         "languages": [
-            "en"
+            "en",
+            "cn"
         ],
         "status": [
             "stable"
         ],
         "last_update": "2024-10-10",
         "compatibilities": {
+            "requires": [
+                "ToB"
+            ],
             "conflicts": [
                 357
             ]
@@ -50394,7 +50394,7 @@
         "status": [
             "stable"
         ],
-        "last_update": "2024-01-01",
+        "last_update": "2026-12-01",
         "compatibilities": {},
         "tp2": "bart_tweaks"
     },
@@ -50998,7 +50998,7 @@
         "status": [
             "stable"
         ],
-        "last_update": "2026-11-15",
+        "last_update": "2026-11-27",
         "compatibilities": {},
         "tp2": "Reflections_of_Destiny"
     },
@@ -51030,7 +51030,7 @@
         "status": [
             "beta"
         ],
-        "last_update": "2026-11-04",
+        "last_update": "2026-11-30",
         "compatibilities": {},
         "tp2": "enhanced_creatures"
     },
@@ -51486,7 +51486,7 @@
             "embed",
             "archived"
         ],
-        "last_update": "2024-11-01",
+        "last_update": "2025-08-13",
         "compatibilities": {},
         "embedded_in": 1588,
         "tp2": "Shohy's_Weapon_Style_Rebalance"
@@ -53725,7 +53725,8 @@
         ],
         "games": [
             "BG2",
-            "BG2EE"
+            "BG2EE",
+            "EET"
         ],
         "authors": [
             "teno_yl"
@@ -53740,9 +53741,9 @@
         "status": [
             "stable"
         ],
-        "last_update": "2021-04-09",
+        "last_update": "2026-12-09",
         "compatibilities": {},
-        "tp2": "Ylitems"
+        "tp2": "YLITEMS"
     },
     {
         "id": 1515,
@@ -53971,7 +53972,7 @@
         "status": [
             "stable"
         ],
-        "last_update": "2025-11-15",
+        "last_update": "2026-11-15",
         "compatibilities": {},
         "tp2": "Derats_Mods_Tweaker"
     },
@@ -54860,7 +54861,7 @@
         "status": [
             "stable"
         ],
-        "last_update": "2026-02-12",
+        "last_update": "2026-12-07",
         "compatibilities": {},
         "tp2": "LegacyofBhaalFix"
     },
@@ -56031,12 +56032,13 @@
         "languages": [
             "en",
             "ru",
-            "cn"
+            "cn",
+            "fr"
         ],
         "status": [
             "stable"
         ],
-        "last_update": "2026-06-01",
+        "last_update": "2026-12-04",
         "compatibilities": {},
         "tp2": "SearchGuild"
     },
@@ -56183,7 +56185,7 @@
         "status": [
             "stable"
         ],
-        "last_update": "2026-07-20",
+        "last_update": "2026-12-07",
         "compatibilities": {},
         "tp2": "Shohy's_Custom_Platform"
     },
@@ -56212,12 +56214,13 @@
         "translation_state": "auto",
         "safe": 2,
         "languages": [
-            "cn"
+            "cn",
+            "en"
         ],
         "status": [
             "stable"
         ],
-        "last_update": "2026-11-26",
+        "last_update": "2026-12-11",
         "compatibilities": {},
         "tp2": "c4Monk"
     },
@@ -61877,7 +61880,8 @@
             "BG2",
             "BG2EE",
             "BGT",
-            "EET"
+            "EET",
+            "IWDEE"
         ],
         "authors": [
             "Deratiseur"
@@ -61894,7 +61898,7 @@
         "status": [
             "stable"
         ],
-        "last_update": "2026-11-15",
+        "last_update": "2026-12-06",
         "compatibilities": {},
         "tp2": "Derats_Oops"
     },
@@ -62948,7 +62952,7 @@
         "status": [
             "stable"
         ],
-        "last_update": "2025-08-29",
+        "last_update": "2026-12-01",
         "compatibilities": {},
         "tp2": "Derats_IWDisateur"
     },
@@ -63303,7 +63307,7 @@
         "status": [
             "stable"
         ],
-        "last_update": "2026-11-30",
+        "last_update": "2026-12-07",
         "compatibilities": {
             "conflicts": [
                 1286
@@ -65734,7 +65738,7 @@
             "stable",
             "hidden"
         ],
-        "last_update": "2024-06-13",
+        "last_update": "2026-12-01",
         "compatibilities": {
             "conflicts": [
                 420
@@ -69225,7 +69229,7 @@
         "status": [
             "stable"
         ],
-        "last_update": "2026-01-01",
+        "last_update": "2026-11-29",
         "compatibilities": {},
         "tp2": "c4CelticBard"
     },
@@ -70052,6 +70056,7 @@
         "name": "Change russian eet terms",
         "description": "Mod qui permet d'uniformiser certains termes dans les traductions russes.",
         "urls": [
+            "https://arcanecoast.ru/forum/viewtopic.php?t=1762",
             "https://github.com/abalabokhin/change_russian_eet_terms"
         ],
         "categories": [
@@ -70063,7 +70068,8 @@
         "authors": [
             "p_zombie",
             "paladin84",
-            "klichko86"
+            "klichko86",
+            "Saermor"
         ],
         "team": [],
         "notes": [],
@@ -70075,7 +70081,7 @@
         "status": [
             "stable"
         ],
-        "last_update": "2025-10-08",
+        "last_update": "2026-12-04",
         "compatibilities": {},
         "tp2": "ChangeRussianEETTerms"
     },
@@ -70258,7 +70264,8 @@
         "games": [
             "BGEE",
             "BG2EE",
-            "EET"
+            "EET",
+            "IWDEE"
         ],
         "authors": [
             "ChrizFader"
@@ -70266,7 +70273,7 @@
         "team": [],
         "notes": [],
         "translation_state": "auto",
-        "safe": 1,
+        "safe": 2,
         "languages": [
             "br",
             "cn",
@@ -70279,9 +70286,9 @@
             "ru"
         ],
         "status": [
-            "beta"
+            "stable"
         ],
-        "last_update": "2026-11-16",
+        "last_update": "2026-12-11",
         "compatibilities": {
             "requires": [
                 "Windows",
@@ -70741,7 +70748,7 @@
         "status": [
             "stable"
         ],
-        "last_update": "2026-09-22",
+        "last_update": "2026-12-05",
         "compatibilities": {},
         "tp2": "hps_portraits_project "
     },
@@ -71996,7 +72003,7 @@
         "status": [
             "stable"
         ],
-        "last_update": "2026-10-13",
+        "last_update": "2026-12-04",
         "compatibilities": {},
         "tp2": "A7-MiscTweaks"
     },
@@ -72482,13 +72489,14 @@
         "safe": 2,
         "languages": [
             "en",
-            "ru"
+            "ru",
+            "cn"
         ],
         "status": [
             "stable",
             "hidden"
         ],
-        "last_update": "2022-11-22",
+        "last_update": "2026-11-27",
         "compatibilities": {},
         "tp2": "arath_eet"
     },
@@ -73741,7 +73749,7 @@
         "status": [
             "stable"
         ],
-        "last_update": "2026-11-08",
+        "last_update": "2026-12-03",
         "compatibilities": {},
         "tp2": "ForcedSlayerTransform"
     },
@@ -74801,14 +74809,15 @@
         "team": [],
         "notes": [],
         "translation_state": "n/a",
-        "safe": 1,
+        "safe": 2,
         "languages": [],
         "status": [
-            "beta"
+            "stable"
         ],
-        "last_update": "2026-09-08",
+        "last_update": "2026-11-29",
         "compatibilities": {
             "requires": [
+                "EE version >= 2.6",
                 348
             ]
         },
@@ -74844,7 +74853,7 @@
         "status": [
             "stable"
         ],
-        "last_update": "2026-09-21",
+        "last_update": "2026-12-03",
         "compatibilities": {
             "conflicts": [
                 526,
@@ -75187,7 +75196,7 @@
         "status": [
             "beta"
         ],
-        "last_update": "2026-11-08",
+        "last_update": "2026-12-09",
         "compatibilities": {},
         "tp2": "chriz-sod-remix"
     },
@@ -75292,7 +75301,7 @@
         "status": [
             "stable"
         ],
-        "last_update": "2026-11-23",
+        "last_update": "2026-12-11",
         "compatibilities": {
             "requires": [
                 "EE version >= 2.6",
@@ -75886,7 +75895,7 @@
         "status": [
             "stable"
         ],
-        "last_update": "2008-08-20",
+        "last_update": "2026-12-10",
         "compatibilities": {},
         "tp2": "bam"
     },
@@ -75980,9 +75989,9 @@
             "embed"
         ],
         "embedded_in": 2184,
-        "last_update": "2007-12-29",
+        "last_update": "2026-12-10",
         "compatibilities": {},
-        "tp2": "lich"
+        "tp2": "lichitem"
     },
     {
         "id": 2184,
@@ -76012,9 +76021,9 @@
         "status": [
             "stable"
         ],
-        "last_update": "2008-11-18",
+        "last_update": "2026-12-11",
         "compatibilities": {},
-        "tp2": "lich"
+        "tp2": "LichItemEnhanced"
     },
     {
         "id": 2185,
@@ -76504,7 +76513,7 @@
         "status": [
             "stable"
         ],
-        "last_update": "2008-01-29",
+        "last_update": "2026-12-10",
         "compatibilities": {},
         "tp2": "STObserver"
     },
@@ -76535,7 +76544,7 @@
         "status": [
             "stable"
         ],
-        "last_update": "2008-01-29",
+        "last_update": "2026-12-10",
         "compatibilities": {
             "requires": [
                 "ToB"
@@ -76607,7 +76616,7 @@
         "status": [
             "stable"
         ],
-        "last_update": "2007-11-11",
+        "last_update": "2026-12-10",
         "compatibilities": {},
         "tp2": "DarkRobe"
     },
@@ -76638,7 +76647,7 @@
         "status": [
             "stable"
         ],
-        "last_update": "2011-02-17",
+        "last_update": "2026-12-10",
         "compatibilities": {},
         "tp2": "vphermit"
     },
@@ -76669,7 +76678,7 @@
         "status": [
             "stable"
         ],
-        "last_update": "2009-08-04",
+        "last_update": "2026-12-10",
         "compatibilities": {},
         "tp2": "shmst"
     },
@@ -76700,7 +76709,7 @@
         "status": [
             "stable"
         ],
-        "last_update": "2008-10-09",
+        "last_update": "2026-12-10",
         "compatibilities": {},
         "tp2": "HORIZONWALKER"
     },
@@ -76731,7 +76740,7 @@
         "status": [
             "stable"
         ],
-        "last_update": "2009-04-30",
+        "last_update": "2026-12-10",
         "compatibilities": {},
         "tp2": "SOUL"
     },
@@ -76762,7 +76771,7 @@
         "status": [
             "stable"
         ],
-        "last_update": "2008-07-05",
+        "last_update": "2026-12-10",
         "compatibilities": {},
         "tp2": "GARCHER"
     },
@@ -76785,9 +76794,7 @@
             "wyk1987314"
         ],
         "team": [],
-        "notes": [
-            "Une variante moins puissante est indiquée dans le fichier source, datée du 28/04/2009."
-        ],
+        "notes": [],
         "translation_state": "auto",
         "safe": 2,
         "languages": [
@@ -76796,7 +76803,7 @@
         "status": [
             "stable"
         ],
-        "last_update": "2008-12-11",
+        "last_update": "2026-12-10",
         "compatibilities": {},
         "tp2": "FLAMELORD"
     },
@@ -76827,7 +76834,7 @@
         "status": [
             "stable"
         ],
-        "last_update": "2009-05-10",
+        "last_update": "2026-12-10",
         "compatibilities": {},
         "tp2": "Grenadier"
     },
@@ -76858,14 +76865,14 @@
         "status": [
             "stable"
         ],
-        "last_update": "2009-09-11",
+        "last_update": "2026-12-10",
         "compatibilities": {},
         "tp2": "warlock"
     },
     {
         "id": 2211,
         "name": "Berserker Ranger",
-        "description": "Kit conçu spécialement pour Minsc, qui remplace sa rage incontrôlable par une forme de berserk plus exploitable en combat. Il conserve l’identité de rôdeur brutal du personnage tout en supprimant certains pouvoirs plus classiques du rôdeur. Le mod ne remplace pas directement le fichier de Minsc afin d’éviter les conflits : le kit doit lui être attribué séparément, par exemple avec Shadow Keeper.",
+        "description": "Kit conçu spécialement pour Minsc, qui remplace sa rage incontrôlable par une forme de berserk plus exploitable en combat. Il conserve l’identité de rôdeur brutal du personnage tout en supprimant certains pouvoirs plus classiques du rôdeur.",
         "urls": [
             "https://trow.cc/board/showtopic=13588",
             "https://github.com/trow/minscer"
@@ -76881,7 +76888,7 @@
         ],
         "team": [],
         "notes": [
-            "Le kit doit être attribué à Minsc séparément, par exemple avec Shadow Keeper."
+            "Le kit doit être attribué à Minsc séparément, par exemple avec [[935]]."
         ],
         "translation_state": "auto",
         "safe": 2,
@@ -76891,7 +76898,7 @@
         "status": [
             "stable"
         ],
-        "last_update": "2008-05-29",
+        "last_update": "2026-12-10",
         "compatibilities": {},
         "tp2": "minscer"
     },
@@ -76923,7 +76930,7 @@
             "embed"
         ],
         "embedded_in": 2232,
-        "last_update": "2008-06-05",
+        "last_update": "2026-12-10",
         "compatibilities": {},
         "tp2": "ImproveKit"
     },
@@ -76956,7 +76963,7 @@
         "status": [
             "stable"
         ],
-        "last_update": "2026-05-26",
+        "last_update": "2026-11-30",
         "compatibilities": {},
         "tp2": "XiuDao"
     },
@@ -76989,7 +76996,7 @@
         "status": [
             "stable"
         ],
-        "last_update": "2024-05-04",
+        "last_update": "2026-12-01",
         "compatibilities": {},
         "tp2": "NatureWizard"
     },
@@ -77023,7 +77030,7 @@
         "status": [
             "stable"
         ],
-        "last_update": "2026-09-24",
+        "last_update": "2026-12-01",
         "compatibilities": {},
         "tp2": "ArcaneCaster"
     },
@@ -77056,7 +77063,7 @@
         "status": [
             "stable"
         ],
-        "last_update": "2026-06-08",
+        "last_update": "2026-11-30",
         "compatibilities": {},
         "tp2": "Voyagers"
     },
@@ -77089,7 +77096,7 @@
         "status": [
             "stable"
         ],
-        "last_update": "2025-03-26",
+        "last_update": "2026-12-01",
         "compatibilities": {},
         "tp2": "PhantomAssassin"
     },
@@ -77122,7 +77129,7 @@
         "status": [
             "stable"
         ],
-        "last_update": "2025-08-13",
+        "last_update": "2026-12-01",
         "compatibilities": {},
         "tp2": "FairyLandFavoredSoul"
     },
@@ -77155,7 +77162,7 @@
         "status": [
             "stable"
         ],
-        "last_update": "2025-03-23",
+        "last_update": "2026-12-01",
         "compatibilities": {},
         "tp2": "FairyLandWarrior"
     },
@@ -77188,7 +77195,7 @@
         "status": [
             "stable"
         ],
-        "last_update": "2026-09-26",
+        "last_update": "2026-12-01",
         "compatibilities": {},
         "tp2": "FairyLandSor"
     },
@@ -77221,7 +77228,7 @@
         "status": [
             "stable"
         ],
-        "last_update": "2026-11-16",
+        "last_update": "2026-12-09",
         "compatibilities": {},
         "tp2": "SoulLight"
     },
@@ -77254,7 +77261,7 @@
         "status": [
             "stable"
         ],
-        "last_update": "2026-11-18",
+        "last_update": "2026-12-04",
         "compatibilities": {},
         "tp2": "FairyLandGuardian"
     },
@@ -77287,7 +77294,7 @@
         "status": [
             "stable"
         ],
-        "last_update": "2026-11-18",
+        "last_update": "2026-12-09",
         "compatibilities": {},
         "tp2": "FairyLandExplorer"
     },
@@ -77385,7 +77392,7 @@
         "status": [
             "stable"
         ],
-        "last_update": "2026-08-07",
+        "last_update": "2026-12-01",
         "compatibilities": {},
         "tp2": "qin06qs"
     },
@@ -77450,7 +77457,7 @@
         "status": [
             "stable"
         ],
-        "last_update": "2026-05-25",
+        "last_update": "2026-12-04",
         "compatibilities": {},
         "tp2": "qin06zs"
     },
@@ -77483,7 +77490,7 @@
         "status": [
             "stable"
         ],
-        "last_update": "2026-08-07",
+        "last_update": "2026-12-07",
         "compatibilities": {},
         "tp2": "qin06dz"
     },
@@ -77515,7 +77522,7 @@
         "status": [
             "stable"
         ],
-        "last_update": "2013-09-08",
+        "last_update": "2026-12-10",
         "compatibilities": {},
         "tp2": "MindShoter"
     },
@@ -77548,7 +77555,7 @@
         "status": [
             "stable"
         ],
-        "last_update": "2020-08-14",
+        "last_update": "2026-07-07",
         "compatibilities": {},
         "tp2": "P5F"
     },
@@ -77580,7 +77587,7 @@
         "status": [
             "stable"
         ],
-        "last_update": "2014-09-09",
+        "last_update": "2026-12-10",
         "compatibilities": {},
         "tp2": "ImproveKit"
     },
@@ -77613,7 +77620,7 @@
         "status": [
             "stable"
         ],
-        "last_update": "2026-08-07",
+        "last_update": "2026-12-03",
         "compatibilities": {},
         "tp2": "qin06xd"
     },
@@ -77645,7 +77652,7 @@
         "status": [
             "stable"
         ],
-        "last_update": "2006-10-21",
+        "last_update": "2026-12-09",
         "compatibilities": {},
         "tp2": "xiedu"
     },
@@ -77778,7 +77785,8 @@
         "safe": 2,
         "languages": [
             "en",
-            "de"
+            "de",
+            "cn"
         ],
         "status": [
             "stable"
@@ -77817,7 +77825,7 @@
         "status": [
             "stable"
         ],
-        "last_update": "2026-12-12",
+        "last_update": "2026-12-10",
         "compatibilities": {
             "requires": [
                 "EE version >= 2.6",

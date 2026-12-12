@@ -30984,14 +30984,10 @@
             "status": "done",
             "source": "Second kit proposé dans le même mod, centré entièrement sur la maîtrise du feu. Il combine invocations de créatures enflammées, contrôle de zones, protections élémentaires et attaques de grande ampleur, avec une forte résistance au feu mais une faiblesse marquée au froid. La version d’origine étant elle aussi volontairement excessive, l’auteur a ensuite fourni une variante réduisant sa puissance."
         },
-        "notes": [
-            "源文件中标注了一个威力较弱的变体，日期为2009年4月28日。"
-        ],
+        "notes": [],
         "notes_meta": {
             "status": "done",
-            "source": [
-                "Une variante moins puissante est indiquée dans le fichier source, datée du 28/04/2009."
-            ]
+            "source": []
         }
     },
     {
@@ -31027,16 +31023,16 @@
         "local_name": "为Minsc特制宗派。狂暴游侠",
         "description": "这个宗派专为明斯克（Minsc）设计，将他不可控的狂暴替换为一种在战斗中更便于利用的狂暴形态。它保留了该角色凶悍游侠的身份，同时移除了游侠某些较为经典的能力。该模组不会直接替换明斯克的文件，以避免冲突：这个宗派必须单独分配给他，例如使用 Shadow Keeper。",
         "description_meta": {
-            "status": "done",
-            "source": "Kit conçu spécialement pour Minsc, qui remplace sa rage incontrôlable par une forme de berserk plus exploitable en combat. Il conserve l’identité de rôdeur brutal du personnage tout en supprimant certains pouvoirs plus classiques du rôdeur. Le mod ne remplace pas directement le fichier de Minsc afin d’éviter les conflits : le kit doit lui être attribué séparément, par exemple avec Shadow Keeper."
+            "status": "needs_review",
+            "source": "Kit conçu spécialement pour Minsc, qui remplace sa rage incontrôlable par une forme de berserk plus exploitable en combat. Il conserve l’identité de rôdeur brutal du personnage tout en supprimant certains pouvoirs plus classiques du rôdeur."
         },
         "notes": [
             "该宗派必须单独赋予明斯克，例如使用 Shadow Keeper。"
         ],
         "notes_meta": {
-            "status": "done",
+            "status": "needs_review",
             "source": [
-                "Le kit doit être attribué à Minsc séparément, par exemple avec Shadow Keeper."
+                "Le kit doit être attribué à Minsc séparément, par exemple avec [[935]]."
             ]
         }
     },
