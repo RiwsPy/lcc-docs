@@ -16,7 +16,7 @@ class IniCleaner(ModCleaner):
         "Tweak_early": "",
         "Late_Tweak": "",
         "Overwrite": "",
-        "Items": CategoryEnum.SPELL_ITEM.value,
+        "Items": CategoryEnum.ITEM.value,
         "Kits": CategoryEnum.KIT.value,
         "Story, Quest": CategoryEnum.QUEST.value,
         "Quest and NPC": CategoryEnum.QUEST.value,

@@ -119,7 +119,8 @@ Outil en ligne pour valider le format de votre json : https://jsonformatter.curi
  - PNJ One Day
  - PNJ (autre)
  - Forgeron et marchand
- - Sort et objet
+ - Sort
+ - Objet
  - Kit
  - Gameplay
  - Script et tactique

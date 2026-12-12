@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-02 18:41+0100\n"
-"PO-Revision-Date: 2026-12-02 18:43+0100\n"
+"POT-Creation-Date: 2026-12-12 18:03+0100\n"
+"PO-Revision-Date: 2026-12-12 18:05+0100\n"
 "Last-Translator: Riws <toto.streak289@passinbox.com>\n"
 "Language-Team: English\n"
 "Language: en\n"
@@ -95,26 +95,30 @@ msgid "Forgeron et marchand"
 msgstr "Blacksmith and merchant"
 
 #: settings.py:126
-msgid "Sort et objet"
-msgstr "Spell and item"
+msgid "Sort"
+msgstr "Spell"
 
 #: settings.py:127
+msgid "Objet"
+msgstr "Item"
+
+#: settings.py:128
 msgid "Kit"
 msgstr "Kit"
 
-#: settings.py:128
+#: settings.py:129
 msgid "Gameplay"
 msgstr "Tweak"
 
-#: settings.py:129
+#: settings.py:130
 msgid "Script et tactique"
 msgstr "Script and tactic"
 
-#: settings.py:130
+#: settings.py:131
 msgid "Personnalisation du groupe"
 msgstr "Party customisation"
 
-#: settings.py:131
+#: settings.py:132
 msgid "GemRB"
 msgstr "GemRB"
 
@@ -361,6 +365,9 @@ msgstr "Mod name, author or translator"
 #: i18n.py:124
 msgid "Légende :"
 msgstr "Legend:"
+
+#~ msgid "Sort et objet"
+#~ msgstr "Spell and item"
 
 #~ msgid "Nom du mod"
 #~ msgstr "Mod name"
