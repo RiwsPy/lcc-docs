@@ -2779,43 +2779,43 @@
     },
     {
         "id": 77,
-        "name": "Askaria Npc and Quest & ChaosKnight Kit and Npc",
-        "description": "Il s'agit d'un pack de deux mods : installez d'abord le profil, puisque Askaria en a besoin.|- Chaos Knight kit : ce mod ajoute le profil de Chevalier du Chaos et Jacob, un PNJ recrutable près du manoir de Bérégost, inspiré de Dota dans WoW3.|- Askaria Quest NPC : Au premier étage de l'Auberge de Feldpost à Bérégost, Askaria de l'aide contre des bandits. Une fois ces derniers éliminés, elle vous rejoindra pour retrouver ses parents.",
+        "name": "Askaria Npc and Quest",
+        "description": "Une jeune fille nommée Askaria demande de l'aider à combattre des bandits à l'entrée de l'auberge Feldpost à Bérégost. Après avoir vaincu ces malfrats, elle rejoindra votre groupe et vous vous lancez dans un périple pour découvrir la vérité sur le comportement mystérieux de ses parents.",
         "urls": [
             "https://www.shsforums.net/topic/51321-askaria-quest-chaosknight-kit-mod-v13/",
-            "https://github.com/The-Gate-Project/Askaria-Quest_ChaosKnight-kit"
+            "https://github.com/The-Gate-Project/Askaria-Quest_ChaosKnight-kit/tree/main/Askaria"
         ],
         "categories": [
-            "PNJ One Day",
-            "Kit"
+            "PNJ One Day"
         ],
         "games": [
             "BGT",
             "BGEE",
-            "BG2EE",
             "EET"
         ],
         "authors": [
             "Shi woo"
         ],
         "team": [],
-        "notes": [
-            "La version EE (et traduite) est disponible via le lien github.",
-            "Seul le kit est compatible BG2EE."
-        ],
+        "notes": [],
         "translation_state": "auto",
         "safe": 2,
         "languages": [
             "en",
             "fr",
-            "kr"
+            "kr",
+            "cn"
         ],
         "status": [
             "stable"
         ],
         "last_update": "2023-11-12",
-        "compatibilities": {},
-        "tp2": "Askaria;ChaosKnight"
+        "compatibilities": {
+            "requires": [
+                2243
+            ]
+        },
+        "tp2": "Askaria"
     },
     {
         "id": 78,
@@ -18240,7 +18240,7 @@
             "PNJ recrutable"
         ],
         "games": [
-            "IWD"
+            "BG2"
         ],
         "authors": [
             "DavidW"
@@ -18256,7 +18256,11 @@
             "stable"
         ],
         "last_update": "2019-02-14",
-        "compatibilities": {},
+        "compatibilities": {
+            "requires": [
+                523
+            ]
+        },
         "tp2": "ice_tutu_tweaks"
     },
     {
@@ -77932,5 +77936,42 @@
         "last_update": "2026-12-01",
         "compatibilities": {},
         "tp2": "qin06FixLegacySave"
+    },
+    {
+        "id": 2243,
+        "name": "ChaosKnight Kit",
+        "description": "Ce mod ajoute le profil de Chevalier du Chaos et Jacob, un PNJ recrutable près du manoir de Bérégost, inspiré de Dota dans WoW3.",
+        "urls": [
+            "https://www.shsforums.net/topic/51321-askaria-quest-chaosknight-kit-mod-v13/",
+            "https://github.com/The-Gate-Project/Askaria-Quest_ChaosKnight-kit/tree/main/ChaosKnight"
+        ],
+        "categories": [
+            "Kit"
+        ],
+        "games": [
+            "BGT",
+            "BGEE",
+            "BG2EE",
+            "EET"
+        ],
+        "authors": [
+            "Shi woo"
+        ],
+        "team": [],
+        "notes": [],
+        "translation_state": "auto",
+        "safe": 2,
+        "languages": [
+            "en",
+            "fr",
+            "kr",
+            "cn"
+        ],
+        "status": [
+            "stable"
+        ],
+        "last_update": "2023-11-12",
+        "compatibilities": {},
+        "tp2": "ChaosKnight"
     }
 ]

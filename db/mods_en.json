@@ -1094,21 +1094,15 @@
     },
     {
         "id": 77,
-        "description": "This is a pack of two mods: install the kit first, since Askaria needs it.|- Chaos Knight kit: this mod adds the Chaos Knight kit and Jacob, a recruitable NPC near the manor of Beregost, inspired by Dota in WoW3.|- Askaria Quest NPC: On the second floor of the Feldpost Inn in Beregost, Askaria asks for help against bandits. Once they've been eliminated, she'll join you to find her parents.",
+        "description": "A girl named Askaria asks for your help to fight bandits at the entrance to the Feldepost Inn in Beregost. After defeating the thugs, she joins your party and you begin a journey to discover the truth about the mysterious behavior of her parents.",
         "description_meta": {
             "status": "needs_review",
-            "source": "Il s'agit d'un pack de deux mods : installez d'abord le profil, puisque Askaria en a besoin.|- Chaos Knight kit : ce mod ajoute le profil de Chevalier du Chaos et Jacob, un PNJ recrutable près du manoir de Bérégost, inspiré de Dota dans WoW3.|- Askaria Quest NPC : Au premier étage de l'Auberge de Feldpost à Bérégost, Askaria de l'aide contre des bandits. Une fois ces derniers éliminés, elle vous rejoindra pour retrouver ses parents."
+            "source": "Une jeune fille nommée Askaria demande de l'aider à combattre des bandits à l'entrée de l'auberge Feldpost à Bérégost. Après avoir vaincu ces malfrats, elle rejoindra votre groupe et vous vous lancez dans un périple pour découvrir la vérité sur le comportement mystérieux de ses parents."
         },
-        "notes": [
-            "The EE (and translated) version is available via the github link.",
-            "Only the kit is BG2EE compatible."
-        ],
+        "notes": [],
         "notes_meta": {
-            "status": "needs_review",
-            "source": [
-                "La version EE (et traduite) est disponible via le lien github.",
-                "Seul le kit est compatible BG2EE."
-            ]
+            "status": "done",
+            "source": []
         }
     },
     {
@@ -7231,7 +7225,7 @@
     },
     {
         "id": 512,
-        "description": "It also contains 11 recruitable NPCs, created from the sound sets and portraits of the existing game. These are basic NPCs, at about the same level as BG1 NPCs. In other words, they have a recruiting dialog and not much else - no interactions, romances, quests or the like.|Ragnar Thundershield, dwarf fighter: STR 18/71, DEX 16, CON 18, INT 9, WIS 10, CHA 11.|Marcus, assassin: STR 16, DEX 18, CON 16, INT 10, WIS 10, CHA 9.|Vilmar Wolf-Slayer, barbarian: STR 18/88, DEX 15, CON 17, INT 10, WIS 10, CHA 14.|Endricane, priest of Lathander: STR 13, DEX 16, CON 11, INT 11, WIS 17, CHA 14.|Eloise, thief/mage: STR 10, DEX 18, CON 9, INT 17, WIS 8, CHA 14.|Ilauna, mage: STR 10, DEX 17, CON 16, INT 17, WIS 12, CHA 14.|Moranir, avengeur: STR 12, DEX 16, CON 10, INT 11, WIS 16, CHA 15.|Morgana, bard: STR 14, DEX 16, CON 11, INT 17, WIS 13, CHA 16.|Syleen, undead hunter: STR 18/38, DEX 16, CON 17, INT 10, WIS 14, CHA 17.|Arris Carthimon, sorcerer: STR 10, DEX 17, CON 15, INT 13, WIS 11, CHA 13.|Elyvir Blacksheaf, archer: STR 16, DEX 19, CON 14, INT 11, WIS 14, CHA 13.|Kori Fire-Eye, fighter/cleric: STR 18/56, DEX 10, CON 17, INT 12, WIS 18, CHA 14.",
+        "description": "This mod includes the latest fixes for the [[523]] mod. It also contains 11 joinable NPCs, created from the sound sets and portraits of the existing game. These are basic NPCs, at about the same level as BG1 NPCs. In other words, they have a recruiting dialog and not much else - no interactions, romances, quests or the like.|Ragnar Thundershield, dwarf fighter: STR 18/71, DEX 16, CON 18, INT 9, WIS 10, CHA 11.|Marcus, assassin: STR 16, DEX 18, CON 16, INT 10, WIS 10, CHA 9.|Vilmar Wolf-Slayer, barbarian: STR 18/88, DEX 15, CON 17, INT 10, WIS 10, CHA 14.|Endricane, priest of Lathander: STR 13, DEX 16, CON 11, INT 11, WIS 17, CHA 14.|Eloise, thief/mage: STR 10, DEX 18, CON 9, INT 17, WIS 8, CHA 14.|Ilauna, mage: STR 10, DEX 17, CON 16, INT 17, WIS 12, CHA 14.|Moranir, avengeur: STR 12, DEX 16, CON 10, INT 11, WIS 16, CHA 15.|Morgana, bard: STR 14, DEX 16, CON 11, INT 17, WIS 13, CHA 16.|Syleen, undead hunter: STR 18/38, DEX 16, CON 17, INT 10, WIS 14, CHA 17.|Arris Carthimon, sorcerer: STR 10, DEX 17, CON 15, INT 13, WIS 11, CHA 13.|Elyvir Blacksheaf, archer: STR 16, DEX 19, CON 14, INT 11, WIS 14, CHA 13.|Kori Fire-Eye, fighter/cleric: STR 18/56, DEX 10, CON 17, INT 12, WIS 18, CHA 14.",
         "description_meta": {
             "status": "needs_review",
             "source": "Il s'agit du supplément de correctifs et d'ajustements indispensable au mod [[523]].|Il contient par ailleurs 11 PNJ recrutables, créés à partir des jeux de sons et des portraits du jeu existant. Ce sont des PNJ de base, à peu près au niveau des PNJ de BG1. En d'autres termes, ils disposent d'un dialogue de recrutement et de pas grand-chose d'autre, pas d'interactions, de romances, de quêtes ou autres.|Ragnar Thundershield, guerrier nain : FOR 18/71, DEX 16, CON 18, INT 9, SAG 10, CHA 11.|Marcus, assassin : FOR 16, DEX 18, CON 16, INT 10, SAG 10, CHA 9.|Vilmar Wolf-Slayer, barbare : FOR 18/88, DEX 15, CON 17, INT 10, SAG 10, CHA 14.|Endricane, prêtre de Lathandre : FOR 13, DEX 16, CON 11, INT 11, SAG 17, CHA 14.|Eloise, voleur/mage : FOR 10, DEX 18, CON 9, INT 17, SAG 8, CHA 14.|Ilauna, mage : FOR 10, DEX 17, CON 16, INT 17, SAG 12, CHA 14.|Moranir, vengeur : FOR 12, DEX 16, CON 10, INT 11, SAG 16, CHA 15.|Morgana, barde : FOR 14, DEX 16, CON 11, INT 17, SAG 13, CHA 16.|Syleen, chasseur de morts-vivants : FOR 18/38, DEX 16, CON 17, INT 10, SAG 14, CHA 17.|Arris Carthimon, ensorceleur : FOR 10, DEX 17, CON 15, INT 13, SAG 11, CHA 13.|Elyvir Blacksheaf, archer : FOR 16, DEX 19, CON 14, INT 11, SAG 14, CHA 13.|Kori Fire-Eye, guerrier/clerc : FOR 18/56, DEX 10, CON 17, INT 12, SAG 18, CHA 14."
@@ -31117,6 +31111,19 @@
         "description_meta": {
             "status": "needs_review",
             "source": "En mode Legacy of Bhaal, certaines situations extrêmes ou certains calculs peuvent entraîner un bug de type « débordement négatif » (underflow) au niveau des jets de sauvegarde de base des personnages. Ce mod vise à corriger ce problème en garantissant que la valeur minimale des jets de sauvegarde de base ne soit jamais inférieure à 0, afin d'assurer le bon fonctionnement et l'équité des mécanismes fondamentaux du jeu."
+        },
+        "notes": [],
+        "notes_meta": {
+            "status": "done",
+            "source": []
+        }
+    },
+    {
+        "id": 2243,
+        "description": "This mod adds the Chaos Knight kit and Jacob, a recruitable NPC near the manor of Beregost, inspired by Dota in WoW3.",
+        "description_meta": {
+            "status": "needs_review",
+            "source": "Ce mod ajoute le profil de Chevalier du Chaos et Jacob, un PNJ recrutable près du manoir de Bérégost, inspiré de Dota dans WoW3."
         },
         "notes": [],
         "notes_meta": {

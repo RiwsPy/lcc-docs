@@ -1112,19 +1112,13 @@
         "id": 77,
         "description": "这是一个包含两个模组的整合包：请先安装宗派部分，因为阿斯卡莉亚需要它。|- 混沌骑士宗派：该模组新增了混沌骑士宗派，以及雅各布这位可招募NPC，他出现在贝尔苟斯特的宅邸附近，灵感来源于《魔兽争霸3》中的Dota。 |- 阿斯卡莉亚任务NPC：在贝尔苟斯特的费尔德的旅店二楼，阿斯卡莉亚会请求你帮助她对付强盗。消灭强盗后，她会加入你，一同寻找她的父母。",
         "description_meta": {
-            "status": "done",
-            "source": "Il s'agit d'un pack de deux mods : installez d'abord le profil, puisque Askaria en a besoin.|- Chaos Knight kit : ce mod ajoute le profil de Chevalier du Chaos et Jacob, un PNJ recrutable près du manoir de Bérégost, inspiré de Dota dans WoW3.|- Askaria Quest NPC : Au premier étage de l'Auberge de Feldpost à Bérégost, Askaria de l'aide contre des bandits. Une fois ces derniers éliminés, elle vous rejoindra pour retrouver ses parents."
+            "status": "needs_review",
+            "source": "Une jeune fille nommée Askaria demande de l'aider à combattre des bandits à l'entrée de l'auberge Feldpost à Bérégost. Après avoir vaincu ces malfrats, elle rejoindra votre groupe et vous vous lancez dans un périple pour découvrir la vérité sur le comportement mystérieux de ses parents."
         },
-        "notes": [
-            "EE 版本（以及翻译版）可通过 github 链接获取。",
-            "只有宗派与 BG2EE 兼容。"
-        ],
+        "notes": [],
         "notes_meta": {
             "status": "done",
-            "source": [
-                "La version EE (et traduite) est disponible via le lien github.",
-                "Seul le kit est compatible BG2EE."
-            ]
+            "source": []
         }
     },
     {
@@ -31472,6 +31466,19 @@
         "description_meta": {
             "status": "todo",
             "source": "En mode Legacy of Bhaal, certaines situations extrêmes ou certains calculs peuvent entraîner un bug de type « débordement négatif » (underflow) au niveau des jets de sauvegarde de base des personnages. Ce mod vise à corriger ce problème en garantissant que la valeur minimale des jets de sauvegarde de base ne soit jamais inférieure à 0, afin d'assurer le bon fonctionnement et l'équité des mécanismes fondamentaux du jeu."
+        },
+        "notes": [],
+        "notes_meta": {
+            "status": "done",
+            "source": []
+        }
+    },
+    {
+        "id": 2243,
+        "description": "",
+        "description_meta": {
+            "status": "todo",
+            "source": "Ce mod ajoute le profil de Chevalier du Chaos et Jacob, un PNJ recrutable près du manoir de Bérégost, inspiré de Dota dans WoW3."
         },
         "notes": [],
         "notes_meta": {
