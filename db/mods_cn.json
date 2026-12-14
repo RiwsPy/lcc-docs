@@ -11300,8 +11300,8 @@
         "id": 795,
         "description": "这个波兰模组（北方回忆）修改了BG2中的33件物品，使其更有用，并在渥金商场的米拉商店中添加了来自[[761]]的35件物品。此外，它还添加了商人黛德丽和乔卢夫，并略微修改了前厅的环境。",
         "description_meta": {
-            "status": "done",
-            "source": "Ce mod polonais (Pamiątki z Północy) modifie 33 objets de BG2 pour les rendre plus utiles, et ajoute 35 objets de [[761]] à l'échoppe de Mira sur la Promenade de Waukyne. Par ailleurs, il ajoute les vendeurs Deidre et Joluv, et modifie quelque peu l'environnement de l'Antichambre."
+            "status": "needs_review",
+            "source": "Ce mod modifie 33 objets de BG2 pour les rendre plus utiles, et ajoute 35 objets de [[761]] à l'échoppe de Mira sur la Promenade de Waukyne. Par ailleurs, il ajoute les vendeurs Deidre et Joluv, et modifie quelque peu l'environnement de l'Antichambre."
         },
         "notes": [],
         "notes_meta": {
@@ -11378,8 +11378,8 @@
         "id": 801,
         "description": "此小型模组修改了法师、术士、盗贼和吟游诗人的生命骰，以使用《Pathfinder》的数值：法师和术士为1d6，盗贼、吟游诗人和龙脉术士为1d8。多职业角色的表格也已调整。新表格[在此](https://www.shsforums.net/index.php?app=core&amp;module=attach&section=attach&amp;attach_id=29470)。|安装时，您有四个选项：`Normal Rolls`用于未修改的游戏，`Average Rolls`如果您已安装[[1141]]的组件`Higher HP on Level Up: Average Rolls`（修改后生命骰的平均值），`Maximum Rolls`如果您已安装[[1141]]的组件`Higher HP on Level Up: Maximum Rolls`（修改后生命骰的最大值），以及`Ideal Average Rolls`，这是模组作者偏好的选项（生命骰平均值+1）。",
         "description_meta": {
-            "status": "done",
-            "source": "Ce mini mod modifie les dés de vie des mages, sorciers, voleurs et bardes pour utiliser les valeurs de Pathfinder : 1d6 pour les mages et les sorciers, 1d8 pour les voleurs, les bardes et les disciples de dragon. Les tables de multi-classés ont ont aussi été ajustées. Nouvelles tables [ici](https://www.shsforums.net/index.php?app=core&amp;module=attach&section=attach&amp;attach_id=29470).|À l'installation, vous avez quatre options : `Normal Rolls` pour les jeux non moddés, `Average Rolls` si vous avez installé le composant `Higher HP on Level Up: Average Rolls` de [[1141]] (résultat moyen des dés de vie modifiés), `Maximum Rolls` si vous avez installé le composant `Higher HP on Level Up: Maximum Rolls` de [[1141]] (jet maximum des dés de vie modifiés) et `Ideal Average Rolls`, une option préférée par l'auteur du mod (jets de dés moyens +1)."
+            "status": "needs_review",
+            "source": "Ce mini mod modifie les dés de vie des mages, sorciers, voleurs et bardes pour utiliser les valeurs de Pathfinder : 1d6 pour les mages et les sorciers, 1d8 pour les voleurs, les bardes et les disciples de dragon. Les tables de multi-classés ont ont aussi été ajustées.|À l'installation, vous avez quatre options : `Normal Rolls` pour les jeux non moddés, `Average Rolls` si vous avez installé le composant `Higher HP on Level Up: Average Rolls` de [[1141]] (résultat moyen des dés de vie modifiés), `Maximum Rolls` si vous avez installé le composant `Higher HP on Level Up: Maximum Rolls` de [[1141]] (jet maximum des dés de vie modifiés) et `Ideal Average Rolls`, une option préférée par l'auteur du mod (jets de dés moyens +1)."
         },
         "notes": [
             "最后一个可选组件“职业描述修改”与 IWD:EE 以及法语安装的游戏不兼容。"
@@ -11515,7 +11515,7 @@
         "description": "此模组以[[562]]的方式修改了PST:EE中的许多杂物（武器和装备），目的是让装备选择和战斗管理变得更有趣。它统一了不同类型武器造成的伤害，使某些武器符合其描述，并根据职业重新平衡了物品的威力（例如，在PST中，法师获得良好AC的机会比战士还高！）。",
         "description_meta": {
             "status": "done",
-            "source": "Ce mod modifie de nombreux objets various (armes et équipement) dans PST:EE à la manière d'[[562]], dans le but de rendre le choix de l'équipement et la gestion des combats beaucoup plus intéressants. Il uniformise les dégâts infligés par type d'armes, rend certaines armes conformes à leur description, et rééquilibre la puissance des objets selon les classes (par exemple, dans PST, les mages avaient plus de chances d'obtenir une bonne CA qu'un guerrier !)."
+            "source": "Ce mod modifie de nombreux objets (armes et équipement) dans PST:EE à la manière d'[[562]], dans le but de rendre le choix de l'équipement et la gestion des combats beaucoup plus intéressants. Il uniformise les dégâts infligés par type d'armes, rend certaines armes conformes à leur description, et rééquilibre la puissance des objets selon les classes (par exemple, dans PST, les mages avaient plus de chances d'obtenir une bonne CA qu'un guerrier !)."
         },
         "notes": [],
         "notes_meta": {
@@ -12072,8 +12072,8 @@
         "id": 848,
         "description": "这个“拉斯特物品包”的现代版本降低了某些物品的强度，并增强了其他物品的强度。",
         "description_meta": {
-            "status": "done",
-            "source": "Cette version moderne du \"Pack d'objets de Rastor\" réduit la puissance de certains objets, et augmente celle d'autres qui en manquent."
+            "status": "needs_review",
+            "source": "Cette version moderne du [[978]] réduit la puissance de certains objets, et augmente celle d'autres qui en manquent."
         },
         "notes": [],
         "notes_meta": {
@@ -13192,8 +13192,8 @@
         "id": 925,
         "description": "这个小模组在博德之门II中添加了数种新的防护物品。需要巴尔王座。",
         "description_meta": {
-            "status": "done",
-            "source": "Ce petit mod ajoute plusieurs nouveaux objets de protection dans Baldur's Gate II. ToB est nécessaire."
+            "status": "needs_review",
+            "source": "Ce petit mod ajoute plusieurs nouveaux objets de protection dans Baldur's Gate II."
         },
         "notes": [],
         "notes_meta": {
@@ -16811,8 +16811,8 @@
         "id": 1180,
         "description": "这个模组植入了许多来自博德之门Ⅱ和BG1Tutu版，以及博德之门三部曲博德之门部分的物品，主要是容器和异域武器。其他组件将撒恩转变为法师，增强武僧和维康妮亚，并提供其他外观调整，例如为可招募NPC提供的新肖像。",
         "description_meta": {
-            "status": "done",
-            "source": "Ce mod implante plusieurs objets de BG2 and BG1Tutu et dans la partie BG de BGT, essentiellement des contenants et des armes exotiques. D'autres composants transforment Xan en sorcier, améliore les moines et Viconia, et proposent d'autres ajustements cosmétiques comme des nouveaux portraits pour les PNJ recrutables."
+            "status": "needs_review",
+            "source": "Ce mod implante plusieurs objets de BG2 et BG1Tutu dans la partie BG de BGT, essentiellement des contenants et des armes exotiques. D'autres composants transforment Xan en sorcier, améliore les moines et Viconia, et proposent d'autres ajustements cosmétiques comme des nouveaux portraits pour les PNJ recrutables."
         },
         "notes": [],
         "notes_meta": {

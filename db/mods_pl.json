@@ -10873,7 +10873,7 @@
         "description": "",
         "description_meta": {
             "status": "todo",
-            "source": "Ce mod polonais (Pamiątki z Północy) modifie 33 objets de BG2 pour les rendre plus utiles, et ajoute 35 objets de [[761]] à l'échoppe de Mira sur la Promenade de Waukyne. Par ailleurs, il ajoute les vendeurs Deidre et Joluv, et modifie quelque peu l'environnement de l'Antichambre."
+            "source": "Ce mod modifie 33 objets de BG2 pour les rendre plus utiles, et ajoute 35 objets de [[761]] à l'échoppe de Mira sur la Promenade de Waukyne. Par ailleurs, il ajoute les vendeurs Deidre et Joluv, et modifie quelque peu l'environnement de l'Antichambre."
         },
         "notes": [],
         "notes_meta": {
@@ -10951,7 +10951,7 @@
         "description": "",
         "description_meta": {
             "status": "todo",
-            "source": "Ce mini mod modifie les dés de vie des mages, sorciers, voleurs et bardes pour utiliser les valeurs de Pathfinder : 1d6 pour les mages et les sorciers, 1d8 pour les voleurs, les bardes et les disciples de dragon. Les tables de multi-classés ont ont aussi été ajustées. Nouvelles tables [ici](https://www.shsforums.net/index.php?app=core&amp;module=attach&section=attach&amp;attach_id=29470).|À l'installation, vous avez quatre options : `Normal Rolls` pour les jeux non moddés, `Average Rolls` si vous avez installé le composant `Higher HP on Level Up: Average Rolls` de [[1141]] (résultat moyen des dés de vie modifiés), `Maximum Rolls` si vous avez installé le composant `Higher HP on Level Up: Maximum Rolls` de [[1141]] (jet maximum des dés de vie modifiés) et `Ideal Average Rolls`, une option préférée par l'auteur du mod (jets de dés moyens +1)."
+            "source": "Ce mini mod modifie les dés de vie des mages, sorciers, voleurs et bardes pour utiliser les valeurs de Pathfinder : 1d6 pour les mages et les sorciers, 1d8 pour les voleurs, les bardes et les disciples de dragon. Les tables de multi-classés ont ont aussi été ajustées.|À l'installation, vous avez quatre options : `Normal Rolls` pour les jeux non moddés, `Average Rolls` si vous avez installé le composant `Higher HP on Level Up: Average Rolls` de [[1141]] (résultat moyen des dés de vie modifiés), `Maximum Rolls` si vous avez installé le composant `Higher HP on Level Up: Maximum Rolls` de [[1141]] (jet maximum des dés de vie modifiés) et `Ideal Average Rolls`, une option préférée par l'auteur du mod (jets de dés moyens +1)."
         },
         "notes": [],
         "notes_meta": {
@@ -11076,7 +11076,7 @@
         "description": "",
         "description_meta": {
             "status": "todo",
-            "source": "Ce mod modifie de nombreux objets various (armes et équipement) dans PST:EE à la manière d'[[562]], dans le but de rendre le choix de l'équipement et la gestion des combats beaucoup plus intéressants. Il uniformise les dégâts infligés par type d'armes, rend certaines armes conformes à leur description, et rééquilibre la puissance des objets selon les classes (par exemple, dans PST, les mages avaient plus de chances d'obtenir une bonne CA qu'un guerrier !)."
+            "source": "Ce mod modifie de nombreux objets (armes et équipement) dans PST:EE à la manière d'[[562]], dans le but de rendre le choix de l'équipement et la gestion des combats beaucoup plus intéressants. Il uniformise les dégâts infligés par type d'armes, rend certaines armes conformes à leur description, et rééquilibre la puissance des objets selon les classes (par exemple, dans PST, les mages avaient plus de chances d'obtenir une bonne CA qu'un guerrier !)."
         },
         "notes": [],
         "notes_meta": {
@@ -11609,7 +11609,7 @@
         "description": "",
         "description_meta": {
             "status": "todo",
-            "source": "Cette version moderne du \"Pack d'objets de Rastor\" réduit la puissance de certains objets, et augmente celle d'autres qui en manquent."
+            "source": "Cette version moderne du [[978]] réduit la puissance de certains objets, et augmente celle d'autres qui en manquent."
         },
         "notes": [],
         "notes_meta": {
@@ -12694,7 +12694,7 @@
         "description": "",
         "description_meta": {
             "status": "todo",
-            "source": "Ce petit mod ajoute plusieurs nouveaux objets de protection dans Baldur's Gate II. ToB est nécessaire."
+            "source": "Ce petit mod ajoute plusieurs nouveaux objets de protection dans Baldur's Gate II."
         },
         "notes": [],
         "notes_meta": {
@@ -16230,7 +16230,7 @@
         "description": "",
         "description_meta": {
             "status": "todo",
-            "source": "Ce mod implante plusieurs objets de BG2 and BG1Tutu et dans la partie BG de BGT, essentiellement des contenants et des armes exotiques. D'autres composants transforment Xan en sorcier, améliore les moines et Viconia, et proposent d'autres ajustements cosmétiques comme des nouveaux portraits pour les PNJ recrutables."
+            "source": "Ce mod implante plusieurs objets de BG2 et BG1Tutu dans la partie BG de BGT, essentiellement des contenants et des armes exotiques. D'autres composants transforment Xan en sorcier, améliore les moines et Viconia, et proposent d'autres ajustements cosmétiques comme des nouveaux portraits pour les PNJ recrutables."
         },
         "notes": [],
         "notes_meta": {
@@ -28586,6 +28586,7 @@
     },
     {
         "id": 2101,
+        "local_name": "Podwójna Gra Łotra",
         "description": "",
         "description_meta": {
             "status": "todo",

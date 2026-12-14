@@ -22151,7 +22151,7 @@
     },
     {
         "id": 622,
-        "name": "Bhaal's champion",
+        "name": "Champion of Bhaal",
         "description": "Ce mod fait partie d'un projet plus important : `Le protecteur de Baldur`, en cours de réalisation, qui est une suite de BG1 après la mort de Sarevok. L'aventure commence à l'auberge du Heaume et de la cape où vous pourrez recruter vos fidèles compagnons de BG1 (3 nouveaux PNJ sont proposés). Vous rechercherez une sortie dans un donjon entouré de mystères liés à votre père, Bhaal. Le mod contient 16 nouvelles cartes pour environ 10 heures de jeu.",
         "urls": [
             "https://www.baldursgateworld.fr/viewtopic.php?t=32721",
@@ -28172,7 +28172,7 @@
     {
         "id": 795,
         "name": "Northern Memories",
-        "description": "Ce mod polonais (Pamiątki z Północy) modifie 33 objets de BG2 pour les rendre plus utiles, et ajoute 35 objets de [[761]] à l'échoppe de Mira sur la Promenade de Waukyne. Par ailleurs, il ajoute les vendeurs Deidre et Joluv, et modifie quelque peu l'environnement de l'Antichambre.",
+        "description": "Ce mod modifie 33 objets de BG2 pour les rendre plus utiles, et ajoute 35 objets de [[761]] à l'échoppe de Mira sur la Promenade de Waukyne. Par ailleurs, il ajoute les vendeurs Deidre et Joluv, et modifie quelque peu l'environnement de l'Antichambre.",
         "urls": [
             "https://baldur.cob-bg.pl/node/763",
             "https://baldur.cob-bg.pl/download/bg2/items/Pamiatki_z_Polnocy_v1.0.zip"
@@ -28368,7 +28368,7 @@
     {
         "id": 801,
         "name": "Pathfinder Hit Dice",
-        "description": "Ce mini mod modifie les dés de vie des mages, sorciers, voleurs et bardes pour utiliser les valeurs de Pathfinder : 1d6 pour les mages et les sorciers, 1d8 pour les voleurs, les bardes et les disciples de dragon. Les tables de multi-classés ont ont aussi été ajustées. Nouvelles tables [ici](https://www.shsforums.net/index.php?app=core&amp;module=attach&section=attach&amp;attach_id=29470).|À l'installation, vous avez quatre options : `Normal Rolls` pour les jeux non moddés, `Average Rolls` si vous avez installé le composant `Higher HP on Level Up: Average Rolls` de [[1141]] (résultat moyen des dés de vie modifiés), `Maximum Rolls` si vous avez installé le composant `Higher HP on Level Up: Maximum Rolls` de [[1141]] (jet maximum des dés de vie modifiés) et `Ideal Average Rolls`, une option préférée par l'auteur du mod (jets de dés moyens +1).",
+        "description": "Ce mini mod modifie les dés de vie des mages, sorciers, voleurs et bardes pour utiliser les valeurs de Pathfinder : 1d6 pour les mages et les sorciers, 1d8 pour les voleurs, les bardes et les disciples de dragon. Les tables de multi-classés ont ont aussi été ajustées.|À l'installation, vous avez quatre options : `Normal Rolls` pour les jeux non moddés, `Average Rolls` si vous avez installé le composant `Higher HP on Level Up: Average Rolls` de [[1141]] (résultat moyen des dés de vie modifiés), `Maximum Rolls` si vous avez installé le composant `Higher HP on Level Up: Maximum Rolls` de [[1141]] (jet maximum des dés de vie modifiés) et `Ideal Average Rolls`, une option préférée par l'auteur du mod (jets de dés moyens +1).",
         "urls": [
             "https://www.shsforums.net/topic/59184-mod-pathfinder-hit-dice/",
             "https://github.com/Spellhold-Studios/Miscellaneous/raw/refs/heads/main/mods/Pathfinder-Hit-Dice.rar"
@@ -28683,7 +28683,7 @@
     {
         "id": 810,
         "name": "Items of the Planes",
-        "description": "Ce mod modifie de nombreux objets various (armes et équipement) dans PST:EE à la manière d'[[562]], dans le but de rendre le choix de l'équipement et la gestion des combats beaucoup plus intéressants. Il uniformise les dégâts infligés par type d'armes, rend certaines armes conformes à leur description, et rééquilibre la puissance des objets selon les classes (par exemple, dans PST, les mages avaient plus de chances d'obtenir une bonne CA qu'un guerrier !).",
+        "description": "Ce mod modifie de nombreux objets (armes et équipement) dans PST:EE à la manière d'[[562]], dans le but de rendre le choix de l'équipement et la gestion des combats beaucoup plus intéressants. Il uniformise les dégâts infligés par type d'armes, rend certaines armes conformes à leur description, et rééquilibre la puissance des objets selon les classes (par exemple, dans PST, les mages avaient plus de chances d'obtenir une bonne CA qu'un guerrier !).",
         "urls": [
             "https://forums.beamdog.com/discussion/69700/",
             "https://github.com/aquadrizzt/PlanarItems"
@@ -30079,7 +30079,7 @@
     {
         "id": 848,
         "name": "RPG Dungeon Item Pack",
-        "description": "Cette version moderne du \"Pack d'objets de Rastor\" réduit la puissance de certains objets, et augmente celle d'autres qui en manquent.",
+        "description": "Cette version moderne du [[978]] réduit la puissance de certains objets, et augmente celle d'autres qui en manquent.",
         "urls": [
             "https://github.com/Spellhold-Studios/RPG-Dungeon-Item-Pack"
         ],
@@ -32893,7 +32893,7 @@
     {
         "id": 925,
         "name": "Selune's Armoury",
-        "description": "Ce petit mod ajoute plusieurs nouveaux objets de protection dans Baldur's Gate II. ToB est nécessaire.",
+        "description": "Ce petit mod ajoute plusieurs nouveaux objets de protection dans Baldur's Gate II.",
         "urls": [
             "https://america.iegmc.com/moongaze/SeluneArmoury_v1.rar"
         ],
@@ -32910,15 +32910,20 @@
         "team": [],
         "notes": [],
         "translation_state": "auto",
-        "safe": 2,
+        "safe": 1,
         "languages": [
             "en"
         ],
         "status": [
-            "stable"
+            "embed"
         ],
+        "embedded_in": 1188,
         "last_update": "2006-03-01",
-        "compatibilities": {},
+        "compatibilities": {
+            "requires": [
+                "ToB"
+            ]
+        },
         "tp2": "SeluneArmoury"
     },
     {
@@ -34830,8 +34835,7 @@
         "name": "Sorcerer's Place Item Collection",
         "description": "Ce vieux mod ajoute de nombreux objets dans le magasin de Joluv.",
         "urls": [
-            "https://sorcerers.net/Games/dl.php?s=BG2&f=BG2/spitems.zip",
-            "https://www.shsforums.net/index.php?app=core&module=attach&section=attach&attach_id=28057"
+            "https://sorcerers.net/Games/dl.php?s=BG2&f=BG2/spitems.zip"
         ],
         "categories": [
             "Objet"
@@ -34841,7 +34845,7 @@
             "BGT"
         ],
         "authors": [
-            "archmage183"
+            "Rastor"
         ],
         "team": [],
         "notes": [
@@ -34854,15 +34858,16 @@
             "ru"
         ],
         "status": [
-            "obsolete"
+            "embed"
         ],
+        "embedded_in": 848,
         "last_update": "2004-01-01",
         "compatibilities": {
             "conflicts": [
                 "ToB"
             ]
         },
-        "tp2": "spitems"
+        "tp2": "SPItemPack"
     },
     {
         "id": 979,
@@ -42097,7 +42102,7 @@
     {
         "id": 1180,
         "name": "Lost Items",
-        "description": "Ce mod implante plusieurs objets de BG2 and BG1Tutu et dans la partie BG de BGT, essentiellement des contenants et des armes exotiques. D'autres composants transforment Xan en sorcier, améliore les moines et Viconia, et proposent d'autres ajustements cosmétiques comme des nouveaux portraits pour les PNJ recrutables.",
+        "description": "Ce mod implante plusieurs objets de BG2 et BG1Tutu dans la partie BG de BGT, essentiellement des contenants et des armes exotiques. D'autres composants transforment Xan en sorcier, améliore les moines et Viconia, et proposent d'autres ajustements cosmétiques comme des nouveaux portraits pour les PNJ recrutables.",
         "urls": [
             "https://america.iegmc.com/lostitems/LostItems_vR2.rar"
         ],
@@ -42387,6 +42392,7 @@
             "EET"
         ],
         "authors": [
+            "Moongaze",
             "St.Aion"
         ],
         "team": [],
@@ -42401,7 +42407,11 @@
             "stable"
         ],
         "last_update": "2024-08-19",
-        "compatibilities": {},
+        "compatibilities": {
+            "requires": [
+                "ToB"
+            ]
+        },
         "tp2": "VolcanicArmoury"
     },
     {
@@ -63293,6 +63303,7 @@
         "description": "Ce mod fait de Clara un PNJ à part entière, en vous permettant de vous retourner contre Hexxat après la mort scénarisée de Clara, de la tuer et de ramener Clara à la vie. Il enrichit également la voie du côté obscur d’Anomen avec de nouvelles interactions.",
         "urls": [
             "https://trow.cc/board/showtopic=53570",
+            "https://www.gibberlings3.net/forums/topic/41770-mod-living-clara/",
             "https://forums.beamdog.com/discussion/89784/",
             "https://github.com/trow/LivingClara"
         ],
@@ -73190,6 +73201,7 @@
         "name": "Rogue Double Dealing",
         "description": "Une série de modifications qui rendent la présence d'un roublard réellement indispensable. Il contient la quête [[2063]].",
         "urls": [
+            "https://athkatla.cob-bg.pl/viewtopic.php?t=8362",
             "https://github.com/Dziadekkk/RogueDoubleDealing"
         ],
         "categories": [
@@ -74440,7 +74452,8 @@
         "name": "Champion of Bhaal Lite",
         "description": "Il s'agit d'une version réduite et non officielle du mod [[622]].",
         "urls": [
-            "https://forums.beamdog.com/discussion/90828/"
+            "https://forums.beamdog.com/discussion/90828/",
+            "https://athkatla.cob-bg.pl/viewtopic.php?t=8337"
         ],
         "categories": [
             "Quête"

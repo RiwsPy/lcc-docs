@@ -11180,10 +11180,10 @@
     },
     {
         "id": 795,
-        "description": "This Polish mod (Pamiątki z Północy) modifies 33 BG2 items to make them more useful, and adds 35 items from [[761]] to Mira's shop on the Waukeen's Promenade. It also adds the merchants Deidre and Joluv, and slightly modifies the environment of the Pocket Plane.",
+        "description": "This mod modifies 33 BG2 items to make them more useful, and adds 35 items from [[761]] to Mira's shop on the Waukeen's Promenade. It also adds the merchants Deidre and Joluv, and slightly modifies the environment of the Pocket Plane.",
         "description_meta": {
             "status": "needs_review",
-            "source": "Ce mod polonais (Pamiątki z Północy) modifie 33 objets de BG2 pour les rendre plus utiles, et ajoute 35 objets de [[761]] à l'échoppe de Mira sur la Promenade de Waukyne. Par ailleurs, il ajoute les vendeurs Deidre et Joluv, et modifie quelque peu l'environnement de l'Antichambre."
+            "source": "Ce mod modifie 33 objets de BG2 pour les rendre plus utiles, et ajoute 35 objets de [[761]] à l'échoppe de Mira sur la Promenade de Waukyne. Par ailleurs, il ajoute les vendeurs Deidre et Joluv, et modifie quelque peu l'environnement de l'Antichambre."
         },
         "notes": [],
         "notes_meta": {
@@ -11258,10 +11258,10 @@
     },
     {
         "id": 801,
-        "description": "This mini-mod modifies the life dice of mages, wizards, thieves and bards to Pathfinder values: 1d6 for mages and wizards, 1d8 for thieves, bards and dragon disciples. Multi-class tables have also been adjusted. New tables [here](https://www.shsforums.net/index.php?app=core&amp;module=attach&section=attach&amp;attach_id=29470).|On installation, you have four options: `Normal Rolls` for unmodded games, `Average Rolls` if you have installed the component `Higher HP on Level Up: Average Rolls` from [[1141]] (average result of modified life dice), `Maximum Rolls` if you have installed the component `Higher HP on Level Up: Maximum Rolls` from [[1141]] (maximum roll of modified life dice) and `Ideal Average Rolls`, an option preferred by the mod author (average roll +1).",
+        "description": "This mini-mod modifies the life dice of mages, wizards, thieves and bards to Pathfinder values: 1d6 for mages and wizards, 1d8 for thieves, bards and dragon disciples. Multi-class tables have also been adjusted.|On installation, you have four options: `Normal Rolls` for unmodded games, `Average Rolls` if you have installed the component `Higher HP on Level Up: Average Rolls` from [[1141]] (average result of modified life dice), `Maximum Rolls` if you have installed the component `Higher HP on Level Up: Maximum Rolls` from [[1141]] (maximum roll of modified life dice) and `Ideal Average Rolls`, an option preferred by the mod author (average roll +1).",
         "description_meta": {
             "status": "needs_review",
-            "source": "Ce mini mod modifie les dés de vie des mages, sorciers, voleurs et bardes pour utiliser les valeurs de Pathfinder : 1d6 pour les mages et les sorciers, 1d8 pour les voleurs, les bardes et les disciples de dragon. Les tables de multi-classés ont ont aussi été ajustées. Nouvelles tables [ici](https://www.shsforums.net/index.php?app=core&amp;module=attach&section=attach&amp;attach_id=29470).|À l'installation, vous avez quatre options : `Normal Rolls` pour les jeux non moddés, `Average Rolls` si vous avez installé le composant `Higher HP on Level Up: Average Rolls` de [[1141]] (résultat moyen des dés de vie modifiés), `Maximum Rolls` si vous avez installé le composant `Higher HP on Level Up: Maximum Rolls` de [[1141]] (jet maximum des dés de vie modifiés) et `Ideal Average Rolls`, une option préférée par l'auteur du mod (jets de dés moyens +1)."
+            "source": "Ce mini mod modifie les dés de vie des mages, sorciers, voleurs et bardes pour utiliser les valeurs de Pathfinder : 1d6 pour les mages et les sorciers, 1d8 pour les voleurs, les bardes et les disciples de dragon. Les tables de multi-classés ont ont aussi été ajustées.|À l'installation, vous avez quatre options : `Normal Rolls` pour les jeux non moddés, `Average Rolls` si vous avez installé le composant `Higher HP on Level Up: Average Rolls` de [[1141]] (résultat moyen des dés de vie modifiés), `Maximum Rolls` si vous avez installé le composant `Higher HP on Level Up: Maximum Rolls` de [[1141]] (jet maximum des dés de vie modifiés) et `Ideal Average Rolls`, une option préférée par l'auteur du mod (jets de dés moyens +1)."
         },
         "notes": [
             "The last optional component `Changing class descriptions` is not compatible with IWD:EE and with games installed in French."
@@ -11394,7 +11394,7 @@
         "description": "This mod modifies many of the various items (weapons and equipment) in PST:EE in the manner of Item Revisions, with the aim of making equipment selection and combat management much more interesting. It standardizes the damage inflicted by weapon type, makes certain weapons conform to their description, and rebalances the power of items according to class (for example, in PST, mages were more likely to get good AC than fighters!).",
         "description_meta": {
             "status": "needs_review",
-            "source": "Ce mod modifie de nombreux objets various (armes et équipement) dans PST:EE à la manière d'[[562]], dans le but de rendre le choix de l'équipement et la gestion des combats beaucoup plus intéressants. Il uniformise les dégâts infligés par type d'armes, rend certaines armes conformes à leur description, et rééquilibre la puissance des objets selon les classes (par exemple, dans PST, les mages avaient plus de chances d'obtenir une bonne CA qu'un guerrier !)."
+            "source": "Ce mod modifie de nombreux objets (armes et équipement) dans PST:EE à la manière d'[[562]], dans le but de rendre le choix de l'équipement et la gestion des combats beaucoup plus intéressants. Il uniformise les dégâts infligés par type d'armes, rend certaines armes conformes à leur description, et rééquilibre la puissance des objets selon les classes (par exemple, dans PST, les mages avaient plus de chances d'obtenir une bonne CA qu'un guerrier !)."
         },
         "notes": [],
         "notes_meta": {
@@ -11939,10 +11939,10 @@
     },
     {
         "id": 848,
-        "description": "This modern version of the \"Rastor Item Pack\" reduces the power of some items, and increases the power of others that lack it.",
+        "description": "This modern version of the [[978]] reduces the power of some items, and increases the power of others that lack it.",
         "description_meta": {
             "status": "needs_review",
-            "source": "Cette version moderne du \"Pack d'objets de Rastor\" réduit la puissance de certains objets, et augmente celle d'autres qui en manquent."
+            "source": "Cette version moderne du [[978]] réduit la puissance de certains objets, et augmente celle d'autres qui en manquent."
         },
         "notes": [],
         "notes_meta": {
@@ -13050,10 +13050,10 @@
     },
     {
         "id": 925,
-        "description": "This small mod adds several new protection items to Baldur's Gate II. ToB is required.",
+        "description": "This small mod adds several new protection items to Baldur's Gate II.",
         "description_meta": {
             "status": "needs_review",
-            "source": "Ce petit mod ajoute plusieurs nouveaux objets de protection dans Baldur's Gate II. ToB est nécessaire."
+            "source": "Ce petit mod ajoute plusieurs nouveaux objets de protection dans Baldur's Gate II."
         },
         "notes": [],
         "notes_meta": {
@@ -16617,10 +16617,10 @@
     },
     {
         "id": 1180,
-        "description": "This mod implements several items from BG2 and BG1Tutu and the BG part of BGT, mainly containers and exotic weapons. Other components transform Xan into a sorcerer, improve monks and Viconia, and offer other cosmetic adjustments such as new portraits for recruitable NPCs.",
+        "description": "This mod implements several items from BG2 and BG1Tutu in the BG part of BGT, mainly containers and exotic weapons. Other components transform Xan into a sorcerer, improve monks and Viconia, and offer other cosmetic adjustments such as new portraits for recruitable NPCs.",
         "description_meta": {
             "status": "needs_review",
-            "source": "Ce mod implante plusieurs objets de BG2 and BG1Tutu et dans la partie BG de BGT, essentiellement des contenants et des armes exotiques. D'autres composants transforment Xan en sorcier, améliore les moines et Viconia, et proposent d'autres ajustements cosmétiques comme des nouveaux portraits pour les PNJ recrutables."
+            "source": "Ce mod implante plusieurs objets de BG2 et BG1Tutu dans la partie BG de BGT, essentiellement des contenants et des armes exotiques. D'autres composants transforment Xan en sorcier, améliore les moines et Viconia, et proposent d'autres ajustements cosmétiques comme des nouveaux portraits pour les PNJ recrutables."
         },
         "notes": [],
         "notes_meta": {
