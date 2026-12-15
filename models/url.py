@@ -17,6 +17,7 @@ class Image:
 
 class HttpUrl(PydHttpUrl):
     domain_to_image: dict[str, DomainImageEnum] = {
+        "arcanecoast.ru": DomainImageEnum.ARCANECOAST,
         "theartisanbg.github.io": DomainImageEnum.ARTISAN,
         "baldurs-gate.de": DomainImageEnum.BALDURS_GATE,
         "baldursgateworld.fr": DomainImageEnum.CC,

@@ -141,6 +141,7 @@ class CategoryEnum(StrEnum):
 
 
 class DomainImageEnum(StrEnum):
+    ARCANECOAST = "arcanecoast-32.png"
     ARTISAN = "artisans-32.avif"
     BALDURS_GATE = "baldurs-gate-32.png"
     BEAMDOG = "beamdog.png"
@@ -166,6 +167,7 @@ class DomainImageEnum(StrEnum):
 
 
 image_data: dict[DomainImageEnum | str, dict[str, str | int]] = {
+    DomainImageEnum.ARCANECOAST: {"title": "Arcane Coast", "width": 32, "height": 32},
     DomainImageEnum.ARTISAN: {"title": "The Artisan Corner", "width": 32, "height": 32},
     DomainImageEnum.BALDURS_GATE: {"title": "Baldur's Gate", "width": 32, "height": 32},
     DomainImageEnum.BEAMDOG: {"title": "Beamdog", "width": 32, "height": 32},
