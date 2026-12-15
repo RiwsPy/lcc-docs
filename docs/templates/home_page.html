@@ -8,11 +8,11 @@
             <div class="language-block">
                 <div class="language-content">
                     <p>Select a flag to acces the list in your language</p>
-                    <div class="language-picker">
+                    <nav class="language-picker">
                         {% for language_url, flag in language_flags.items() %}
                             <a class="button" href="{{ home_page }}{{ language_url }}/" title="{{ language_url }}">{{ flag }}</a>
                         {% endfor %}
-                    </div>
+                    </nav>
                 </div>
             </div>
         </div>
@@ -20,38 +20,38 @@
     <div class="content">
         <h2 class="background">Some Stats</h2>
         <div class="stats">
-            <div>
+            <article>
                 <p>{{ _(trans["mod_nb"]) }}</p>
-                <p><strong>{{ mod_length }}</strong></p>
-            </div>
-            <div>
+                <h4>{{ mod_length }}</h4>
+            </article>
+            <article>
                 <p>WeiDU Mods</p>
-                <p><strong>{{ tp2_nb }}</strong></p>
-            </div>
-            <div>
+                <h4>{{ tp2_nb }}</h4>
+            </article>
+            <article>
                 <p>{{ _(trans["authors"]) }}</p>
-                <p><strong>{{ authors_nb }}</strong></p>
-            </div>
-            <div>
+                <h4>{{ authors_nb }}</h4>
+            </article>
+            <article>
                 <p>{{ _(trans["translators"]) }}</p>
-                <p><strong>{{ team_nb }}</strong></p>
-            </div>
-            <div>
+                <h4>{{ team_nb }}</h4>
+            </article>
+            <article>
                 <p>Translations</p>
-                <p><strong>{{ translation_count }}</strong></p>
-            </div>
-            <div>
+                <h4>{{ translation_count }}</h4>
+            </article>
+            <article>
                 <p>Urls</p>
-                <p><strong>{{ url_count }}</strong></p>
-            </div>
+                <h4>{{ url_count }}</h4>
+            </article>
         </div>
         <div class="stats">
-            <p>Mod per game</p>
+            <h3>Mod per game</h3>
             {% for game, count in mod_per_game.items() %}
-                <div>
+                <article>
                     <img src="{{ static }}img/ie_games_{{ game.lower() }}.avif" height="66" alt="{{ game }}" title="{{ game }}"/>
-                    <p><strong>{{ count }}</strong></p>
-                </div>
+                    <h4>{{ count }}</h4>
+                </article>
             {% endfor %}
         </div>
     </div>

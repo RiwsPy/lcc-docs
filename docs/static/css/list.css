@@ -357,17 +357,20 @@ section {
     margin-block: 16px;
 }
 
-#homediv .stats>div {
+#homediv .stats>article {
     display: grid;
     border: 1px solid var(--color-secondary);
-    padding: 8px 16px;
     justify-items: center;
+
+    h4 {
+        font-weight: 600;
+        font-size: 1.2rem;
+        margin-block: 10px;
+    }
 }
 
-#homediv .stats>p {
-    display: grid;
+#homediv .stats>* {
     padding: 8px 16px;
-    justify-items: center;
 }
 
 .legend {

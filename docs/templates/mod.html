@@ -19,16 +19,16 @@
         </details>
     {% endif %}
     {% if mod.team|length <= 1 %}
-    <div class="column team translator">
-        {% for user in mod.team %}<p>{{ user }}</p>{% endfor %}
-    </div>
+        <div class="column team translator">
+            {% for user in mod.team %}<p>{{ user }}</p>{% endfor %}
+        </div>
     {% else %}
-    <details class="column team translator">
-        <summary>{{ _(trans["team"]) }}</summary>
-        <div class="content">{% for user in mod.team %}<p>{{ user }}</p>{% endfor %}</div>
-    </details>
+        <details class="column team translator">
+            <summary>{{ _(trans["team"]) }}</summary>
+            <div class="content">{% for user in mod.team %}<p>{{ user }}</p>{% endfor %}</div>
+        </details>
     {% endif %}
-    <div class="column url">
+    <nav class="column url">
         {% for url in mod.get_urls() %}
             <a class="{% if url.is_direct_archive %} security_check{% endif %}" href="{{ url.url }}" target="{% if url.is_external %}_blank{% else %}_self{% endif %}">
             {% if url.is_direct_archive %}
@@ -41,13 +41,13 @@
             {% endif %}
             </a>
         {% endfor %}
-    </div>
+    </nav>
     <div class="column desc">
         <div class="content">
             {{ mod.get_description(mod_id_to_name=mod_id_to_name)|safe }}
             {% set notes = mod.get_notes(mod_id_to_name=mod_id_to_name) %}
             {% if notes|length > 0 %}
-            <br/><br/>{% for note in notes %}{{ note|safe }}{% if not loop.last %}<br/>{% endif %}{% endfor %}
+                <br/><br/>{% for note in notes %}{{ note|safe }}{% if not loop.last %}<br/>{% endif %}{% endfor %}
             {% endif %}
         </div>
     </div>
