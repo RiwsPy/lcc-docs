@@ -11298,9 +11298,9 @@
     },
     {
         "id": 795,
-        "description": "这个波兰模组（北方回忆）修改了BG2中的33件物品，使其更有用，并在渥金商场的米拉商店中添加了来自[[761]]的35件物品。此外，它还添加了商人黛德丽和乔卢夫，并略微修改了前厅的环境。",
+        "description": "这个模组修改了《博德之门2》的33件物品，使它们更有用，并将来自[[761]]号模组的35件物品添加到渥金商场（Promenade de Waukyne）米拉（Mira）的商店中。此外，它还添加了商人黛德丽（Deidre）和乔鲁夫（Joluv），并对“前厅”（Antichambre）的环境做了一些修改。",
         "description_meta": {
-            "status": "needs_review",
+            "status": "done",
             "source": "Ce mod modifie 33 objets de BG2 pour les rendre plus utiles, et ajoute 35 objets de [[761]] à l'échoppe de Mira sur la Promenade de Waukyne. Par ailleurs, il ajoute les vendeurs Deidre et Joluv, et modifie quelque peu l'environnement de l'Antichambre."
         },
         "notes": [],
@@ -11376,9 +11376,9 @@
     },
     {
         "id": 801,
-        "description": "此小型模组修改了法师、术士、盗贼和吟游诗人的生命骰，以使用《Pathfinder》的数值：法师和术士为1d6，盗贼、吟游诗人和龙脉术士为1d8。多职业角色的表格也已调整。新表格[在此](https://www.shsforums.net/index.php?app=core&amp;module=attach&section=attach&amp;attach_id=29470)。|安装时，您有四个选项：`Normal Rolls`用于未修改的游戏，`Average Rolls`如果您已安装[[1141]]的组件`Higher HP on Level Up: Average Rolls`（修改后生命骰的平均值），`Maximum Rolls`如果您已安装[[1141]]的组件`Higher HP on Level Up: Maximum Rolls`（修改后生命骰的最大值），以及`Ideal Average Rolls`，这是模组作者偏好的选项（生命骰平均值+1）。",
+        "description": "这个迷你模组修改法师、术士、盗贼和吟游诗人的生命骰，改用 Pathfinder 的数值：法师和术士为 1d6，盗贼、吟游诗人和龙脉术士为 1d8。兼职职业表也作了相应调整。|安装时你有四个选项：`Normal Rolls` 用于未安装模组的游戏；`Average Rolls` 适用于你已安装[[1141]]的组件 `Higher HP on Level Up: Average Rolls`（修改后生命骰的平均结果）；`Maximum Rolls` 适用于你已安装[[1141]]的组件 `Higher HP on Level Up: Maximum Rolls`（修改后生命骰的最大投掷）；以及 `Ideal Average Rolls`，这是模组作者偏好的选项（平均骰值 +1）。",
         "description_meta": {
-            "status": "needs_review",
+            "status": "done",
             "source": "Ce mini mod modifie les dés de vie des mages, sorciers, voleurs et bardes pour utiliser les valeurs de Pathfinder : 1d6 pour les mages et les sorciers, 1d8 pour les voleurs, les bardes et les disciples de dragon. Les tables de multi-classés ont ont aussi été ajustées.|À l'installation, vous avez quatre options : `Normal Rolls` pour les jeux non moddés, `Average Rolls` si vous avez installé le composant `Higher HP on Level Up: Average Rolls` de [[1141]] (résultat moyen des dés de vie modifiés), `Maximum Rolls` si vous avez installé le composant `Higher HP on Level Up: Maximum Rolls` de [[1141]] (jet maximum des dés de vie modifiés) et `Ideal Average Rolls`, une option préférée par l'auteur du mod (jets de dés moyens +1)."
         },
         "notes": [
@@ -12070,9 +12070,9 @@
     },
     {
         "id": 848,
-        "description": "这个“拉斯特物品包”的现代版本降低了某些物品的强度，并增强了其他物品的强度。",
+        "description": "这个[[978]]的现代版本削弱了某些物品的威力，并增强了另一些威力不足的物品。",
         "description_meta": {
-            "status": "needs_review",
+            "status": "done",
             "source": "Cette version moderne du [[978]] réduit la puissance de certains objets, et augmente celle d'autres qui en manquent."
         },
         "notes": [],
@@ -13190,9 +13190,9 @@
     },
     {
         "id": 925,
-        "description": "这个小模组在博德之门II中添加了数种新的防护物品。需要巴尔王座。",
+        "description": "这个小模组在《博德之门Ⅱ》中添加了若干新的防护物品。",
         "description_meta": {
-            "status": "needs_review",
+            "status": "done",
             "source": "Ce petit mod ajoute plusieurs nouveaux objets de protection dans Baldur's Gate II."
         },
         "notes": [],
@@ -16809,9 +16809,9 @@
     },
     {
         "id": 1180,
-        "description": "这个模组植入了许多来自博德之门Ⅱ和BG1Tutu版，以及博德之门三部曲博德之门部分的物品，主要是容器和异域武器。其他组件将撒恩转变为法师，增强武僧和维康妮亚，并提供其他外观调整，例如为可招募NPC提供的新肖像。",
+        "description": "这个模组将《博德之门2》和BG1Tutu中的若干物品植入BGT的《博德之门1》部分，主要是容器和异种武器。其他组件会将撒恩（Xan）转变为术士，改进武僧和维康妮亚（Viconia），并提供其他外观调整，例如为可招募NPC增加新肖像。",
         "description_meta": {
-            "status": "needs_review",
+            "status": "done",
             "source": "Ce mod implante plusieurs objets de BG2 et BG1Tutu dans la partie BG de BGT, essentiellement des contenants et des armes exotiques. D'autres composants transforment Xan en sorcier, améliore les moines et Viconia, et proposent d'autres ajustements cosmétiques comme des nouveaux portraits pour les PNJ recrutables."
         },
         "notes": [],
