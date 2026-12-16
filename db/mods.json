@@ -608,7 +608,8 @@
         "name": "Adventurer's Miscellany",
         "description": "Ce mod un peu brouillon ajoute un certain nombre d'objets permettant de varier les plaisirs dans le jeu : on peut allumer des torches, jongler avec des pommes, utiliser des flasques d'huile, se déguiser, etc. L'auteur a décidé de ne pas dévoiler leur mode de fonctionnement et vous laisse le découvrir en jouant.",
         "urls": [
-            "https://www.gibberlings3.net/forums/topic/30775-adventurers-miscellany-mod/"
+            "https://www.gibberlings3.net/forums/topic/30775-adventurers-miscellany-mod/",
+            "https://github.com/Endarire/Adventurer-s-Miscellany"
         ],
         "categories": [
             "Objet"
@@ -635,7 +636,7 @@
         "status": [
             "stable"
         ],
-        "last_update": "2019-12-08",
+        "last_update": "2026-12-07",
         "compatibilities": {},
         "tp2": "Adventurer's Miscellany"
     },
@@ -10581,6 +10582,7 @@
         "name": "Deidre and Joluv",
         "description": "Deirdre et Joluv, les commerçants bonus de BG2, ont fait une halte à la Porte de Baldur sur leur chemin vers l'Amn. Vous trouverez Deidre dans la taverne du Chant de l'elfe et Joluv aux Sorcelleries diverses, où vous pourrez essayer d'acheter leur fabuleux stock.",
         "urls": [
+            "https://forums.beamdog.com/discussion/13451/",
             "https://america.iegmc.com/com/BGeeWmart3.7z"
         ],
         "categories": [
@@ -10971,7 +10973,7 @@
         ],
         "last_update": "2023-08-28",
         "compatibilities": {},
-        "tp2": "D2kits"
+        "tp2": "d2sor;d2pal;d2nec;d2dru;d2bar;d2asn;d2ama"
     },
     {
         "id": 307,
@@ -13369,7 +13371,9 @@
         "id": 374,
         "name": "Enhanced Powergaming Scripts",
         "description": "Ce mod est une collection de scripts d'IA de joueur. Avec ces scripts, vous pouvez vous concentrer sur le combat tandis qu'ils s'occupent de tout en arrière-plan. Ils permettent un pré-buff facile de tous les personnages avec une touche `B`, un de-buff intelligent des protections ennemies et une utilisation intelligente des sorts et capacités de défense. Le mod prend en compte les sorts installés par [[521]], [[1011]], [[287]], [[976]], [[1114]], [[396]], ainsi que les modifications effectuées par [[983]] et [[563]].",
-        "urls": [],
+        "urls": [
+            "https://gitlab.com/morpheus562/Enhanced-Powergaming-Scripts"
+        ],
         "categories": [
             "Script et tactique"
         ],
@@ -13401,13 +13405,13 @@
             "hidden",
             "stable"
         ],
-        "last_update": "2026-03-01",
+        "last_update": "2026-11-15",
         "compatibilities": {
             "conflicts": [
                 768
             ]
         },
-        "tp2": "Enhanced-Powergaming-Scripts"
+        "tp2": "enhanced-powergaming-scripts"
     },
     {
         "id": 375,
@@ -14920,7 +14924,9 @@
         "id": 418,
         "name": "Forgotten Armament",
         "description": "Ce mod ajoute dans le jeu plus de 100 nouveaux objets de niveau intermédiaire, inspirés de IWD et de NWN2. Il s'efforce de s'assurer que toutes les armes, armures et objets sont représentés de manière égale et qu'il existe des choix d'utilisation adaptés pour les joueurs tout au long de la série. De plus, comme tout au long des jeux, de nombreux ennemis de niveau moyen sont mal équipés avec des armes et des armures non magiques ou magiques +1, alors que les joueurs de même niveau ont des armes et des équipements +2/+3, ce mod fournit à bon nombre de ces ennemis un équipement unique (+1/+2/+3), ce qui permettra d'améliorer les rencontres avec des ennemis correctement équipés.",
-        "urls": [],
+        "urls": [
+            "https://gitlab.com/morpheus562/Forgotten-Armament"
+        ],
         "categories": [
             "Objet"
         ],
@@ -14946,7 +14952,7 @@
             "hidden",
             "stable"
         ],
-        "last_update": "2026-03-01",
+        "last_update": "2026-12-10",
         "compatibilities": {
             "conflicts": [
                 562
@@ -25363,7 +25369,9 @@
         "id": 715,
         "name": "Morpheus562's Kitpack",
         "description": "Ces kits ont des inspirations multiples afin d'inclure les sous-classes de la 5e édition ainsi que les classes de prestige de NWN2. Je voudrais souligner le travail phénoménal que Kaedrin a fait en introduisant de nombreuses classes de prestige dans NWN2 et j'emprunte à ses idées pour les intégrer dans le moteur Infinity Engine. Les kits mentionnés ci-dessous sont entièrement fonctionnels et de nouveaux kits sont actuellement en cours de développement.",
-        "urls": [],
+        "urls": [
+            "https://gitlab.com/morpheus562/Morpheus562-s-Kitpack"
+        ],
         "categories": [
             "Kit"
         ],
@@ -25392,7 +25400,7 @@
             "hidden",
             "stable"
         ],
-        "last_update": "2026-03-01",
+        "last_update": "2026-12-10",
         "compatibilities": {},
         "tp2": "morpheus562-s-kitpack"
     },
@@ -34241,7 +34249,9 @@
         "id": 962,
         "name": "Skills and Abilities",
         "description": "Ce mod propose une collection de modifications des capacités, des compétences martiales et des caractéristiques des classes. Par exemple, les bardes pourront crocheter les serrures, trouver et désarmer les pièges ; les moines crocheter les serrures, trouver et désarmer les pièges, détecter les illusions et gagner de nouvelles capacités... Un composant permet de modifier le système de compétences martiales et d'en ajouter d'autres, etc.",
-        "urls": [],
+        "urls": [
+            "https://gitlab.com/morpheus562/Skills-and-Abilities"
+        ],
         "categories": [
             "Gameplay"
         ],
@@ -34273,7 +34283,7 @@
             "hidden",
             "stable"
         ],
-        "last_update": "2026-04-01",
+        "last_update": "2026-12-10",
         "compatibilities": {},
         "tp2": "skills-and-abilities"
     },
@@ -36164,6 +36174,7 @@
         "name": "Sylmar Battlefield",
         "description": "Ce mod ajoute un combat et une quête stratégique au contenu de Baldur's Gate II: Shadows of Amn. Aidez une nation d'elfes dont les lieux sacrés de sépulture ont été envahis. Combattez aux côtés de l'armée elfique et testez votre sens tactique contre des hordes d'orques qui attaquent continuellement et même contre des démons mortels et cauchemardesques, tout en gardant le commandant elfe en vie et en préservant leurs terres sacrées.|Attention : ce mod est difficile, les orcs et autres créatures évoluant en fonction de votre niveau.",
         "urls": [
+            "https://www.shsforums.net/forum/539-silmarillion/",
             "https://github.com/Spellhold-Studios/Sylmar-Battlefield/"
         ],
         "categories": [
@@ -36189,7 +36200,11 @@
             "stable"
         ],
         "last_update": "2025-10-18",
-        "compatibilities": {},
+        "compatibilities": {
+            "requires": [
+                "ToB"
+            ]
+        },
         "tp2": "1sylm"
     },
     {
@@ -36405,7 +36420,9 @@
         "id": 1022,
         "name": "Tactics Remix",
         "description": "Ce mod est un remix de son prédécesseur [[1021]] adapté pour BG2EE et EET.",
-        "urls": [],
+        "urls": [
+            "https://gitlab.com/morpheus562/Tactics-Remix"
+        ],
         "categories": [
             "Script et tactique"
         ],
@@ -36430,13 +36447,14 @@
             "cn",
             "es",
             "pl",
-            "pt"
+            "pt",
+            "de"
         ],
         "status": [
             "hidden",
             "stable"
         ],
-        "last_update": "2026-04-01",
+        "last_update": "2026-12-07",
         "compatibilities": {
             "conflicts": [
                 665,
@@ -37387,7 +37405,7 @@
         ],
         "last_update": "2024-05-05",
         "compatibilities": {},
-        "tp2": "ArtisansKitpack"
+        "tp2": "ArtisansKitpack;ArtisansKitpack_npc;ArtisansKitpack_tweak"
     },
     {
         "id": 1049,
@@ -43273,7 +43291,8 @@
         "last_update": "2021-06-30",
         "compatibilities": {
             "conflicts": [
-                74
+                74,
+                1284
             ]
         },
         "tp2": "wheels"
@@ -45087,7 +45106,11 @@
         ],
         "embedded_in": 1835,
         "last_update": "2025-08-25",
-        "compatibilities": {},
+        "compatibilities": {
+            "conflicts": [
+                1835
+            ]
+        },
         "tp2": "ZS_WeaponOils"
     },
     {
@@ -45628,6 +45651,7 @@
         "name": "Keeping Yoshimo",
         "description": "Ce mod permet d'éviter de devoir se séparer de Yoshimo. Il ajoute des échanges supplémentaires.",
         "urls": [
+            "https://www.gibberlings3.net/forums/forum/160-keeping-yoshimo/",
             "https://github.com/CrevsDaak/7c-yoshi"
         ],
         "categories": [
@@ -45823,7 +45847,8 @@
         "last_update": "2026-03-27",
         "compatibilities": {
             "conflicts": [
-                2150
+                2150,
+                1213
             ]
         },
         "tp2": "ImoenRomance"
@@ -46930,7 +46955,9 @@
         "id": 1314,
         "name": "Crucible",
         "description": "L'action se déroule dans ToB lorsque le joueur quitte pour la dernière fois son Antichambre. Au lieu de rejoindre immédiatement le Trône de Bhaal, il est envoyé vers un donjon de type Crucible où il doit vaincre des monstres pour pouvoir rejoindre le Trône de Bhaal. Le contenu dure environ 3 heures.",
-        "urls": [],
+        "urls": [
+            "https://gitlab.com/morpheus562/crucible"
+        ],
         "categories": [
             "Quête"
         ],
@@ -46953,13 +46980,14 @@
             "pt",
             "ru",
             "cn",
-            "es"
+            "es",
+            "pl"
         ],
         "status": [
             "hidden",
             "stable"
         ],
-        "last_update": "2026-03-01",
+        "last_update": "2026-12-14",
         "compatibilities": {},
         "tp2": "crucible"
     },
@@ -46967,9 +46995,11 @@
         "id": 1315,
         "name": "Fight the Heavens",
         "description": "Il s'agit d'un petit mod permettant à un joueur d'alignement mauvais d'accomplir la quête ToB de Dorn sans que ce dernier ne fasse partie du groupe. Pour commencer la quête, vous devez être d'alignement mauvais avec une réputation de 8 ou moins et vous aventurer jusqu'à l'Oasis. Une fois que vous aurez quitté l'Oasis, vous commencerez la quête normalement.",
-        "urls": [],
+        "urls": [
+            "https://gitlab.com/morpheus562/Fight-The-Heavens"
+        ],
         "categories": [
-            "Gameplay"
+            "Quête"
         ],
         "games": [
             "BG2EE",
@@ -46985,13 +47015,14 @@
         "translation_state": "auto",
         "safe": 2,
         "languages": [
-            "en"
+            "en",
+            "cn"
         ],
         "status": [
             "hidden",
             "stable"
         ],
-        "last_update": "2024-07-01",
+        "last_update": "2026-12-05",
         "compatibilities": {},
         "tp2": "fight-the-heavens"
     },
@@ -56223,6 +56254,7 @@
         "description": "Hunyuan est un kit de Moine qui peut par exemple se transformer en nuage qui lui permet de récupérer bon nombre de points de vie. Il dispose également de plusieurs postures de combat, qui peuvent au choix, lui permettre de résister aux attaques physiques, aux dégâts magiques ou augmenter les compétences martiales des alliés dans la zone… Lire le readme pour en savoir plus.",
         "urls": [
             "https://trow.cc/board/showtopic=29897",
+            "https://forums.beamdog.com/discussion/90930/",
             "https://github.com/robvoid/Hunyuan_Monk"
         ],
         "categories": [
@@ -57739,7 +57771,11 @@
             "stable"
         ],
         "last_update": "2022-03-26",
-        "compatibilities": {},
+        "compatibilities": {
+            "conflicts": [
+                982
+            ]
+        },
         "tp2": "Sniff"
     },
     {
@@ -64264,7 +64300,11 @@
             "stable"
         ],
         "last_update": "2026-02-19",
-        "compatibilities": {},
+        "compatibilities": {
+            "conflicts": [
+                1264
+            ]
+        },
         "tp2": "ZS_Consumables"
     },
     {
@@ -66590,7 +66630,9 @@
         "id": 1905,
         "name": "Continuous NPCs",
         "description": "Ce mod ajoute les PNJ rencontrés uniquement dans Baldur's Gate 1 à Siege of Dragonspear et Baldur's Gate 2. Le mod lui-même nécessite EET et présentera une version continue de ces personnages dans les jeux suivants. Cela signifie que toutes les statistiques, expériences, compétences, sorts, etc. attribués aux PNJ dans BG1 seront présents lorsqu'ils apparaîtront dans SoD et BG2. Pour qu'un PNJ apparaisse dans SoD et BG2, il doit d'abord être recruté dans BG1.",
-        "urls": [],
+        "urls": [
+            "https://gitlab.com/morpheus562/continuous-npcs"
+        ],
         "categories": [
             "PNJ (autre)"
         ],
@@ -66605,15 +66647,16 @@
             "Retiré à la demande de l'auteur"
         ],
         "translation_state": "auto",
-        "safe": 1,
+        "safe": 2,
         "languages": [
-            "en"
+            "en",
+            "cn"
         ],
         "status": [
             "hidden",
             "stable"
         ],
-        "last_update": "2025-11-01",
+        "last_update": "2026-12-05",
         "compatibilities": {},
         "tp2": "continious-npcs"
     },
@@ -77844,6 +77887,7 @@
         "urls": [
             "https://trow.cc/board/showtopic=54444",
             "https://forums.beamdog.com/discussion/90925/",
+            "https://forums.beamdog.com/discussion/90926/",
             "https://github.com/robvoid/bg-eeex-combat-stats"
         ],
         "categories": [
@@ -78095,6 +78139,7 @@
         "name": "Icewind Sound Sets",
         "description": "Cette modification permet d'utiliser les 42 ensembles de sons des personnages jouables d'Icewind Dale et d'Icewind Dale II dans Baldur's Gate et Baldur's Gate II.",
         "urls": [
+            "https://www.shsforums.net/topic/62046-mod-icewind-sound-sets/",
             "https://github.com/eyre-j/icewind_sound_sets"
         ],
         "categories": [
@@ -78156,5 +78201,261 @@
         "last_update": "2022-06-10",
         "compatibilities": {},
         "tp2": "bgeetextpackeetnames"
+    },
+    {
+        "id": 2248,
+        "name": "Russian translation for Baldur's Gate: Siege of Dragonspear",
+        "description": "Pack de traduction russe pour Baldur's Gate: Siege of Dragonspear.",
+        "urls": [
+            "https://github.com/abalabokhin/sod_rus"
+        ],
+        "categories": [
+            "Patch non officiel"
+        ],
+        "games": [
+            "SoD"
+        ],
+        "authors": [
+            "Lord_Draconis"
+        ],
+        "team": [],
+        "notes": [],
+        "translation_state": "auto",
+        "safe": 1,
+        "languages": [
+            "ru"
+        ],
+        "status": [
+            "beta"
+        ],
+        "last_update": "2022-02-19",
+        "compatibilities": {
+            "conflicts": [
+                2247
+            ]
+        },
+        "tp2": "sodrus"
+    },
+    {
+        "id": 2249,
+        "name": "Full Russian text for BG:Enhanced Edition",
+        "description": "Patch de texte russe utilisé avant une installation EET.",
+        "urls": [
+            "https://www.dropbox.com/scl/fi/urq81imgts73itfbzot2w/BG1RUS-EET-v19-fix4.zip?dl=0&e=1&rlkey=0tjqyicuy9yp5ei92dawlitk8"
+        ],
+        "categories": [
+            "Patch non officiel"
+        ],
+        "games": [
+            "BGEE"
+        ],
+        "authors": [
+            "Prozh",
+            "p_zombie"
+        ],
+        "team": [],
+        "notes": [],
+        "translation_state": "auto",
+        "safe": 1,
+        "languages": [
+            "ru"
+        ],
+        "status": [
+            "stable"
+        ],
+        "last_update": "2022-01-08",
+        "compatibilities": {
+            "requires": [
+                "EE version == 2.6"
+            ]
+        },
+        "tp2": "bgeetextpack"
+    },
+    {
+        "id": 2250,
+        "name": "Xulaye",
+        "description": "",
+        "urls": [
+            "https://github.com/RoxanneSHS/XulayeEet"
+        ],
+        "categories": [
+            "PNJ recrutable"
+        ],
+        "games": [
+            "BG2",
+            "BGT",
+            "BG2EE",
+            "EET"
+        ],
+        "authors": [
+            "K'aeloree",
+            "Riviera",
+            "Bookwyrme",
+            "berelinde"
+        ],
+        "team": [],
+        "notes": [],
+        "translation_state": "auto",
+        "safe": 1,
+        "languages": [
+            "en",
+            "ru",
+            "cn"
+        ],
+        "status": [
+            "stable",
+            "hidden"
+        ],
+        "last_update": "2026-10-23",
+        "compatibilities": {
+            "conflicts": [
+                1236
+            ]
+        },
+        "tp2": "xulaye_eet"
+    },
+    {
+        "id": 2251,
+        "name": "KimNPC",
+        "description": "",
+        "urls": [
+            "https://github.com/RoxanneSHS/Kim_Pirate"
+        ],
+        "categories": [
+            "PNJ recrutable"
+        ],
+        "games": [
+            "BG2",
+            "BGT",
+            "BG2EE",
+            "EET"
+        ],
+        "authors": [
+            "Grenouillebleue"
+        ],
+        "team": [],
+        "notes": [],
+        "translation_state": "auto",
+        "safe": 1,
+        "languages": [
+            "en",
+            "cn"
+        ],
+        "status": [
+            "stable",
+            "hidden"
+        ],
+        "last_update": "2026-11-23",
+        "compatibilities": {
+            "conflicts": [
+                604
+            ]
+        },
+        "tp2": "KimPirate"
+    },
+    {
+        "id": 2252,
+        "name": "Expanded Thief Stronghold",
+        "description": "",
+        "urls": [
+            "https://github.com/RoxanneSHS/EET_Expanded_Thief_Stronghold"
+        ],
+        "categories": [
+            "Quête"
+        ],
+        "games": [
+            "BG2EE",
+            "EET"
+        ],
+        "authors": [
+            "Gebhard Blucher"
+        ],
+        "team": [],
+        "notes": [],
+        "translation_state": "auto",
+        "safe": 1,
+        "languages": [
+            "en",
+            "de",
+            "ru",
+            "es"
+        ],
+        "status": [
+            "stable",
+            "hidden"
+        ],
+        "last_update": "2020-10-08",
+        "compatibilities": {
+            "conflicts": [
+                387
+            ]
+        },
+        "tp2": "EETGBThfKp"
+    },
+    {
+        "id": 2253,
+        "name": "Purist demiliches",
+        "description": "Cette refonte des demi-liches vise à les rendre plus fidèles aux règles du jeu de rôle sur table (PnP), en rétablissant des capacités telles que la Capture d'âme et les malédictions, tout en ajoutant des vulnérabilités appropriées à certains sorts spécifiques.",
+        "urls": [
+            "https://www.gibberlings3.net/forums/topic/34370-purist-demiliches"
+        ],
+        "categories": [
+            "Script et tactique"
+        ],
+        "games": [
+            "BG2",
+            "BGT",
+            "BG2EE",
+            "EET"
+        ],
+        "authors": [
+            "Polytope"
+        ],
+        "team": [],
+        "notes": [],
+        "translation_state": "auto",
+        "safe": 2,
+        "languages": [
+            "en"
+        ],
+        "status": [
+            "stable"
+        ],
+        "last_update": "2022-02-07",
+        "compatibilities": {},
+        "tp2": "polylich"
+    },
+    {
+        "id": 2254,
+        "name": "All The Things Revised",
+        "description": "Pack de modifications indépendantes : script d'IA de groupe, modifications concernant les attaques sournoises des voleurs, rééquilibrage des compétences et protection contre les coups critiques des objets du moine.",
+        "urls": [
+            "https://gitlab.com/moebiusproject/all-the-things-revised"
+        ],
+        "categories": [
+            "Script et tactique"
+        ],
+        "games": [
+            "BGEE",
+            "SoD",
+            "BG2EE",
+            "EET"
+        ],
+        "authors": [
+            "suy"
+        ],
+        "team": [],
+        "notes": [],
+        "translation_state": "n/a",
+        "safe": 1,
+        "languages": [
+            "en"
+        ],
+        "status": [
+            "beta"
+        ],
+        "last_update": "2026-03-31",
+        "compatibilities": {},
+        "tp2": "all-the-thing-revised"
     }
 ]

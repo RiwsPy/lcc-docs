@@ -10064,9 +10064,9 @@
     },
     {
         "id": 715,
-        "description": "These kits are multi-inspired to include 5th edition subclasses as well as NWN2 prestige classes. I'd like to acknowledge the phenomenal work Kaedrin has done in introducing many of the prestige classes in NWN2, and I'm borrowing from his ideas to integrate them into the Infinity Engine. The kits mentioned below are fully functional, and new kits are currently under development.",
+        "description": "These kits are inspired from various areas to include 5e subclasses and NWN2 Prestige Classes. I would like to explicitly note the phenomenal work that Kaedrin did with introducing many new Prestige Classes to NWN2 and I borrow from his work to bring them into the Infinity Engine. There is more to come, but what is listed below is fully functional.",
         "description_meta": {
-            "status": "needs_review",
+            "status": "done",
             "source": "Ces kits ont des inspirations multiples afin d'inclure les sous-classes de la 5e édition ainsi que les classes de prestige de NWN2. Je voudrais souligner le travail phénoménal que Kaedrin a fait en introduisant de nombreuses classes de prestige dans NWN2 et j'emprunte à ses idées pour les intégrer dans le moteur Infinity Engine. Les kits mentionnés ci-dessous sont entièrement fonctionnels et de nouveaux kits sont actuellement en cours de développement."
         },
         "notes": [
@@ -31172,6 +31172,97 @@
         "description_meta": {
             "status": "needs_review",
             "source": "Un mod de correction de la traduction russe pour BGEE en reprenant les termes EET."
+        },
+        "notes": [],
+        "notes_meta": {
+            "status": "done",
+            "source": []
+        }
+    },
+    {
+        "id": 2248,
+        "description": "Russian translation pack for Baldur's Gate: Siege of Dragonspear.",
+        "description_meta": {
+            "status": "needs_review",
+            "source": "Pack de traduction russe pour Baldur's Gate: Siege of Dragonspear."
+        },
+        "notes": [],
+        "notes_meta": {
+            "status": "done",
+            "source": []
+        }
+    },
+    {
+        "id": 2249,
+        "description": "Russian text patch used prior to an EET installation.",
+        "description_meta": {
+            "status": "needs_review",
+            "source": "Patch de texte russe utilisé avant une installation EET."
+        },
+        "notes": [],
+        "notes_meta": {
+            "status": "done",
+            "source": []
+        }
+    },
+    {
+        "id": 2250,
+        "description": "",
+        "description_meta": {
+            "status": "done",
+            "source": ""
+        },
+        "notes": [],
+        "notes_meta": {
+            "status": "done",
+            "source": []
+        }
+    },
+    {
+        "id": 2251,
+        "description": "",
+        "description_meta": {
+            "status": "done",
+            "source": ""
+        },
+        "notes": [],
+        "notes_meta": {
+            "status": "done",
+            "source": []
+        }
+    },
+    {
+        "id": 2252,
+        "description": "",
+        "description_meta": {
+            "status": "done",
+            "source": ""
+        },
+        "notes": [],
+        "notes_meta": {
+            "status": "done",
+            "source": []
+        }
+    },
+    {
+        "id": 2253,
+        "description": "Overhauls demiliches to be more faithful to PnP rules, restoring abilities like soul trapping and cursing while adding proper vulnerabilities to specific spells.",
+        "description_meta": {
+            "status": "needs_review",
+            "source": "Cette refonte des demi-liches vise à les rendre plus fidèles aux règles du jeu de rôle sur table (PnP), en rétablissant des capacités telles que la Capture d'âme et les malédictions, tout en ajoutant des vulnérabilités appropriées à certains sorts spécifiques."
+        },
+        "notes": [],
+        "notes_meta": {
+            "status": "done",
+            "source": []
+        }
+    },
+    {
+        "id": 2254,
+        "description": "Collection of independent tweaks: party AI script, rogue backstab changes, proficiency rebalance, and Monk item crit protection.",
+        "description_meta": {
+            "status": "needs_review",
+            "source": "Pack de modifications indépendantes : script d'IA de groupe, modifications concernant les attaques sournoises des voleurs, rééquilibrage des compétences et protection contre les coups critiques des objets du moine."
         },
         "notes": [],
         "notes_meta": {
