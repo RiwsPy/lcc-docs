@@ -4113,9 +4113,11 @@
             "status": "done",
             "source": "Dark Side of the Sword Coast est un mod qui ajoute 5 quêtes (plus ou moins importantes) comportant de nouvelles zones, de nouveaux monstres (des morts-vivants en particulier) et 9 nouveaux personnages recrutables. Il ajoute aussi de nouveaux sorts et objets répartis un peu partout dans le jeu, soit sur des adversaires existants, soit sur de nouveaux personnages, soit encore dans des magasins ou des lieux."
         },
-        "notes": [],
+        "notes": [
+			"对于不使用 EET 的版本，请使用[[2257]]。"
+		],
         "notes_meta": {
-            "status": "todo",
+            "status": "done",
             "source": [
                 "Pour les version sans EET, utilisez [[2257]]."
             ]
@@ -31538,9 +31540,9 @@
     },
     {
         "id": 2248,
-        "description": "",
+        "description": "《博德之门：龙矛围攻》的俄语翻译包。",
         "description_meta": {
-            "status": "todo",
+            "status": "done",
             "source": "Pack de traduction russe pour Baldur's Gate: Siege of Dragonspear."
         },
         "notes": [],
@@ -31551,9 +31553,9 @@
     },
     {
         "id": 2249,
-        "description": "",
+        "description": "用于在安装 EET 之前应用的俄语文本补丁。",
         "description_meta": {
-            "status": "todo",
+            "status": "done",
             "source": "Patch de texte russe utilisé avant une installation EET."
         },
         "notes": [],
@@ -31603,9 +31605,9 @@
     },
     {
         "id": 2253,
-        "description": "",
+        "description": "这次对半巫妖的重制旨在让它们更贴近桌面角色扮演游戏（PnP）规则，恢复“灵魂捕获”和诅咒等能力，同时为某些特定法术添加相应的弱点。",
         "description_meta": {
-            "status": "todo",
+            "status": "done",
             "source": "Cette refonte des demi-liches vise à les rendre plus fidèles aux règles du jeu de rôle sur table (PnP), en rétablissant des capacités telles que la Capture d'âme et les malédictions, tout en ajoutant des vulnérabilités appropriées à certains sorts spécifiques."
         },
         "notes": [],
@@ -31616,9 +31618,9 @@
     },
     {
         "id": 2254,
-        "description": "",
+        "description": "独立修改包：队伍AI脚本、盗贼偷袭相关修改、技能再平衡，以及武僧物品的防暴击保护。",
         "description_meta": {
-            "status": "todo",
+            "status": "done",
             "source": "Pack de modifications indépendantes : script d'IA de groupe, modifications concernant les attaques sournoises des voleurs, rééquilibrage des compétences et protection contre les coups critiques des objets du moine."
         },
         "notes": [],
@@ -31629,9 +31631,9 @@
     },
     {
         "id": 2255,
-        "description": "",
+        "description": "这个模组旨在修正《博德之门》系列游戏的德语翻译。",
         "description_meta": {
-            "status": "todo",
+            "status": "done",
             "source": "Ce mod a pour objectif de corriger la traduction allemande des jeux de la série Baldur's Gate."
         },
         "notes": [],
@@ -31642,9 +31644,9 @@
     },
     {
         "id": 2256,
-        "description": "",
+        "description": "这是一组（目前）五个高阶 WeiDU 函数，可能对其他人有用，并能帮助改善模组之间的兼容性。",
         "description_meta": {
-            "status": "todo",
+            "status": "done",
             "source": "Il s'agit d'un ensemble de cinq fonctions WeiDU de haut niveau (pour l'instant) qui pourraient être utiles à d'autres personnes et permettre d'améliorer la compatibilité entre les mods."
         },
         "notes": [],
@@ -31655,9 +31657,9 @@
     },
     {
         "id": 2257,
-        "description": "",
+        "description": "[[287]]号模组的一个不包含[[372]]的版本。",
         "description_meta": {
-            "status": "todo",
+            "status": "done",
             "source": "Une version du mod [[287]] sans [[372]]."
         },
         "notes": [],
@@ -31668,9 +31670,9 @@
     },
     {
         "id": 2258,
-        "description": "",
+        "description": "这个模组添加了一些精灵图（sprites），可用内容包括：狗头人、座狼、双头巨人、狂乱魔蝠（grouilleux）、变形怪、岩石暗影、石化蜥蜴、狼人、恐狼、豺狼人（xvarts）、夺心魔、豺狼人（gnolls）、僵尸、食尸鬼、巨蚁（ankhegs）、大地精。",
         "description_meta": {
-            "status": "todo",
+            "status": "done",
             "source": "Ce mod ajoute quelques sprites, sont disponibles : kobolds, worgs, ettins, grouilleux, doppelgängers, ombre des roches, basilics, loups-garous, muloups, xvarts, flagelleurs, gnolls, zombies, goules, ankhegs, hobgobelins."
         },
         "notes": [],
@@ -31681,9 +31683,9 @@
     },
     {
         "id": 2259,
-        "description": "",
+        "description": "将[[348]]移植到《异域风景：苦难》增强版（PSTEE）。",
         "description_meta": {
-            "status": "todo",
+            "status": "done",
             "source": "Un portage de [[348]] sur PSTEE."
         },
         "notes": [],
