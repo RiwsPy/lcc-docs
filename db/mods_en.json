@@ -4048,10 +4048,14 @@
             "status": "needs_review",
             "source": "Dark Side of the Sword Coast est un mod qui ajoute 5 quêtes (plus ou moins importantes) comportant de nouvelles zones, de nouveaux monstres (des morts-vivants en particulier) et 9 nouveaux personnages recrutables. Il ajoute aussi de nouveaux sorts et objets répartis un peu partout dans le jeu, soit sur des adversaires existants, soit sur de nouveaux personnages, soit encore dans des magasins ou des lieux."
         },
-        "notes": [],
+        "notes": [
+            "For versions without EET, use [[2257]]."
+        ],
         "notes_meta": {
-            "status": "done",
-            "source": []
+            "status": "needs_review",
+            "source": [
+                "Pour les version sans EET, utilisez [[2257]]."
+            ]
         }
     },
     {
@@ -31263,6 +31267,71 @@
         "description_meta": {
             "status": "needs_review",
             "source": "Pack de modifications indépendantes : script d'IA de groupe, modifications concernant les attaques sournoises des voleurs, rééquilibrage des compétences et protection contre les coups critiques des objets du moine."
+        },
+        "notes": [],
+        "notes_meta": {
+            "status": "done",
+            "source": []
+        }
+    },
+    {
+        "id": 2255,
+        "description": "This mod correct the German translation of Baldur's Gate series.",
+        "description_meta": {
+            "status": "needs_review",
+            "source": "Ce mod a pour objectif de corriger la traduction allemande des jeux de la série Baldur's Gate."
+        },
+        "notes": [],
+        "notes_meta": {
+            "status": "done",
+            "source": []
+        }
+    },
+    {
+        "id": 2256,
+        "description": "This is a collectoin of five (so far) high-level WeiDU functions that might be useful to other people, and can improve cross-mod compatibility.",
+        "description_meta": {
+            "status": "needs_review",
+            "source": "Il s'agit d'un ensemble de cinq fonctions WeiDU de haut niveau (pour l'instant) qui pourraient être utiles à d'autres personnes et permettre d'améliorer la compatibilité entre les mods."
+        },
+        "notes": [],
+        "notes_meta": {
+            "status": "done",
+            "source": []
+        }
+    },
+    {
+        "id": 2257,
+        "description": "",
+        "description_meta": {
+            "status": "todo",
+            "source": "Une version du mod [[287]] sans [[372]]."
+        },
+        "notes": [],
+        "notes_meta": {
+            "status": "done",
+            "source": []
+        }
+    },
+    {
+        "id": 2258,
+        "description": "This mod add some sprites, already available: Kobolds, Worgs, Ettins, Gibberlings, Dopplegangers, Umber Hulks, Basilisks, Werewolves, Wolfweres, Xvarts, Flinds, Gnolls, Zombies, Ghouls, Ankhegs, Hobgoblins.",
+        "description_meta": {
+            "status": "needs_review",
+            "source": "Ce mod ajoute quelques sprites, sont disponibles : kobolds, worgs, ettins, grouilleux, doppelgängers, ombre des roches, basilics, loups-garous, muloups, xvarts, flagelleurs, gnolls, zombies, goules, ankhegs, hobgobelins."
+        },
+        "notes": [],
+        "notes_meta": {
+            "status": "done",
+            "source": []
+        }
+    },
+    {
+        "id": 2259,
+        "description": "A port of [[348]] to PSTEE.",
+        "description_meta": {
+            "status": "needs_review",
+            "source": "Un portage de [[348]] sur PSTEE."
         },
         "notes": [],
         "notes_meta": {

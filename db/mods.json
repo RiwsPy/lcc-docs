@@ -10245,18 +10245,18 @@
         ],
         "games": [
             "BGT",
-            "BGEE",
             "EET"
         ],
         "authors": [
             "Sir BillyBob",
             "Erebusant",
             "Turambar",
-            "K4thos",
-            "jastey"
+            "K4thos"
         ],
         "team": [],
-        "notes": [],
+        "notes": [
+            "Pour les version sans EET, utilisez [[2257]]."
+        ],
         "translation_state": "auto",
         "safe": 2,
         "languages": [
@@ -27026,7 +27026,7 @@
         "name": "Northern Tales of the Sword Coast",
         "description": "À l'origine, ce mod reprenait l'intégralité de [[287]], ajoutait des quêtes supplémentaires, de nouveaux lieux, ainsi qu'un nouveau personnage recrutable.|À partir de la version 2.0, il est indépendant de [[287]] et vous pouvez l'installer sans ce dernier. Si vous souhaitez jouer aussi [[287]], installez-le avant NTotSC.|Ce mod ajoute des sorts, des objets, des zones à explorer et plusieurs grandes quêtes à la partie BG du jeu.",
         "urls": [
-            "https://www.shsforums.net/topic/26064-northern-tales-of-the-sword-coast/",
+            "https://www.shsforums.net/forum/672-ntotsc/",
             "https://forums.beamdog.com/discussion/66572/",
             "https://github.com/Spellhold-Studios/NTotSC"
         ],
@@ -53077,6 +53077,7 @@
         "name": "Reactivity Pack",
         "description": "Ce mod ajoute de la subtilité dans les réponses de Charname en fonction de sa race, de sa classe ou de son kit. Cela ne modifie pas le résultat du dialogue mais permet de varier les réponses et finalement de redonner du goût à des dialogues lus et relus.",
         "urls": [
+            "https://www.gibberlings3.net/forums/topic/38824-class-race-reactivity-pack/",
             "https://github.com/bucketfulofsunshine/bfs-reactivity-pack"
         ],
         "categories": [
@@ -78457,5 +78458,172 @@
         "last_update": "2026-03-31",
         "compatibilities": {},
         "tp2": "all-the-thing-revised"
+    },
+    {
+        "id": 2255,
+        "name": "Shai Huluds Text-Patch",
+        "description": "Ce mod a pour objectif de corriger la traduction allemande des jeux de la série Baldur's Gate.",
+        "urls": [
+            "https://www.baldurs-gate.de/index.php?threads/45417/",
+            "https://github.com/vnebelung/shtp"
+        ],
+        "categories": [
+            "Patch non officiel"
+        ],
+        "games": [
+            "BGEE",
+            "SoD",
+            "BG2EE",
+            "EET"
+        ],
+        "authors": [
+            "Shai Hulud"
+        ],
+        "team": [],
+        "notes": [],
+        "translation_state": "auto",
+        "safe": 2,
+        "languages": [
+            "de"
+        ],
+        "status": [
+            "stable"
+        ],
+        "last_update": "2026-12-05",
+        "compatibilities": {},
+        "tp2": "shtp"
+    },
+    {
+        "id": 2256,
+        "name": "SubtleD's Useful Functions",
+        "description": "Il s'agit d'un ensemble de cinq fonctions WeiDU de haut niveau (pour l'instant) qui pourraient être utiles à d'autres personnes et permettre d'améliorer la compatibilité entre les mods.",
+        "urls": [
+            "https://github.com/subtledoctor/SD_useful_functions"
+        ],
+        "categories": [
+            "Utilitaire"
+        ],
+        "games": [
+            "BGEE",
+            "SoD",
+            "BG2EE",
+            "EET"
+        ],
+        "authors": [
+            "Subtledoctor"
+        ],
+        "team": [],
+        "notes": [],
+        "translation_state": "n/a",
+        "safe": 2,
+        "languages": [],
+        "status": [
+            "stable"
+        ],
+        "last_update": "2025-02-22",
+        "compatibilities": {},
+        "tp2": "d5_useful_functions"
+    },
+    {
+        "id": 2257,
+        "name": "Dark Side of the Sword Coast",
+        "description": "Une version du mod [[287]] sans [[372]].",
+        "urls": [
+            "https://forums.beamdog.com/discussion/73241/",
+            "https://github.com/red-carnelian/Dark-Side-of-the-Sword-Coast"
+        ],
+        "categories": [
+            "Quête"
+        ],
+        "games": [
+            "BGEE",
+            "SoD"
+        ],
+        "authors": [
+            "Sir BillyBob",
+            "Erebusant",
+            "Turambar",
+            "K4thos"
+        ],
+        "team": [],
+        "notes": [],
+        "translation_state": "auto",
+        "safe": 1,
+        "languages": [
+            "en"
+        ],
+        "status": [
+            "archived"
+        ],
+        "last_update": "2026-09-23",
+        "compatibilities": {
+            "conflicts": [
+                287
+            ]
+        },
+        "tp2": "ds"
+    },
+    {
+        "id": 2258,
+        "name": "Creature Sprites",
+        "description": "Ce mod ajoute quelques sprites, sont disponibles : kobolds, worgs, ettins, grouilleux, doppelgängers, ombre des roches, basilics, loups-garous, muloups, xvarts, flagelleurs, gnolls, zombies, goules, ankhegs, hobgobelins.",
+        "urls": [
+            "https://www.nexusmods.com/baldursgate/mods/131"
+        ],
+        "categories": [
+            "Cosmétique"
+        ],
+        "games": [
+            "BGEE",
+            "SoD",
+            "BG2EE",
+            "EET"
+        ],
+        "authors": [
+            "Phil Dicker"
+        ],
+        "team": [],
+        "notes": [],
+        "translation_state": "n/a",
+        "safe": 1,
+        "languages": [],
+        "status": [
+            "stable"
+        ],
+        "last_update": "2026-11-08",
+        "compatibilities": {},
+        "tp2": "non-weidu"
+    },
+    {
+        "id": 2259,
+        "name": "EEex for Planescape: Torment EE",
+        "description": "Un portage de [[348]] sur PSTEE.",
+        "urls": [
+            "https://github.com/sad0/EEex-Torment"
+        ],
+        "categories": [
+            "Utilitaire"
+        ],
+        "games": [
+            "PSTEE"
+        ],
+        "authors": [
+            "sad0"
+        ],
+        "team": [],
+        "notes": [],
+        "translation_state": "n/a",
+        "safe": 2,
+        "languages": [],
+        "status": [
+            "stable"
+        ],
+        "last_update": "2026-11-09",
+        "compatibilities": {
+            "requires": [
+                "PSTEE v3.2.2.0 (Steam build)"
+            ]
+        },
+        "tp2": "EEex"
     }
 ]

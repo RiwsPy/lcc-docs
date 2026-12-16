@@ -4115,8 +4115,10 @@
         },
         "notes": [],
         "notes_meta": {
-            "status": "done",
-            "source": []
+            "status": "todo",
+            "source": [
+                "Pour les version sans EET, utilisez [[2257]]."
+            ]
         }
     },
     {
@@ -31618,6 +31620,71 @@
         "description_meta": {
             "status": "todo",
             "source": "Pack de modifications indépendantes : script d'IA de groupe, modifications concernant les attaques sournoises des voleurs, rééquilibrage des compétences et protection contre les coups critiques des objets du moine."
+        },
+        "notes": [],
+        "notes_meta": {
+            "status": "done",
+            "source": []
+        }
+    },
+    {
+        "id": 2255,
+        "description": "",
+        "description_meta": {
+            "status": "todo",
+            "source": "Ce mod a pour objectif de corriger la traduction allemande des jeux de la série Baldur's Gate."
+        },
+        "notes": [],
+        "notes_meta": {
+            "status": "done",
+            "source": []
+        }
+    },
+    {
+        "id": 2256,
+        "description": "",
+        "description_meta": {
+            "status": "todo",
+            "source": "Il s'agit d'un ensemble de cinq fonctions WeiDU de haut niveau (pour l'instant) qui pourraient être utiles à d'autres personnes et permettre d'améliorer la compatibilité entre les mods."
+        },
+        "notes": [],
+        "notes_meta": {
+            "status": "done",
+            "source": []
+        }
+    },
+    {
+        "id": 2257,
+        "description": "",
+        "description_meta": {
+            "status": "todo",
+            "source": "Une version du mod [[287]] sans [[372]]."
+        },
+        "notes": [],
+        "notes_meta": {
+            "status": "done",
+            "source": []
+        }
+    },
+    {
+        "id": 2258,
+        "description": "",
+        "description_meta": {
+            "status": "todo",
+            "source": "Ce mod ajoute quelques sprites, sont disponibles : kobolds, worgs, ettins, grouilleux, doppelgängers, ombre des roches, basilics, loups-garous, muloups, xvarts, flagelleurs, gnolls, zombies, goules, ankhegs, hobgobelins."
+        },
+        "notes": [],
+        "notes_meta": {
+            "status": "done",
+            "source": []
+        }
+    },
+    {
+        "id": 2259,
+        "description": "",
+        "description_meta": {
+            "status": "todo",
+            "source": "Un portage de [[348]] sur PSTEE."
         },
         "notes": [],
         "notes_meta": {
