@@ -3,9 +3,8 @@ import re
 from typing import Pattern
 
 from iteration_utilities import duplicates
-from pydantic import HttpUrl
 
-from scripts.utils import AUTHOR_PSEUDOS, ModManager, get_languages, minify_url
+from scripts.utils import AUTHOR_PSEUDOS, ModList, ModManager, get_languages, minify_url
 from settings import language_flags
 
 mod_link: Pattern = re.compile(r"\[\[([0-9]+)\]\]")
@@ -44,10 +43,10 @@ def main(**kwargs):
     print("✅ Tests")
 
 
-def check_json(language, mods: list) -> None:
+def check_json(language, mods: ModList) -> None:
     mod_ids = set(str(mod.id) for mod in mods)
     nb_warnings = 0
-    mod_urls: list[HttpUrl] = list()
+    mod_urls: list[str] = list()
 
     for mod in mods:
         mod_urls += [minify_url(url.url) for url in mod.urls]

@@ -100,11 +100,11 @@ def main(**kwargs):
                 mod_per_game[game] += 1
             urls |= set(mod.urls)
 
-        last_added_mods = ModManager.get_last_added_mods(mods, nb=20)
-        last_updated_mods = ModManager.get_last_updated_mods(mods, nb=100)
-        without_author_mods = ModManager.get_without_author_mods(mods)
-        without_tp2_mods = ModManager.get_without_tp2_mods(mods)
-        missing_mods = ModManager.get_missing_mods(mods)
+        last_added_mods = mods.get_last_added(nb=20)
+        last_updated_mods = mods.get_last_updated(nb=100)
+        without_author_mods = mods.get_without_author()
+        without_tp2_mods = mods.get_without_tp2()
+        missing_mods = mods.get_missing()
 
         page_html = build_html_page(
             static=f"static{os_sep}",

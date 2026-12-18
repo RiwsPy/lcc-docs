@@ -1,3 +1,5 @@
+from __future__ import annotations
+
 from dataclasses import fields
 import json
 from json import JSONDecodeError
@@ -12,6 +14,38 @@ from settings import DB_PATH
 logger = logging.getLogger(__name__)
 
 github_url_prefix = "https://github.com/"
+
+
+class ModList(list[Mod]):
+    def get_last_added(self, nb: int = 10) -> ModList:
+        not_hidden_mods = [mod for mod in self if ModStatus.HIDDEN not in mod.status]
+        return self.__class__(not_hidden_mods[-nb:][::-1])
+
+    def get_last_updated(self, nb: int = 10) -> ModList:
+        active_mods = [
+            mod for mod in self if not mod.status & {ModStatus.UNRELEASED, ModStatus.HIDDEN}
+        ]
+        active_mods.sort(key=lambda x: x.last_update)
+        return self.__class__(active_mods[-nb:][::-1])
+
+    def get_missing(self) -> ModList:
+        return self.__class__(
+            mod
+            for mod in self
+            if ModStatus.MISSING in mod.status and ModStatus.EMBED not in mod.status
+        )
+
+    def get_without_author(self) -> ModList:
+        return self.__class__(
+            mod for mod in self if not mod.authors and ModStatus.HIDDEN not in mod.status
+        )
+
+    def get_without_tp2(self) -> ModList:
+        return self.__class__(
+            mod
+            for mod in self
+            if not mod.tp2 and not mod.status & {ModStatus.HIDDEN, ModStatus.UNRELEASED}
+        )
 
 
 class ModManager:
@@ -56,7 +90,7 @@ class ModManager:
     @classmethod
     def get_mod_list(
         cls, language: str | None = None, default_mods: list[dict] | None = None
-    ) -> list[Mod]:
+    ) -> ModList:
         if default_mods is None:
             default_mods = cls.get_default_mods()
 
@@ -74,7 +108,7 @@ class ModManager:
                 source_list, language, merge_urls_extra=True, merge_notes_extra=True
             )
 
-        return [Mod(**mod) for mod in source_list]
+        return ModList(Mod(**mod) for mod in source_list)
 
     @classmethod
     def get_combine_language(
@@ -101,39 +135,6 @@ class ModManager:
             if merge_notes_extra and "notes_extra" in source_list_pks[pk]:
                 source_list_pks[pk]["notes"] += source_list_pks[pk]["notes_extra"]
         return list(source_list_pks.values())
-
-    @classmethod
-    def get_last_added_mods(cls, mods: list[Mod], nb: int = 10) -> list[Mod]:
-        not_hidden_mods = [mod for mod in mods if ModStatus.HIDDEN not in mod.status]
-        return not_hidden_mods[-nb:][::-1]
-
-    @classmethod
-    def get_last_updated_mods(cls, mods: list[Mod], nb: int = 10) -> list[Mod]:
-        active_mods = [
-            mod for mod in mods if not mod.status & {ModStatus.UNRELEASED, ModStatus.HIDDEN}
-        ]
-        active_mods.sort(key=lambda x: x.last_update)
-        return active_mods[-nb:][::-1]
-
-    @classmethod
-    def get_missing_mods(cls, mods: list[Mod]) -> list[Mod]:
-        return [
-            mod
-            for mod in mods
-            if ModStatus.MISSING in mod.status and ModStatus.EMBED not in mod.status
-        ]
-
-    @classmethod
-    def get_without_author_mods(cls, mods: list[Mod]) -> list[Mod]:
-        return [mod for mod in mods if not mod.authors and ModStatus.HIDDEN not in mod.status]
-
-    @classmethod
-    def get_without_tp2_mods(cls, mods: list[Mod]) -> list[Mod]:
-        return [
-            mod
-            for mod in mods
-            if not mod.tp2 and not mod.status & {ModStatus.HIDDEN, ModStatus.UNRELEASED}
-        ]
 
 
 class CleanModMixin:
