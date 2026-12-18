@@ -10,14 +10,13 @@ LOGGER = logging.getLogger(__name__)
 
 
 def main(**kwargs):
-    lcc_mods = ModManager.get_mod_list("")
-
-    shs_mod_list_url = "https://mods.shsforums.net/"
+    shs_mod_list_url = "https://raw.githubusercontent.com/Spellhold-Studios/Spellhold-Studios.github.io/refs/heads/main/index.html"
     req = curl_cffi.get(shs_mod_list_url, impersonate="firefox")
     if req.status_code != 200:
         print(f"Error {req.status_code} for {shs_mod_list_url}")
         return None
 
+    lcc_mods = ModManager.get_mod_list("")
     lcc_mod_gh_links = {
         minify_url(url.url): mod
         for mod in lcc_mods
