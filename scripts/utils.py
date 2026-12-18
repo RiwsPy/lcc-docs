@@ -171,8 +171,10 @@ def minify_url(url: str) -> str:
         url.startswith(github_url_prefix)
         and "/raw/" not in url
         and "releases/download/" not in url
+        and "/tree/" not in url
         or url.startswith("https://forums.beamdog.com/discussion/")
         and not url.startswith("https://forums.beamdog.com/discussion/comment/")
+        and "#Comment_" not in url
     ):
         url = "/".join(url.split("/")[:5])
 
