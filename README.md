@@ -33,8 +33,36 @@ Cela génère le fichier `index.html` dans `docs/` ainsi que les pages traduites
 
 ### Lancez les tests
 
+Les tests sur le code python sont gérés par la librairie `pytest`.\
+Voici la commande manuelle :
+
 ```
     uv run pytest tests/ -v
+```
+
+En supplément, la "base de données" en json a été fiabilisée notamment par la librairie `pydantic`.\
+Voici la commande manuelle pour vérifier l'intégrité des bases de données de mods :
+
+```
+    uv run main.py scripts/check_mods_json.py
+```
+
+À chaque PR, ces deux tests sont automatiquement exécutés via les githubs actions. S'ils ne passent pas, la PR ne peut être acceptée.\
+Note : certains warnings sont inévitables et sont là à titre indicatif.
+
+
+### pre-commit
+
+[Pre-commit](https://pre-commit.com/) a ici 2 missions :
+1. S'assurer du bon lintage du code python (avec `ruff`) à chaque commit
+2. S'assurer que les tests passent (voir l'encadré précédent) avant chaque push
+
+Cela permet de s'assurer de la cohérence du lint du code et que les tests valident les modifications avant chaque push (notamment pour ceux qui peuvent push directement sur la branche `main` 😅).
+
+Voici la commande manuelle à exécuter une fois au début du projet pour activer pre-commit.
+
+```
+    pre-commit install --hook-type pre-commit --hook-type pre-push
 ```
 
 ## Améliorations par rapport à la v1
