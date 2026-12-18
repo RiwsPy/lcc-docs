@@ -4641,6 +4641,7 @@
         "name": "BG:EE Classic Movies",
         "description": "Ce mod permet de remettre les anciens films en 3D de BG à la place de ceux refaits pour BG:EE. Les films ont été agrandis en 1280x720, la dimension des nouveaux films réalisés pour BG:EE. Les voix de certains films seront en anglais.",
         "urls": [
+            "https://www.shsforums.net/topic/55573-mod-bgee-classic-movies/",
             "https://github.com/Sampsca/BGEE-Classic-Movies"
         ],
         "categories": [
@@ -10606,7 +10607,7 @@
         "status": [
             "stable"
         ],
-        "last_update": "2015-10-01",
+        "last_update": "2012-12-25",
         "compatibilities": {},
         "tp2": "wmart"
     },
@@ -16242,7 +16243,7 @@
         "name": "Golem Construction for Spellcasters",
         "description": "Ce mod permet aux lanceurs de sorts de fabriquer leur propre golem. Les golems ont une durée de vie limitée, mais suivent leur concepteur partout dans le jeu. Une petite partie du mod n'est accessible que dans BG2:EE.",
         "urls": [
-            "https://www.shsforums.net/forum/652-golem-construction-ee/",
+            "https://www.shsforums.net/topic/58696-general-discussion/",
             "https://forums.beamdog.com/discussion/60602",
             "https://github.com/Argent77/A7-GolemConstruction"
         ],
@@ -19499,6 +19500,7 @@
         "description": "Ce mod ajoute un nouveau PNJ, une demi-elfe guerrier-mage, loyale bonne, que l'on peut trouver dans les ruines du Pont de Flammevin. Elle a des interactions piquantes avec la plupart des autres personnages.|FOR 14, DEX 17, CON 15, INT 16, SAG 7, CHA 13.",
         "urls": [
             "https://forums.pocketplane.net/index.php?topic=16098.0",
+            "https://forums.beamdog.com/discussion/33883",
             "https://github.com/Pocket-Plane-Group/Indira_NPC"
         ],
         "categories": [
@@ -45966,6 +45968,7 @@
         "description": "Ce mod permet de nombreuses et nouvelles interactions avec les PNJ romançables (Viconia, Anomen, Aerie, Jaheira), de nouveaux dialogues, des répliques supplémentaires...",
         "urls": [
             "https://www.pocketplane.net/npc-flirt-packs/",
+            "https://forums.pocketplane.net/index.php/board,8.0.html",
             "https://github.com/Pocket-Plane-Group/NPC_Flirt_Packs"
         ],
         "categories": [
@@ -46952,7 +46955,7 @@
         "status": [
             "stable"
         ],
-        "last_update": "2026-10-17",
+        "last_update": "2026-12-16",
         "compatibilities": {},
         "tp2": "Loretakers"
     },
@@ -47499,7 +47502,11 @@
             "stable"
         ],
         "last_update": "2024-12-15",
-        "compatibilities": {},
+        "compatibilities": {
+            "requires": [
+                "ToB"
+            ]
+        },
         "tp2": "imoenfriendship"
     },
     {
@@ -49060,7 +49067,7 @@
         "status": [
             "stable"
         ],
-        "last_update": "2026-11-17",
+        "last_update": "2026-12-17",
         "compatibilities": {
             "conflicts": [
                 948
@@ -63386,7 +63393,7 @@
         "status": [
             "stable"
         ],
-        "last_update": "2026-12-07",
+        "last_update": "2026-12-14",
         "compatibilities": {
             "conflicts": [
                 1286
@@ -64449,7 +64456,7 @@
         "status": [
             "stable"
         ],
-        "last_update": "2026-09-24",
+        "last_update": "2026-12-13",
         "compatibilities": {},
         "tp2": "jarnip"
     },
@@ -65312,7 +65319,7 @@
     {
         "id": 1866,
         "name": "BGEE-Graphics-Enhanced",
-        "description": "Multiplie la résolution par x4 de toutes les cartes dans BG:EE. Comme il ne modifie pas directement les fichiers ARE/WED, cela le rend compatible avec la grande majorité des mods.",
+        "description": "Multiplie la résolution par x4 de toutes les cartes dans BG:EE grâce à [[1867]]. Comme il ne modifie pas directement les fichiers ARE/WED, cela le rend compatible avec la grande majorité des mods.",
         "urls": [
             "https://www.gibberlings3.net/forums/topic/40143-infinityengine-enhancer-released/",
             "https://forums.beamdog.com/discussion/89746",
@@ -68581,7 +68588,7 @@
         "status": [
             "beta"
         ],
-        "last_update": "2026-02-24",
+        "last_update": "2026-12-13",
         "compatibilities": {},
         "tp2": "n/a"
     },
@@ -69316,7 +69323,7 @@
         "status": [
             "stable"
         ],
-        "last_update": "2026-11-29",
+        "last_update": "2026-12-17",
         "compatibilities": {},
         "tp2": "c4CelticBard"
     },
@@ -69389,7 +69396,7 @@
         "status": [
             "stable"
         ],
-        "last_update": "2026-01-01",
+        "last_update": "2026-12-16",
         "compatibilities": {},
         "tp2": "c4EternalForce"
     },
@@ -70342,6 +70349,7 @@
         "name": "BuffBot",
         "description": "Eeex BuffBot automatise l'application des buffs avant le combat. Il analyse le grimoire de chaque membre du groupe, établit une liste de buff personnalisable et lance tous les sorts en parallèle d'un simple clic.",
         "urls": [
+            "https://bg.chrizfader.org/buffbot",
             "https://www.gibberlings3.net/forums/topic/41163-bg2eeeet-eeex-buffbot-in-game-buff-automation/",
             "https://github.com/Chrizhermann/bg-eeex-buffbot"
         ],
@@ -70375,7 +70383,7 @@
         "status": [
             "stable"
         ],
-        "last_update": "2026-12-11",
+        "last_update": "2026-12-15",
         "compatibilities": {
             "requires": [
                 "Windows",
@@ -70472,7 +70480,7 @@
         "status": [
             "stable"
         ],
-        "last_update": "2026-08-12",
+        "last_update": "2026-12-14",
         "compatibilities": {
             "requires": [
                 "v2.0+"
@@ -72049,7 +72057,7 @@
         "status": [
             "stable"
         ],
-        "last_update": "2026-10-17",
+        "last_update": "2026-12-17",
         "compatibilities": {},
         "tp2": "Poisoned_pathways"
     },
@@ -72127,7 +72135,7 @@
         "status": [
             "stable"
         ],
-        "last_update": "2026-09-06",
+        "last_update": "2026-11-16",
         "compatibilities": {
             "conflicts": [
                 1286
@@ -72577,14 +72585,13 @@
         "safe": 2,
         "languages": [
             "en",
-            "ru",
-            "cn"
+            "ru"
         ],
         "status": [
             "stable",
             "hidden"
         ],
-        "last_update": "2026-11-27",
+        "last_update": "2022-11-22",
         "compatibilities": {},
         "tp2": "arath_eet"
     },
@@ -72612,13 +72619,14 @@
         "safe": 1,
         "languages": [
             "en",
-            "ru"
+            "ru",
+            "cn"
         ],
         "status": [
             "beta",
             "hidden"
         ],
-        "last_update": "2022-11-23",
+        "last_update": "2026-11-27",
         "compatibilities": {},
         "tp2": "SeaTower"
     },
@@ -74943,7 +74951,7 @@
         "status": [
             "stable"
         ],
-        "last_update": "2026-12-03",
+        "last_update": "2026-12-13",
         "compatibilities": {
             "conflicts": [
                 526,
@@ -75264,6 +75272,8 @@
         "name": "chriz-sod-rebalance",
         "description": "Un mod de remix/refonte + rééquilibrage pour (SoD) sur BG2:EE et EET. Allège SoD, conserve tous les compagnons, remanie l'arc narratif.",
         "urls": [
+            "https://bg.chrizfader.org/sod-remix",
+            "https://www.gibberlings3.net/forums/topic/41653-sod-remix-release-by-chrizfader/",
             "https://github.com/Chrizhermann/chriz-sod-rebalance"
         ],
         "categories": [
@@ -75392,7 +75402,7 @@
         "status": [
             "stable"
         ],
-        "last_update": "2026-12-11",
+        "last_update": "2026-12-16",
         "compatibilities": {
             "requires": [
                 "EE version >= 2.6",
@@ -75431,7 +75441,7 @@
         "status": [
             "stable"
         ],
-        "last_update": "2026-11-21",
+        "last_update": "2026-12-16",
         "compatibilities": {},
         "tp2": "CotSC"
     },
@@ -75502,12 +75512,12 @@
     },
     {
         "id": 2165,
-        "name": "Lionheart Map Editor",
+        "name": "GateForge",
         "description": "Éditeur de cartes dans le navigateur utilisant les modèles et sprites de Lionheart: Legacy of the Crusader pour créer des cartes statiques compatibles Infinity Engine. Permet de composer des terrains, placer des objets avec leurs ombres et exporter l'intégralité des cartes sous format PNG ou BAM.",
         "urls": [
             "https://www.gibberlings3.net/forums/topic/41346-lionheart-map-editor/",
             "https://www.shsforums.net/topic/62299-lionheart-map-editor/",
-            "https://github.com/AlleyV-Sc2/Lionheart-BG---Map-Editor-"
+            "https://github.com/AlleyV-Sc2/GateForge"
         ],
         "categories": [
             "Utilitaire"
@@ -75529,7 +75539,7 @@
         "status": [
             "stable"
         ],
-        "last_update": "2026-07-06",
+        "last_update": "2026-12-16",
         "compatibilities": {},
         "tp2": "n/a"
     },
@@ -75561,7 +75571,7 @@
         "status": [
             "stable"
         ],
-        "last_update": "2026-11-03",
+        "last_update": "2026-12-13",
         "compatibilities": {},
         "tp2": "n/a"
     },
@@ -77484,7 +77494,7 @@
         "status": [
             "stable"
         ],
-        "last_update": "2026-12-01",
+        "last_update": "2026-12-18",
         "compatibilities": {},
         "tp2": "qin06qs"
     },
@@ -77549,7 +77559,7 @@
         "status": [
             "stable"
         ],
-        "last_update": "2026-12-04",
+        "last_update": "2026-12-18",
         "compatibilities": {},
         "tp2": "qin06zs"
     },
@@ -77582,7 +77592,7 @@
         "status": [
             "stable"
         ],
-        "last_update": "2026-12-07",
+        "last_update": "2026-12-18",
         "compatibilities": {},
         "tp2": "qin06dz"
     },
@@ -77712,7 +77722,7 @@
         "status": [
             "stable"
         ],
-        "last_update": "2026-12-03",
+        "last_update": "2026-12-18",
         "compatibilities": {},
         "tp2": "qin06xd"
     },
@@ -77918,7 +77928,7 @@
         "status": [
             "stable"
         ],
-        "last_update": "2026-12-10",
+        "last_update": "2026-12-18",
         "compatibilities": {
             "requires": [
                 "EE version >= 2.6",
@@ -77959,7 +77969,7 @@
         "status": [
             "beta"
         ],
-        "last_update": "2026-12-09",
+        "last_update": "2026-12-18",
         "compatibilities": {
             "requires": [
                 348
@@ -78205,7 +78215,7 @@
         "status": [
             "stable"
         ],
-        "last_update": "2022-06-10",
+        "last_update": "2022-06-09",
         "compatibilities": {},
         "tp2": "bgeetextpackeetnames"
     },
@@ -78235,7 +78245,7 @@
         "status": [
             "beta"
         ],
-        "last_update": "2022-02-19",
+        "last_update": "2023-02-19",
         "compatibilities": {
             "conflicts": [
                 2247
@@ -78313,7 +78323,7 @@
             "stable",
             "hidden"
         ],
-        "last_update": "2026-10-23",
+        "last_update": "2026-11-23",
         "compatibilities": {
             "conflicts": [
                 1236
@@ -78394,7 +78404,7 @@
             "stable",
             "hidden"
         ],
-        "last_update": "2020-10-08",
+        "last_update": "2020-10-07",
         "compatibilities": {
             "conflicts": [
                 387
@@ -78507,6 +78517,7 @@
         "name": "SubtleD's Useful Functions",
         "description": "Il s'agit d'un ensemble de cinq fonctions WeiDU de haut niveau (pour l'instant) qui pourraient être utiles à d'autres personnes et permettre d'améliorer la compatibilité entre les mods.",
         "urls": [
+            "https://www.gibberlings3.net/forums/topic/36453-modder-resources-subtledocs-useful-functions/",
             "https://github.com/subtledoctor/SD_useful_functions"
         ],
         "categories": [
@@ -78623,7 +78634,10 @@
         "notes": [],
         "translation_state": "n/a",
         "safe": 2,
-        "languages": [],
+        "languages": [
+            "en",
+            "fr"
+        ],
         "status": [
             "stable"
         ],
@@ -78698,12 +78712,12 @@
         "team": [],
         "notes": [],
         "translation_state": "n/a",
-        "safe": 2,
+        "safe": 1,
         "languages": [],
         "status": [
             "stable"
         ],
-        "last_update": "2026-12-16",
+        "last_update": "2026-12-17",
         "compatibilities": {},
         "tp2": ""
     }
