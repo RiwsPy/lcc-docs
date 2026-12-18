@@ -12882,10 +12882,10 @@
     },
     {
         "id": 913,
-        "description": "This is a huge project designed for EET. If you like Mary Sue, then this is the mod for you. A young fighter-priestess of Mystra, originally from Waterdeep, Sandrah is the daughter of a famous figure in the Kingdoms, who emerges from her father's powerful shadow to make a name for herself and also to discover the hidden part of her family history. The plot unfolds as the PC discovers who he/she is. But make no mistake, your character's story takes a back seat to Sandrah's! The Saga is divided into three parts:- Sandrah NPC: recruitable NPCs and their link to the game's original plot, from Candlekeep to ToB.|- Sandrah RtF (Return to Faerun) continues the saga of the child of Bhaal and Sandrah, with a new plot, new and old companions, new and old areas, new and old enemies, and more.|- Sandrah ToT (Time of Troubles Revisited) is an option that lets you continue the game after RtF, while taking you back to the time before the other events. You become a witness to the events leading up to your birth in Baldur's Gate.|And finally, the icing on the cake! Sandrah Saga requires a full installation of EET with all the \"big mods\". Or more precisely, the version of the mega mods whose scenarios have been modified by the author to suit her heroine's story. In short, a megalomaniac mod in the extreme...",
+        "description": "This is a huge project designed for EET. If you like Mary Sue, then this is the mod for you. A young fighter-priestess of Mystra, originally from Waterdeep, Sandrah is the daughter of a famous figure in the Kingdoms, who emerges from her father's powerful shadow to make a name for herself and also to discover the hidden part of her family history. The plot unfolds as the PC discovers who he/she is. But make no mistake, your character's story takes a back seat to Sandrah's! The Saga is divided into three parts:- Sandrah NPC: recruitable NPCs and their link to the game's original plot, from Candlekeep to ToB.|- [[1597]] continues the saga of the child of Bhaal and Sandrah, with a new plot, new and old companions, new and old areas, new and old enemies, and more.|- [[1598]] is an option that lets you continue the game after RtF, while taking you back to the time before the other events. You become a witness to the events leading up to your birth in Baldur's Gate.|And finally, the icing on the cake! Sandrah Saga requires a full installation of EET with all the \"big mods\". Or more precisely, the version of the mega mods whose scenarios have been modified by the author to suit her heroine's story. In short, a megalomaniac mod in the extreme...",
         "description_meta": {
             "status": "needs_review",
-            "source": "Il s'agit d'un énorme projet conçu pour EET. Si vous aimez les Mary Sue, alors ce mod est pour vous, sinon passez votre chemin. Jeune guerrière-prêtresse de Mystra, originaire d'Eauprofonde, Sandrah est la fille d'un personnage célèbre des Royaumes, qui sort de l'ombre puissante de son père pour se faire un nom et aussi pour découvrir la partie cachée de son histoire familiale. L'intrigue se déroule tout au long de la découverte par le PC de qu'il/elle est. Mais ne vous y trompez pas, l'histoire de votre personnage passe au second plan, c'est celle de Sandrah qui compte ! La Saga comprend trois partie :- Sandrah NPC : PNJ recrutable et son lien à l'intrigue originale du jeu, de Château-Suif à ToB.|- Sandrah RtF (Return to Faerun) poursuit la saga de l'enfant de Bhaal et de Sandrah avec une nouvelle intrigue, d'anciens et de nouveaux compagnons, d'anciennes et de nouvelles zones, d'anciens et de nouveaux ennemis, etc.|- Sandrah ToT (Time of Troubles Revisited) est une option qui permet de continuer le jeu après RtF, tout en vous ramenant à l'époque précédant les autres événements. Vous devenez le témoin des événements qui ont conduit à votre naissance dans Baldur's Gate.|Et enfin, la cerise sur le gâteau ! Sandrah Saga nécessite une installation complète d'EET avec tous les \"gros mods\". Ou plus exactement, la version des mega mods dont les scenarios ont été modifiés par l'auteure pour les adapter à l'histoire de son héroïne. Bref, un mod mégalo à l'extrême..."
+            "source": "Il s'agit d'un énorme projet conçu pour EET. Si vous aimez les Mary Sue, alors ce mod est pour vous, sinon passez votre chemin. Jeune guerrière-prêtresse de Mystra, originaire d'Eauprofonde, Sandrah est la fille d'un personnage célèbre des Royaumes, qui sort de l'ombre puissante de son père pour se faire un nom et aussi pour découvrir la partie cachée de son histoire familiale. L'intrigue se déroule tout au long de la découverte par le PC de qu'il/elle est. Mais ne vous y trompez pas, l'histoire de votre personnage passe au second plan, c'est celle de Sandrah qui compte ! La Saga comprend trois partie :- Sandrah NPC : PNJ recrutable et son lien à l'intrigue originale du jeu, de Château-Suif à ToB.|- [[1597]] poursuit la saga de l'enfant de Bhaal et de Sandrah avec une nouvelle intrigue, d'anciens et de nouveaux compagnons, d'anciennes et de nouvelles zones, d'anciens et de nouveaux ennemis, etc.|- [[1598]] est une option qui permet de continuer le jeu après RtF, tout en vous ramenant à l'époque précédant les autres événements. Vous devenez le témoin des événements qui ont conduit à votre naissance dans Baldur's Gate.|Et enfin, la cerise sur le gâteau ! Sandrah Saga nécessite une installation complète d'EET avec tous les \"gros mods\". Ou plus exactement, la version des mega mods dont les scenarios ont été modifiés par l'auteure pour les adapter à l'histoire de son héroïne. Bref, un mod mégalo à l'extrême..."
         },
         "notes": [
             "Alternative portraits are proposed in [[1957]]."
@@ -31302,9 +31302,9 @@
     },
     {
         "id": 2257,
-        "description": "",
+        "description": "A version of the mod [[287]] without [[372]].",
         "description_meta": {
-            "status": "todo",
+            "status": "needs_review",
             "source": "Une version du mod [[287]] sans [[372]]."
         },
         "notes": [],
@@ -31332,6 +31332,32 @@
         "description_meta": {
             "status": "needs_review",
             "source": "Un portage de [[348]] sur PSTEE."
+        },
+        "notes": [],
+        "notes_meta": {
+            "status": "done",
+            "source": []
+        }
+    },
+    {
+        "id": 2260,
+        "description": "This mod alters the formulas and probabilities for dispel magic to bring them more closer to the PnP rules.",
+        "description_meta": {
+            "status": "needs_review",
+            "source": "Ce mod modifie les formules et probabilités de dissipation de la magie pour les rapprocher des règles papier (PnP)."
+        },
+        "notes": [],
+        "notes_meta": {
+            "status": "done",
+            "source": []
+        }
+    },
+    {
+        "id": 2261,
+        "description": "Here's a pack that includes new monster animations from other games (notably Arcanum and Diablo 2). The animations are installed dynamically, making it compatible with many mods.",
+        "description_meta": {
+            "status": "needs_review",
+            "source": "Voilà un pack qui inclut de nouvelles animations de créatures venues d'autres jeux (notamment Arcanum et Diablo 2). Les animations sont installées dynamiquement, ce qui lui permet d'être compatible avec de nombreux mods."
         },
         "notes": [],
         "notes_meta": {
