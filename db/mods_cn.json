@@ -26397,9 +26397,9 @@
     },
     {
         "id": 1866,
-        "description": "将BG:EE中所有地图的分辨率提升4倍。由于它不直接修改ARE/WED文件，因此它与绝大多数模组兼容。",
+        "description": "借助[[1867]]将《博德之门：增强版》中所有地图的分辨率放大4倍。由于它不直接修改 ARE/WED 文件，因此与绝大多数模组兼容。",
         "description_meta": {
-            "status": "needs_review",
+            "status": "done",
             "source": "Multiplie la résolution par x4 de toutes les cartes dans BG:EE grâce à [[1867]]. Comme il ne modifie pas directement les fichiers ARE/WED, cela le rend compatible avec la grande majorité des mods."
         },
         "notes": [],
