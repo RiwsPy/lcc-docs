@@ -1064,6 +1064,7 @@
     },
     {
         "id": 74,
+		"local_name":"巅峰之战",
         "team": [
             "kalabaka"
         ],
@@ -7518,6 +7519,7 @@
     },
     {
         "id": 526,
+		"local_name":"永远的爱蒙",
         "team": [
             "Lewis Liu"
         ],
@@ -7577,6 +7579,7 @@
     },
     {
         "id": 530,
+		"local_name":"强化铁砧",
         "description": "与其名称可能暗示的相反，这个模组本质上是一个极大地提高游戏基础难度的模组。它还包含新的任务、新的职业（包括[[84]]和[[1261]]）、一个随机生成器、一个可招募的新角色（[[1553]]），并且还提供了打造许多强力物品的可能性，诚然，但这些物品对于击败同样强大的敌人是必要的。",
         "description_meta": {
             "status": "done",
@@ -15357,6 +15360,7 @@
     },
     {
         "id": 1073,
+		"local_name":"荆豆山之旅",
         "description": "《荆豆山之旅》（The Journey to the Whin Hill）是一个面向《博德之门II：增强版》（BG2EE）的《冰风谷》风格冒险。在冒险中，你被派往一个名为荆豆山（Whin Hill）的新区域寻找一名男子。但要小心，此地以栖息着双足飞龙（wyverns）而闻名，然而这并非你在那里会遇到的唯一威胁。此外，为什么有人会想住在这样的地方？探访这个新区域并沿着山丘下的路径前行，去揭开真相吧。|该模组还包含一名隐藏的可招募角色：阿福-祖维（Afu-Zuuvi），一名混乱中立的牧师/盗贼。他与每位BioWare角色都有同伴对话，拥有自己的宗派、语音和装备。|力量8，敏捷19，体质15，智力9，智慧16，魅力15。",
         "description_meta": {
             "status": "done",
@@ -25599,6 +25603,7 @@
     },
     {
         "id": 1806,
+		"local_name": "活着的克拉拉",
         "description": "这个模组将克拉拉转变为一个有完整刻画的NPC，允许你在克拉拉按剧情死亡后转而攻击赫克萨特、杀死她并复活克拉拉。它还通过新的互动扩展了阿诺门的黑暗面路线。",
         "description_meta": {
             "status": "done",
@@ -28304,6 +28309,7 @@
     },
     {
         "id": 2008,
+		"local_name": "葛立安的最后一战",
         "description": "这个模组旨在改进《博德之门》序章中葛立安的死亡场面。",
         "description_meta": {
             "status": "done",
@@ -29104,6 +29110,7 @@
     },
     {
         "id": 2067,
+		"local_name": "落叶菩提——芭荻",
         "description": "这是模组[[1286]]的独立版本，移除了原模组中所有与芭荻（Bodhi）无关的内容。",
         "description_meta": {
             "status": "done",
@@ -29234,6 +29241,7 @@
     },
     {
         "id": 2077,
+		"local_name": "跨种族的友谊：布布和威尔逊",
         "description": "一个非常小的模组，为布布（Boo）和威尔逊（Wilson）增加了七段插话。随着对话的展开，布布逐渐加深对威尔逊的了解，并从这位世界上最棒的熊身上学到了不少东西。",
         "description_meta": {
             "status": "done",
@@ -31722,9 +31730,9 @@
     },
     {
         "id": 2262,
-        "description": "",
+        "description": "这个模组防止某些会自行生成魔法弹药的远程武器，将其自身弹药属性与所装备弹药的属性叠加。它修改了原版游戏中的五件武器，包括葛森之弓（arc de Gesen）和火焰弩（arbalète de Feu）。它不涉及其他模组添加的武器。",
         "description_meta": {
-            "status": "todo",
+            "status": "done",
             "source": "Ce mod empêche certaines armes à distance générant leurs propres munitions magiques de cumuler les propriétés de celles-ci avec celles des munitions équipées. Il modifie cinq armes du jeu d'origine, dont l'arc de Gesen et l'arbalète de Feu. Il ne concerne pas les armes ajoutées par d'autres mods."
         },
         "notes": [],
@@ -31735,14 +31743,16 @@
     },
     {
         "id": 2263,
-        "description": "",
+        "description": "这个面向模组制作者的工具允许建立一个自定义的奥术或神术学习系统，使用法术序列器和意外术的法术选择界面，而不是通过对话。",
         "description_meta": {
-            "status": "todo",
+            "status": "done",
             "source": "Cet outil destiné aux moddeurs permet de mettre en place un système personnalisé d'apprentissage des sorts profanes ou divins, en utilisant l'interface de sélection des sorts des séquenceurs et des contingences plutôt que des dialogues."
         },
-        "notes": [],
+        "notes": [
+			"对该工具的完全不兼容情况，是整体替换 `UI.MENU` 文件。"
+		],
         "notes_meta": {
-            "status": "todo",
+            "status": "done",
             "source": [
                 "Un remplacement intégral du fichier UI.MENU est incompatible avec cet outil."
             ]
@@ -31750,14 +31760,16 @@
     },
     {
         "id": 2264,
-        "description": "",
+        "description": "这个模组管理器允许选择、下载并自动安装WeiDU模组。它会检查模组间的不兼容性、确定安装顺序，并允许恢复先前的安装状态。",
         "description_meta": {
-            "status": "todo",
+            "status": "done",
             "source": "Ce gestionnaire de mods permet de sélectionner, télécharger et installer automatiquement les mods WeiDU. Il vérifie leurs incompatibilités, détermine leur ordre d'installation et permet de restaurer une installation antérieure."
         },
-        "notes": [],
+        "notes": [
+			"适用于 Windows 和 Linux（64 位）。"
+		],
         "notes_meta": {
-            "status": "todo",
+            "status": "done",
             "source": [
                 "Disponible sous Windows et Linux (64 bits)."
             ]
@@ -31765,14 +31777,16 @@
     },
     {
         "id": 2265,
-        "description": "",
+        "description": "这个模组允许主角召唤《异域风景：苦难》中著名的漂浮骷髅莫特（Morte）作为魔宠，不受职业、种族或阵营限制。它拥有自己的法术和能力，会随冒险进程而成长。",
         "description_meta": {
-            "status": "todo",
+            "status": "done",
             "source": "Ce mod permet au protagoniste d'invoquer Morte, le célèbre crâne flottant de Planescape: Torment, en tant que familier, indépendamment de sa classe, de sa race ou de son alignement. Il dispose de ses propres sorts et capacités, qui évoluent au fil de l'aventure."
         },
-        "notes": [],
+        "notes": [
+			"可能与修改魔宠系统的模组发生冲突。"
+		],
         "notes_meta": {
-            "status": "todo",
+            "status": "done",
             "source": [
                 "Peut entrer en conflit avec les mods modifiant le système des familiers."
             ]
@@ -31780,9 +31794,9 @@
     },
     {
         "id": 2266,
-        "description": "",
+        "description": "这个工具重新启用《异域风景：苦难》增强版（PSTEE）的天气效果（雨、雪、雾和闪电），以及区域中对 WBM 格式动画的支持。它直接介入游戏内存，而不修改游戏可执行文件。",
         "description_meta": {
-            "status": "todo",
+            "status": "done",
             "source": "Cet outil réactive les effets météorologiques de PSTEE (pluie, neige, brouillard et éclairs) ainsi que la prise en charge des animations au format WBM dans les zones. Il intervient directement dans la mémoire du jeu sans modifier son exécutable."
         },
         "notes": [],
@@ -31793,9 +31807,10 @@
     },
     {
         "id": 2267,
-        "description": "",
+		"local_name": "熔化旅店",
+        "description": "一家新酒馆在商贸集会（Franc-Marché）开张，老板会提供一项重要任务。这个模组增加了七张新地图、若干支线任务、新角色以及大量魔法物品，其中三件可升级。",
         "description_meta": {
-            "status": "todo",
+            "status": "done",
             "source": "Une nouvelle taverne ouvre ses portes à Franc-Marché, dont le propriétaire propose une importante quête. Ce mod ajoute sept nouvelles cartes, plusieurs quêtes secondaires, de nouveaux personnages et de nombreux objets magiques, dont trois améliorables."
         },
         "notes": [],
@@ -31806,9 +31821,10 @@
     },
     {
         "id": 2268,
-        "description": "",
+		"local_name": "季雅琪学园",
+        "description": "位于渥金商场（Promenade de Waukyne）的一所新学院提供一条对话丰富、包含浪漫邂逅的长任务。该模组增加七张新地图、新魔法物品，以及原版同伴的插话。",
         "description_meta": {
-            "status": "todo",
+            "status": "done",
             "source": "Une nouvelle académie située sur la Promenade de Waukyne donne accès à une longue quête riche en dialogues et en rencontres romantiques. Le mod ajoute sept nouvelles cartes, de nouveaux objets magiques et des interventions des compagnons d'origine."
         },
         "notes": [],
@@ -31819,9 +31835,10 @@
     },
     {
         "id": 2269,
-        "description": "",
+		"local_name": "古旧神殿",
+        "description": "位于渥金商场（Promenade de Waukyne）的一座新神殿将队伍带入一场穿越时空的冒险。该模组提供六张新地图、一条主线任务、若干支线任务以及大量魔法物品，其中五件可升级。",
         "description_meta": {
-            "status": "todo",
+            "status": "done",
             "source": "Un nouveau temple situé sur la Promenade de Waukyne entraîne le groupe dans une aventure à travers le temps et l'espace. Le mod propose six nouvelles cartes, une quête principale, plusieurs quêtes secondaires et de nombreux objets magiques, dont cinq améliorables."
         },
         "notes": [],
@@ -31832,9 +31849,9 @@
     },
     {
         "id": 2270,
-        "description": "",
+        "description": "这个模组对《异域风景：苦难》增强版（PSTEE）进行了深度重制，引入了受《博德之门3》启发的回合制战斗、现代化界面、动态阴影与光照，以及组建八人队伍的可能。它还在对话、解除陷阱和开锁中引入了掷骰机制。",
         "description_meta": {
-            "status": "todo",
+            "status": "done",
             "source": "Ce mod remanie en profondeur PSTEE en introduisant des combats au tour par tour inspirés de Baldur's Gate 3, une interface modernisée, des ombres et éclairages dynamiques, ainsi que la possibilité de former un groupe de huit personnages. Il introduit également des jets de dés lors des dialogues, du désamorçage des pièges et du crochetage des serrures."
         },
         "notes": [],
@@ -31845,9 +31862,9 @@
     },
     {
         "id": 2271,
-        "description": "",
+        "description": "这个工具可以统计某个模组或整个游戏中拥有对话的生物，并找出那些缺少肖像或与其他生物共用肖像的生物。它允许选择或生成与生物外观相符的肖像，然后创建一个可安装的模组。",
         "description_meta": {
-            "status": "todo",
+            "status": "done",
             "source": "Cet outil permet de recenser les créatures disposant de dialogues dans un mod ou dans l'ensemble du jeu, et d'identifier celles dont le portrait est absent ou partagé avec d'autres créatures. Il permet de sélectionner ou de générer des portraits adaptés à leur apparence, puis de créer un mod installable."
         },
         "notes": [],
