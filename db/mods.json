@@ -78722,5 +78722,347 @@
         "last_update": "2026-12-17",
         "compatibilities": {},
         "tp2": ""
+    },
+    {
+        "id": 2262,
+        "name": "Prevent Launcher's Ammo-less Ammunition from stacking with Real Ammunition",
+        "description": "Ce mod empêche certaines armes à distance générant leurs propres munitions magiques de cumuler les propriétés de celles-ci avec celles des munitions équipées. Il modifie cinq armes du jeu d'origine, dont l'arc de Gesen et l'arbalète de Feu. Il ne concerne pas les armes ajoutées par d'autres mods.",
+        "urls": [
+            "https://forums.beamdog.com/discussion/64051"
+        ],
+        "categories": [
+            "Gameplay"
+        ],
+        "games": [
+            "BG2EE"
+        ],
+        "authors": [
+            "kjeron"
+        ],
+        "team": [],
+        "notes": [],
+        "translation_state": "n/a",
+        "safe": 1,
+        "languages": [],
+        "status": [
+            "stable"
+        ],
+        "last_update": "2021-01-01",
+        "compatibilities": {
+            "requires": [
+                "BG2EE >= 2.3"
+            ]
+        },
+        "tp2": ""
+    },
+    {
+        "id": 2263,
+        "name": "UI-based Spell Learning for Sorcerers/Shamans",
+        "description": "Cet outil destiné aux moddeurs permet de mettre en place un système personnalisé d'apprentissage des sorts profanes ou divins, en utilisant l'interface de sélection des sorts des séquenceurs et des contingences plutôt que des dialogues.",
+        "urls": [
+            "https://forums.beamdog.com/discussion/73435"
+        ],
+        "categories": [
+            "Utilitaire"
+        ],
+        "games": [
+            "BGEE",
+            "BG2EE",
+            "IWDEE"
+        ],
+        "authors": [
+            "kjeron"
+        ],
+        "team": [],
+        "notes": [
+            "Un remplacement intégral du fichier UI.MENU est incompatible avec cet outil."
+        ],
+        "translation_state": "n/a",
+        "safe": 1,
+        "languages": [],
+        "status": [
+            "stable"
+        ],
+        "last_update": "2021-03-01",
+        "compatibilities": {},
+        "tp2": "n/a"
+    },
+    {
+        "id": 2264,
+        "name": "Candlekeep",
+        "description": "Ce gestionnaire de mods permet de sélectionner, télécharger et installer automatiquement les mods WeiDU. Il vérifie leurs incompatibilités, détermine leur ordre d'installation et permet de restaurer une installation antérieure.",
+        "urls": [
+            "https://forums.beamdog.com/discussion/90923",
+            "https://github.com/sad0/Candlekeep-releases"
+        ],
+        "categories": [
+            "Utilitaire"
+        ],
+        "games": [
+            "BGEE",
+            "SoD",
+            "BG2EE",
+            "EET",
+            "IWDEE",
+            "PSTEE"
+        ],
+        "authors": [
+            "sad0"
+        ],
+        "team": [],
+        "notes": [
+            "Disponible sous Windows et Linux (64 bits)."
+        ],
+        "translation_state": "n/a",
+        "safe": 1,
+        "languages": [],
+        "status": [
+            "stable"
+        ],
+        "last_update": "2026-12-09",
+        "compatibilities": {},
+        "tp2": "n/a"
+    },
+    {
+        "id": 2265,
+        "name": "Morte the Familiar",
+        "description": "Ce mod permet au protagoniste d'invoquer Morte, le célèbre crâne flottant de Planescape: Torment, en tant que familier, indépendamment de sa classe, de sa race ou de son alignement. Il dispose de ses propres sorts et capacités, qui évoluent au fil de l'aventure.",
+        "urls": [
+            "https://www.gibberlings3.net/forums/topic/41781-mod-morte-the-familiar/",
+            "https://github.com/MeToLee/Morte-the-Familiar",
+            "https://forums.beamdog.com/discussion/90934"
+        ],
+        "categories": [
+            "Sort"
+        ],
+        "games": [
+            "BGEE",
+            "SoD",
+            "BG2EE",
+            "EET",
+            "IWDEE"
+        ],
+        "authors": [
+            "MeToLee",
+            "MrEyes"
+        ],
+        "team": [],
+        "notes": [
+            "Peut entrer en conflit avec les mods modifiant le système des familiers."
+        ],
+        "translation_state": "auto",
+        "safe": 1,
+        "languages": [
+            "en"
+        ],
+        "status": [
+            "stable"
+        ],
+        "last_update": "2026-12-19",
+        "compatibilities": {},
+        "tp2": "b-morte"
+    },
+    {
+        "id": 2266,
+        "name": "Uncertain Sky",
+        "description": "Cet outil réactive les effets météorologiques de PSTEE (pluie, neige, brouillard et éclairs) ainsi que la prise en charge des animations au format WBM dans les zones. Il intervient directement dans la mémoire du jeu sans modifier son exécutable.",
+        "urls": [
+            "https://forums.beamdog.com/discussion/90892",
+            "https://www.nexusmods.com/planescapetormentenhancededition/mods/19"
+        ],
+        "categories": [
+            "Utilitaire"
+        ],
+        "games": [
+            "PSTEE"
+        ],
+        "authors": [
+            "bzm"
+        ],
+        "team": [],
+        "notes": [],
+        "translation_state": "n/a",
+        "safe": 1,
+        "languages": [],
+        "status": [
+            "stable"
+        ],
+        "last_update": "",
+        "compatibilities": {
+            "requires": [
+                "PSTEE 3.2.2 (Windows 64 bits)"
+            ]
+        },
+        "tp2": "non-weidu"
+    },
+    {
+        "id": 2267,
+        "name": "Taverne du creuset",
+        "description": "Une nouvelle taverne ouvre ses portes à Franc-Marché, dont le propriétaire propose une importante quête. Ce mod ajoute sept nouvelles cartes, plusieurs quêtes secondaires, de nouveaux personnages et de nombreux objets magiques, dont trois améliorables.",
+        "urls": [
+            "https://github.com/Plutonium-X/Melting-Tavern"
+        ],
+        "categories": [
+            "Quête"
+        ],
+        "games": [
+            "BG2",
+            "BG2EE",
+            "EET"
+        ],
+        "authors": [
+            "Merzbau"
+        ],
+        "team": [],
+        "notes": [],
+        "translation_state": "auto",
+        "safe": 1,
+        "languages": [
+            "cn",
+            "fr"
+        ],
+        "status": [
+            "stable"
+        ],
+        "last_update": "2026-12-22",
+        "compatibilities": {},
+        "tp2": "Melting"
+    },
+    {
+        "id": 2268,
+        "name": "Académie Keyaki",
+        "description": "Une nouvelle académie située sur la Promenade de Waukyne donne accès à une longue quête riche en dialogues et en rencontres romantiques. Le mod ajoute sept nouvelles cartes, de nouveaux objets magiques et des interventions des compagnons d'origine.",
+        "urls": [
+            "https://github.com/Plutonium-X/QUETE_Keyaki"
+        ],
+        "categories": [
+            "Quête"
+        ],
+        "games": [
+            "BG2",
+            "BG2EE",
+            "EET"
+        ],
+        "authors": [
+            "Merzbau"
+        ],
+        "team": [],
+        "notes": [],
+        "translation_state": "auto",
+        "safe": 1,
+        "languages": [
+            "cn",
+            "fr"
+        ],
+        "status": [
+            "stable"
+        ],
+        "last_update": "2026-12-22",
+        "compatibilities": {},
+        "tp2": "Keyaki"
+    },
+    {
+        "id": 2269,
+        "name": "Temple archaïque",
+        "description": "Un nouveau temple situé sur la Promenade de Waukyne entraîne le groupe dans une aventure à travers le temps et l'espace. Le mod propose six nouvelles cartes, une quête principale, plusieurs quêtes secondaires et de nombreux objets magiques, dont cinq améliorables.",
+        "urls": [
+            "https://github.com/Plutonium-X/QUETE_ARCHAIC"
+        ],
+        "categories": [
+            "Quête"
+        ],
+        "games": [
+            "BG2",
+            "BG2EE",
+            "EET"
+        ],
+        "authors": [
+            "Merzbau"
+        ],
+        "team": [],
+        "notes": [],
+        "translation_state": "auto",
+        "safe": 1,
+        "languages": [
+            "cn",
+            "fr"
+        ],
+        "status": [
+            "stable"
+        ],
+        "last_update": "2026-12-23",
+        "compatibilities": {},
+        "tp2": "Archaic"
+    },
+    {
+        "id": 2270,
+        "name": "Planescape: Torment EE Forever",
+        "description": "Ce mod remanie en profondeur PSTEE en introduisant des combats au tour par tour inspirés de Baldur's Gate 3, une interface modernisée, des ombres et éclairages dynamiques, ainsi que la possibilité de former un groupe de huit personnages. Il introduit également des jets de dés lors des dialogues, du désamorçage des pièges et du crochetage des serrures.",
+        "urls": [
+            "https://www.gibberlings3.net/forums/topic/41765-mod-planescape-torment-ee-forever-bg3-style-turn-based-combat-ui-graphics-overhaul/",
+            "https://github.com/b5635/pst-ee-forever",
+            "https://www.nexusmods.com/planescapetormentenhancededition/mods/27"
+        ],
+        "categories": [
+            "Gameplay",
+            "Interface",
+            "Cosmétique"
+        ],
+        "games": [
+            "PSTEE"
+        ],
+        "authors": [
+            "EvilFetcher"
+        ],
+        "team": [],
+        "notes": [
+            "Ce mod nécessite PSTEE en version 3.2.2.0+"
+        ],
+        "translation_state": "n/a",
+        "safe": 1,
+        "languages": [],
+        "status": [
+            "beta"
+        ],
+        "last_update": "2026-12-19",
+        "compatibilities": {},
+        "tp2": "non-weidu"
+    },
+    {
+        "id": 2271,
+        "name": "Portrait Scout",
+        "description": "Cet outil permet de recenser les créatures disposant de dialogues dans un mod ou dans l'ensemble du jeu, et d'identifier celles dont le portrait est absent ou partagé avec d'autres créatures. Il permet de sélectionner ou de générer des portraits adaptés à leur apparence, puis de créer un mod installable.",
+        "urls": [
+            "https://www.gibberlings3.net/forums/topic/41743-mod-tool-portrait-scout/",
+            "https://github.com/smeagolheart/PortraitScout",
+            "https://forums.beamdog.com/discussion/90894"
+        ],
+        "categories": [
+            "Utilitaire"
+        ],
+        "games": [
+            "BG",
+            "BG2",
+            "IWD",
+            "BGEE",
+            "SoD",
+            "BG2EE",
+            "EET",
+            "IWDEE"
+        ],
+        "authors": [
+            "smeagolheart"
+        ],
+        "team": [],
+        "notes": [],
+        "translation_state": "n/a",
+        "safe": 1,
+        "languages": [],
+        "status": [
+            "stable"
+        ],
+        "last_update": "2026-11-28",
+        "compatibilities": {},
+        "tp2": "non-weidu"
     }
 ]
