@@ -31364,5 +31364,151 @@
             "status": "done",
             "source": []
         }
+    },
+    {
+        "id": 2262,
+        "description": "This mod prevents certain ranged weapons that generate their own magical ammunition from combining its properties with those of equipped ammunition. It modifies five weapons from the original game, including the Shortbow of Gesen and the Firetooth crossbow. It does not affect weapons added by other mods.",
+        "description_meta": {
+            "status": "needs_review",
+            "source": "Ce mod empêche certaines armes à distance générant leurs propres munitions magiques de cumuler les propriétés de celles-ci avec celles des munitions équipées. Il modifie cinq armes du jeu d'origine, dont l'arc de Gesen et l'arbalète de Feu. Il ne concerne pas les armes ajoutées par d'autres mods."
+        },
+        "notes": [],
+        "notes_meta": {
+            "status": "done",
+            "source": []
+        }
+    },
+    {
+        "id": 2263,
+        "description": "This modding tool provides a customizable system for learning arcane or divine spells, using the spell selection interface for sequencers and contingencies instead of dialogues.",
+        "description_meta": {
+            "status": "needs_review",
+            "source": "Cet outil destiné aux moddeurs permet de mettre en place un système personnalisé d'apprentissage des sorts profanes ou divins, en utilisant l'interface de sélection des sorts des séquenceurs et des contingences plutôt que des dialogues."
+        },
+        "notes": [
+            "A complete replacement of the UI.MENU file is incompatible with this tool."
+        ],
+        "notes_meta": {
+            "status": "needs_review",
+            "source": [
+                "Un remplacement intégral du fichier UI.MENU est incompatible avec cet outil."
+            ]
+        }
+    },
+    {
+        "id": 2264,
+        "description": "This mod manager allows users to select, download and automatically install WeiDU mods. It checks for incompatibilities, determines the installation order and allows users to restore a previous installation.",
+        "description_meta": {
+            "status": "needs_review",
+            "source": "Ce gestionnaire de mods permet de sélectionner, télécharger et installer automatiquement les mods WeiDU. Il vérifie leurs incompatibilités, détermine leur ordre d'installation et permet de restaurer une installation antérieure."
+        },
+        "notes": [
+            "Available for Windows and Linux (64-bit)."
+        ],
+        "notes_meta": {
+            "status": "needs_review",
+            "source": [
+                "Disponible sous Windows et Linux (64 bits)."
+            ]
+        }
+    },
+    {
+        "id": 2265,
+        "description": "This mod allows the protagonist to summon Morte, the famous floating skull from Planescape: Torment, as a familiar regardless of class, race or alignment. He has his own spells and abilities, which develop as the adventure progresses.",
+        "description_meta": {
+            "status": "needs_review",
+            "source": "Ce mod permet au protagoniste d'invoquer Morte, le célèbre crâne flottant de Planescape: Torment, en tant que familier, indépendamment de sa classe, de sa race ou de son alignement. Il dispose de ses propres sorts et capacités, qui évoluent au fil de l'aventure."
+        },
+        "notes": [
+            "May conflict with mods that alter the familiar system."
+        ],
+        "notes_meta": {
+            "status": "needs_review",
+            "source": [
+                "Peut entrer en conflit avec les mods modifiant le système des familiers."
+            ]
+        }
+    },
+    {
+        "id": 2266,
+        "description": "This tool restores PSTEE's weather effects (rain, snow, fog and lightning), as well as support for WBM animations in areas. It modifies the game in memory without altering its executable.",
+        "description_meta": {
+            "status": "needs_review",
+            "source": "Cet outil réactive les effets météorologiques de PSTEE (pluie, neige, brouillard et éclairs) ainsi que la prise en charge des animations au format WBM dans les zones. Il intervient directement dans la mémoire du jeu sans modifier son exécutable."
+        },
+        "notes": [],
+        "notes_meta": {
+            "status": "done",
+            "source": []
+        }
+    },
+    {
+        "id": 2267,
+        "description": "A new tavern opens in Trademeet, and its proprietor offers a substantial quest. This mod adds seven new maps, several side quests, new characters and numerous magical items, three of which can be upgraded.",
+        "description_meta": {
+            "status": "needs_review",
+            "source": "Une nouvelle taverne ouvre ses portes à Franc-Marché, dont le propriétaire propose une importante quête. Ce mod ajoute sept nouvelles cartes, plusieurs quêtes secondaires, de nouveaux personnages et de nombreux objets magiques, dont trois améliorables."
+        },
+        "notes": [],
+        "notes_meta": {
+            "status": "done",
+            "source": []
+        }
+    },
+    {
+        "id": 2268,
+        "description": "A new academy on Waukeen's Promenade offers access to a lengthy quest rich in dialogue and romantic encounters. The mod adds seven new maps, new magical items and interjections from the original companions.",
+        "description_meta": {
+            "status": "needs_review",
+            "source": "Une nouvelle académie située sur la Promenade de Waukyne donne accès à une longue quête riche en dialogues et en rencontres romantiques. Le mod ajoute sept nouvelles cartes, de nouveaux objets magiques et des interventions des compagnons d'origine."
+        },
+        "notes": [],
+        "notes_meta": {
+            "status": "done",
+            "source": []
+        }
+    },
+    {
+        "id": 2269,
+        "description": "A new temple on Waukeen's Promenade takes the party on an adventure through time and space. The mod features six new maps, a main quest, several side quests and numerous magical items, five of which can be upgraded.",
+        "description_meta": {
+            "status": "needs_review",
+            "source": "Un nouveau temple situé sur la Promenade de Waukyne entraîne le groupe dans une aventure à travers le temps et l'espace. Le mod propose six nouvelles cartes, une quête principale, plusieurs quêtes secondaires et de nombreux objets magiques, dont cinq améliorables."
+        },
+        "notes": [],
+        "notes_meta": {
+            "status": "done",
+            "source": []
+        }
+    },
+    {
+        "id": 2270,
+        "description": "This mod extensively overhauls PSTEE, introducing turn-based combat inspired by Baldur's Gate 3, a modernized interface, dynamic shadows and lighting, and the ability to form a party of eight characters. It also introduces dice rolls during conversations, when disarming traps and when picking locks.",
+        "description_meta": {
+            "status": "needs_review",
+            "source": "Ce mod remanie en profondeur PSTEE en introduisant des combats au tour par tour inspirés de Baldur's Gate 3, une interface modernisée, des ombres et éclairages dynamiques, ainsi que la possibilité de former un groupe de huit personnages. Il introduit également des jets de dés lors des dialogues, du désamorçage des pièges et du crochetage des serrures."
+        },
+        "notes": [
+            "This mod requires PSTEE version 3.2.2.0+."
+        ],
+        "notes_meta": {
+            "status": "needs_review",
+            "source": [
+                "Ce mod nécessite PSTEE en version 3.2.2.0+"
+            ]
+        }
+    },
+    {
+        "id": 2271,
+        "description": "This tool lists creatures with dialogue in a mod or throughout the entire game and identifies those whose portraits are missing or shared with other creatures. It allows users to select or generate portraits matching their appearance and then create an installable mod.",
+        "description_meta": {
+            "status": "needs_review",
+            "source": "Cet outil permet de recenser les créatures disposant de dialogues dans un mod ou dans l'ensemble du jeu, et d'identifier celles dont le portrait est absent ou partagé avec d'autres créatures. Il permet de sélectionner ou de générer des portraits adaptés à leur apparence, puis de créer un mod installable."
+        },
+        "notes": [],
+        "notes_meta": {
+            "status": "done",
+            "source": []
+        }
     }
 ]
