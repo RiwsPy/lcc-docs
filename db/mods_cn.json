@@ -31719,5 +31719,141 @@
             "status": "done",
             "source": []
         }
+    },
+    {
+        "id": 2262,
+        "description": "",
+        "description_meta": {
+            "status": "todo",
+            "source": "Ce mod empêche certaines armes à distance générant leurs propres munitions magiques de cumuler les propriétés de celles-ci avec celles des munitions équipées. Il modifie cinq armes du jeu d'origine, dont l'arc de Gesen et l'arbalète de Feu. Il ne concerne pas les armes ajoutées par d'autres mods."
+        },
+        "notes": [],
+        "notes_meta": {
+            "status": "done",
+            "source": []
+        }
+    },
+    {
+        "id": 2263,
+        "description": "",
+        "description_meta": {
+            "status": "todo",
+            "source": "Cet outil destiné aux moddeurs permet de mettre en place un système personnalisé d'apprentissage des sorts profanes ou divins, en utilisant l'interface de sélection des sorts des séquenceurs et des contingences plutôt que des dialogues."
+        },
+        "notes": [],
+        "notes_meta": {
+            "status": "todo",
+            "source": [
+                "Un remplacement intégral du fichier UI.MENU est incompatible avec cet outil."
+            ]
+        }
+    },
+    {
+        "id": 2264,
+        "description": "",
+        "description_meta": {
+            "status": "todo",
+            "source": "Ce gestionnaire de mods permet de sélectionner, télécharger et installer automatiquement les mods WeiDU. Il vérifie leurs incompatibilités, détermine leur ordre d'installation et permet de restaurer une installation antérieure."
+        },
+        "notes": [],
+        "notes_meta": {
+            "status": "todo",
+            "source": [
+                "Disponible sous Windows et Linux (64 bits)."
+            ]
+        }
+    },
+    {
+        "id": 2265,
+        "description": "",
+        "description_meta": {
+            "status": "todo",
+            "source": "Ce mod permet au protagoniste d'invoquer Morte, le célèbre crâne flottant de Planescape: Torment, en tant que familier, indépendamment de sa classe, de sa race ou de son alignement. Il dispose de ses propres sorts et capacités, qui évoluent au fil de l'aventure."
+        },
+        "notes": [],
+        "notes_meta": {
+            "status": "todo",
+            "source": [
+                "Peut entrer en conflit avec les mods modifiant le système des familiers."
+            ]
+        }
+    },
+    {
+        "id": 2266,
+        "description": "",
+        "description_meta": {
+            "status": "todo",
+            "source": "Cet outil réactive les effets météorologiques de PSTEE (pluie, neige, brouillard et éclairs) ainsi que la prise en charge des animations au format WBM dans les zones. Il intervient directement dans la mémoire du jeu sans modifier son exécutable."
+        },
+        "notes": [],
+        "notes_meta": {
+            "status": "done",
+            "source": []
+        }
+    },
+    {
+        "id": 2267,
+        "description": "",
+        "description_meta": {
+            "status": "todo",
+            "source": "Une nouvelle taverne ouvre ses portes à Franc-Marché, dont le propriétaire propose une importante quête. Ce mod ajoute sept nouvelles cartes, plusieurs quêtes secondaires, de nouveaux personnages et de nombreux objets magiques, dont trois améliorables."
+        },
+        "notes": [],
+        "notes_meta": {
+            "status": "done",
+            "source": []
+        }
+    },
+    {
+        "id": 2268,
+        "description": "",
+        "description_meta": {
+            "status": "todo",
+            "source": "Une nouvelle académie située sur la Promenade de Waukyne donne accès à une longue quête riche en dialogues et en rencontres romantiques. Le mod ajoute sept nouvelles cartes, de nouveaux objets magiques et des interventions des compagnons d'origine."
+        },
+        "notes": [],
+        "notes_meta": {
+            "status": "done",
+            "source": []
+        }
+    },
+    {
+        "id": 2269,
+        "description": "",
+        "description_meta": {
+            "status": "todo",
+            "source": "Un nouveau temple situé sur la Promenade de Waukyne entraîne le groupe dans une aventure à travers le temps et l'espace. Le mod propose six nouvelles cartes, une quête principale, plusieurs quêtes secondaires et de nombreux objets magiques, dont cinq améliorables."
+        },
+        "notes": [],
+        "notes_meta": {
+            "status": "done",
+            "source": []
+        }
+    },
+    {
+        "id": 2270,
+        "description": "",
+        "description_meta": {
+            "status": "todo",
+            "source": "Ce mod remanie en profondeur PSTEE en introduisant des combats au tour par tour inspirés de Baldur's Gate 3, une interface modernisée, des ombres et éclairages dynamiques, ainsi que la possibilité de former un groupe de huit personnages. Il introduit également des jets de dés lors des dialogues, du désamorçage des pièges et du crochetage des serrures."
+        },
+        "notes": [],
+        "notes_meta": {
+            "status": "done",
+            "source": []
+        }
+    },
+    {
+        "id": 2271,
+        "description": "",
+        "description_meta": {
+            "status": "todo",
+            "source": "Cet outil permet de recenser les créatures disposant de dialogues dans un mod ou dans l'ensemble du jeu, et d'identifier celles dont le portrait est absent ou partagé avec d'autres créatures. Il permet de sélectionner ou de générer des portraits adaptés à leur apparence, puis de créer un mod installable."
+        },
+        "notes": [],
+        "notes_meta": {
+            "status": "done",
+            "source": []
+        }
     }
 ]

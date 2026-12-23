@@ -77504,7 +77504,7 @@
         "description": "Kit de paladin inspiré des versions de la classe proposées par D&D 3.5, D&D 5e et Pathfinder, construit autour du Châtiment du Mal. Son Charisme renforce directement plusieurs défenses et effets de soutien du groupe, tandis que son arsenal sacré privilégie l’affrontement des ennemis maléfiques. Il renonce toutefois aux sorts de prêtre, au renvoi des morts-vivants et aux armes à distance ; une variante optionnelle plus équilibrée réduit fortement ses avantages.",
         "urls": [
             "https://trow.cc/board/showtopic=53513",
-			"https://github.com/UfSkywalker/Oathsworn"
+            "https://github.com/UfSkywalker/Oathsworn"
         ],
         "categories": [
             "Kit"
@@ -77797,7 +77797,7 @@
         "description": "Kit de mage spécialisé dans la métamagie, inspiré de l'archimage de D&D et du Spell Master de Pathfinder: Wrath of the Righteous. Il privilégie la manipulation des sorts et la polyvalence magique, notamment lorsqu'il combat aux côtés d'autres lanceurs de sorts. En échange, il souffre de graves faiblesses physiques et ne peut pas recevoir normalement les soins divins. La version 1.04 remanie également ses capacités de haut niveau, dont certaines exigent désormais de sacrifier une partie de sa puissance magique.",
         "urls": [
             "https://trow.cc/board/showtopic=53487",
-			"https://github.com/UfSkywalker/SpellMaster"
+            "https://github.com/UfSkywalker/SpellMaster"
         ],
         "categories": [
             "Kit"
@@ -78695,7 +78695,9 @@
         "description": "Voilà un pack qui inclut de nouvelles animations de créatures venues d'autres jeux (notamment Arcanum et Diablo 2). Les animations sont installées dynamiquement, ce qui lui permet d'être compatible avec de nombreux mods.",
         "urls": [
             "https://www.baldursgateworld.fr/viewtopic.php?t=35485",
-            "https://forums.beamdog.com/discussion/90931"
+            "https://www.gibberlings3.net/forums/topic/41788-mod-for-modders-derats-animation-pack/",
+            "https://forums.beamdog.com/discussion/90931",
+            "https://github.com/Deratiseur/Animation"
         ],
         "categories": [
             "Cosmétique"
@@ -78714,14 +78716,17 @@
         "team": [],
         "notes": [],
         "translation_state": "n/a",
-        "safe": 1,
-        "languages": [],
+        "safe": 2,
+        "languages": [
+            "fr",
+            "en"
+        ],
         "status": [
             "stable"
         ],
         "last_update": "2026-12-17",
         "compatibilities": {},
-        "tp2": ""
+        "tp2": "Derats_Animations_Pack"
     },
     {
         "id": 2262,
@@ -78731,7 +78736,7 @@
             "https://forums.beamdog.com/discussion/64051"
         ],
         "categories": [
-            "Gameplay"
+            "Patch non officiel"
         ],
         "games": [
             "BG2EE"
@@ -78747,13 +78752,13 @@
         "status": [
             "stable"
         ],
-        "last_update": "2021-01-01",
+        "last_update": "2021-01-21",
         "compatibilities": {
             "requires": [
-                "BG2EE >= 2.3"
+                "EE >= 2.3"
             ]
         },
-        "tp2": ""
+        "tp2": "AMMOLESS"
     },
     {
         "id": 2263,
@@ -78783,9 +78788,9 @@
         "status": [
             "stable"
         ],
-        "last_update": "2021-03-01",
+        "last_update": "2021-03-25",
         "compatibilities": {},
-        "tp2": "n/a"
+        "tp2": "non-weidu"
     },
     {
         "id": 2264,
@@ -78814,7 +78819,7 @@
             "Disponible sous Windows et Linux (64 bits)."
         ],
         "translation_state": "n/a",
-        "safe": 1,
+        "safe": 2,
         "languages": [],
         "status": [
             "stable"
@@ -78829,8 +78834,9 @@
         "description": "Ce mod permet au protagoniste d'invoquer Morte, le célèbre crâne flottant de Planescape: Torment, en tant que familier, indépendamment de sa classe, de sa race ou de son alignement. Il dispose de ses propres sorts et capacités, qui évoluent au fil de l'aventure.",
         "urls": [
             "https://www.gibberlings3.net/forums/topic/41781-mod-morte-the-familiar/",
-            "https://github.com/MeToLee/Morte-the-Familiar",
-            "https://forums.beamdog.com/discussion/90934"
+            "https://forums.beamdog.com/discussion/90934",
+            "https://www.nexusmods.com/baldursgate2ee/mods/183",
+            "https://github.com/MeToLee/Morte-the-Familiar"
         ],
         "categories": [
             "Sort"
@@ -78851,7 +78857,7 @@
             "Peut entrer en conflit avec les mods modifiant le système des familiers."
         ],
         "translation_state": "auto",
-        "safe": 1,
+        "safe": 2,
         "languages": [
             "en"
         ],
@@ -79000,12 +79006,11 @@
         "description": "Ce mod remanie en profondeur PSTEE en introduisant des combats au tour par tour inspirés de Baldur's Gate 3, une interface modernisée, des ombres et éclairages dynamiques, ainsi que la possibilité de former un groupe de huit personnages. Il introduit également des jets de dés lors des dialogues, du désamorçage des pièges et du crochetage des serrures.",
         "urls": [
             "https://www.gibberlings3.net/forums/topic/41765-mod-planescape-torment-ee-forever-bg3-style-turn-based-combat-ui-graphics-overhaul/",
-            "https://github.com/b5635/pst-ee-forever",
-            "https://www.nexusmods.com/planescapetormentenhancededition/mods/27"
+            "https://www.nexusmods.com/planescapetormentenhancededition/mods/27",
+            "https://github.com/b5635/pst-ee-forever"
         ],
         "categories": [
             "Gameplay",
-            "Interface",
             "Cosmétique"
         ],
         "games": [
@@ -79015,17 +79020,19 @@
             "EvilFetcher"
         ],
         "team": [],
-        "notes": [
-            "Ce mod nécessite PSTEE en version 3.2.2.0+"
-        ],
+        "notes": [],
         "translation_state": "n/a",
         "safe": 1,
         "languages": [],
         "status": [
             "beta"
         ],
-        "last_update": "2026-12-19",
-        "compatibilities": {},
+        "last_update": "2026-12-22",
+        "compatibilities": {
+            "requires": [
+                "PSTEE >= 3.2.2"
+            ]
+        },
         "tp2": "non-weidu"
     },
     {
@@ -79034,8 +79041,8 @@
         "description": "Cet outil permet de recenser les créatures disposant de dialogues dans un mod ou dans l'ensemble du jeu, et d'identifier celles dont le portrait est absent ou partagé avec d'autres créatures. Il permet de sélectionner ou de générer des portraits adaptés à leur apparence, puis de créer un mod installable.",
         "urls": [
             "https://www.gibberlings3.net/forums/topic/41743-mod-tool-portrait-scout/",
-            "https://github.com/smeagolheart/PortraitScout",
-            "https://forums.beamdog.com/discussion/90894"
+            "https://forums.beamdog.com/discussion/90894",
+            "https://github.com/smeagolheart/PortraitScout"
         ],
         "categories": [
             "Utilitaire"
@@ -79051,7 +79058,7 @@
             "IWDEE"
         ],
         "authors": [
-            "smeagolheart"
+            "Smeagolheart"
         ],
         "team": [],
         "notes": [],
