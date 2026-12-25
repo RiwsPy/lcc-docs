@@ -19792,8 +19792,13 @@
         "status": [
             "stable"
         ],
-        "last_update": "2021-10-01",
-        "compatibilities": {},
+        "last_update": "2021-10-31",
+        "compatibilities": {
+            "requires": [
+                "Windows",
+                1216
+            ]
+        },
         "tp2": "non-weidu"
     },
     {
@@ -56096,7 +56101,8 @@
         ],
         "team": [],
         "notes": [
-            "Ce mod est compatible avec les version originelles sous condition d'installer [[548]]."
+            "Ce mod est compatible avec les version originelles sous condition d'installer [[548]].",
+            "Une extension est proposée par [[2282]]."
         ],
         "translation_state": "auto",
         "safe": 2,
@@ -79071,5 +79077,379 @@
         "last_update": "2026-11-28",
         "compatibilities": {},
         "tp2": "non-weidu"
+    },
+    {
+        "id": 2272,
+        "name": "Imoen's Opening Glance",
+        "description": "Rétablit la pause initiale d'Imoen et son regard vers la cage lors de la cinématique d'ouverture de Baldur's Gate II : Enhanced Edition.",
+        "urls": [
+            "https://www.gibberlings3.net/forums/topic/41782-mod-imoens-opening-glance-v100-%E2%80%93-classic-bg2-cutscene-restoration/",
+            "https://github.com/Karmster78/Imoen-Opening-Glance"
+        ],
+        "categories": [
+            "Patch non officiel"
+        ],
+        "games": [
+            "BG2EE"
+        ],
+        "authors": [
+            "Karmster78"
+        ],
+        "team": [],
+        "notes": [],
+        "translation_state": "n/a",
+        "safe": 2,
+        "languages": [],
+        "status": [
+            "stable"
+        ],
+        "last_update": "2026-12-19",
+        "compatibilities": {},
+        "tp2": "classic-bg2-restorations"
+    },
+    {
+        "id": 2273,
+        "name": "Planescape Torment Encounters",
+        "description": "En vous déplaçant d'un quartier à l'autre, il arrive parfois que vous vous fassiez attaquer en chemin, comme dans Baldur's Gate II. Vous vous retrouvez alors dans une ruelle de Hive et devez vous battre pour vous en sortir. Une fois tous les ennemis éliminés, marchez jusqu'au bord de la carte et vous reviendrez à votre point de départ.",
+        "urls": [
+            "https://b5635.github.io/pst-encounters/",
+            "https://www.gibberlings3.net/forums/topic/41783-mod-planescape-torment-encounters/",
+            "https://github.com/b5635/pst-encounters"
+        ],
+        "categories": [
+            "Script et tactique"
+        ],
+        "games": [
+            "PSTEE"
+        ],
+        "authors": [
+            "EvilFetcher"
+        ],
+        "team": [],
+        "notes": [],
+        "translation_state": "auto",
+        "safe": 2,
+        "languages": [
+            "en"
+        ],
+        "status": [
+            "stable"
+        ],
+        "last_update": "2026-12-23",
+        "compatibilities": {},
+        "tp2": "pst_encounters"
+    },
+    {
+        "id": 2274,
+        "name": "BG2 HD Visual Project",
+        "description": "Ce mod, basé sur [[1867]], multiplie la résolution des cartes par 4, les mouvements de l'eau, les animations de l'environnement, les sprites des créatures ainsi que les effets des sorts.",
+        "urls": [
+            "https://bg2hd.gaurox.dev/",
+            "https://www.baldursgateworld.fr/viewtopic.php?t=35387",
+            "https://www.gibberlings3.net/forums/topic/41757-bg2ee-bg2-hd-visual-project-%E2%80%94-graphics-overhaul-and-upcoming-beta/",
+            "https://github.com/Gaurox/BG2-HD-Visual-Project"
+        ],
+        "categories": [
+            "Cosmétique"
+        ],
+        "games": [
+            "BG2EE"
+        ],
+        "authors": [
+            "Gaurox"
+        ],
+        "team": [],
+        "notes": [],
+        "translation_state": "n/a",
+        "safe": 1,
+        "languages": [],
+        "status": [
+            "beta"
+        ],
+        "last_update": "2026-12-21",
+        "compatibilities": {
+            "requires": [
+                "Windows (with Steam build)"
+            ]
+        },
+        "tp2": "BG2HD-GUI"
+    },
+    {
+        "id": 2275,
+        "name": "Aura BG1",
+        "description": "",
+        "urls": [
+            "https://github.com/ArtemiusI/Aura_BG1"
+        ],
+        "categories": [
+            "PNJ recrutable"
+        ],
+        "games": [
+            "BGEE",
+            "SoD",
+            "EET"
+        ],
+        "authors": [
+            "AionZ"
+        ],
+        "team": [],
+        "notes": [],
+        "translation_state": "auto",
+        "safe": 2,
+        "languages": [
+            "en"
+        ],
+        "status": [
+            "archived",
+            "missing",
+            "hidden"
+        ],
+        "last_update": "2025-02-24",
+        "compatibilities": {},
+        "tp2": "Aura_BG1"
+    },
+    {
+        "id": 2276,
+        "name": "Adventure Hub",
+        "description": "Un mod WeiDU pour Baldur's Gate II : Enhanced Edition avec EET. Vous vous réfugiez de la pluie dans une auberge où des donneurs de quêtes vous proposent des aventures indépendantes adaptées à votre niveau. Terminez-en une, revenez, et de nouvelles offres s'offrent à vous. L'objectif à long terme est de créer une boîte à outils à laquelle d'autres aventures, y compris celles ajoutées par des mods, pourront se connecter.",
+        "urls": [
+            "https://forums.beamdog.com/discussion/90909",
+            "https://github.com/smeagolheart/Adventure-Hub"
+        ],
+        "categories": [
+            "Quête"
+        ],
+        "games": [
+            "BGEE",
+            "BG2EE",
+            "EET",
+            "IWDEE",
+            "IWD2"
+        ],
+        "authors": [
+            "Smeagolheart"
+        ],
+        "team": [],
+        "notes": [],
+        "translation_state": "auto",
+        "safe": 1,
+        "languages": [
+            "en"
+        ],
+        "status": [
+            "beta"
+        ],
+        "last_update": "2026-11-27",
+        "compatibilities": {
+            "requires": [
+                372
+            ]
+        },
+        "tp2": "adventurehub"
+    },
+    {
+        "id": 2277,
+        "name": "Gorion portrait",
+        "description": "",
+        "urls": [
+            "https://github.com/Zut9/portrait-mod"
+        ],
+        "categories": [
+            "Portrait et son"
+        ],
+        "games": [
+            "BGEE",
+            "EET"
+        ],
+        "authors": [
+            "Zutroy"
+        ],
+        "team": [],
+        "notes": [],
+        "translation_state": "n/a",
+        "safe": 0,
+        "languages": [],
+        "status": [
+            "hidden",
+            "obsolete"
+        ],
+        "last_update": "2025-09-14",
+        "compatibilities": {},
+        "tp2": "MyGorionPortrait"
+    },
+    {
+        "id": 2278,
+        "name": "itemdesc",
+        "description": "",
+        "urls": [
+            "https://github.com/Gibberlings3/itemdesc"
+        ],
+        "categories": [
+            "Objet"
+        ],
+        "games": [
+            "BGEE",
+            "BG2EE",
+            "SoD",
+            "EET"
+        ],
+        "authors": [
+            "DavidW"
+        ],
+        "team": [],
+        "notes": [],
+        "translation_state": "n/a",
+        "safe": 0,
+        "languages": [
+            "en"
+        ],
+        "status": [
+            "hidden",
+            "beta"
+        ],
+        "last_update": "2021-09-26",
+        "compatibilities": {},
+        "tp2": "itemdesc"
+    },
+    {
+        "id": 2279,
+        "name": "SubtleD_hotfixes",
+        "description": "",
+        "urls": [
+            "https://github.com/subtledoctor/SubtleD_hotfixes"
+        ],
+        "categories": [
+            "Patch non officiel"
+        ],
+        "games": [
+            "BGEE",
+            "BG2EE",
+            "SoD",
+            "EET"
+        ],
+        "authors": [
+            "Subtledoctor"
+        ],
+        "team": [],
+        "notes": [],
+        "translation_state": "n/a",
+        "safe": 0,
+        "languages": [],
+        "status": [
+            "obsolete",
+            "hidden"
+        ],
+        "last_update": "2026-11-27",
+        "compatibilities": {},
+        "tp2": "d5_caelar_key_fix"
+    },
+    {
+        "id": 2280,
+        "name": "Attempt to fix IWDification random ranged weapons",
+        "description": "",
+        "urls": [
+            "https://www.gibberlings3.net/forums/topic/37189-scs-vs-iwdification-random-ranged-weapons-fixed-in-v35/",
+            "https://github.com/GraionDilach/zg1iwdrangedfix"
+        ],
+        "categories": [
+            "Patch non officiel"
+        ],
+        "games": [],
+        "authors": [
+            "Graion Dilach"
+        ],
+        "team": [],
+        "notes": [],
+        "translation_state": "n/a",
+        "safe": 0,
+        "languages": [],
+        "status": [
+            "obsolete",
+            "archived",
+            "hidden"
+        ],
+        "last_update": "2023-01-23",
+        "compatibilities": {
+            "requires": [
+                521,
+                1011
+            ]
+        },
+        "tp2": "zg1iwdrangedfix"
+    },
+    {
+        "id": 2281,
+        "name": "Deutsche Übersetzung für Siege of Dragonspear",
+        "description": "",
+        "urls": [
+            "https://baldurs-gate.de/index.php?threads/44932/",
+            "https://github.com/vnebelung/bgsodde"
+        ],
+        "categories": [
+            "Patch non officiel"
+        ],
+        "games": [
+            "SoD"
+        ],
+        "authors": [
+            "Shai Hulud"
+        ],
+        "team": [],
+        "notes": [],
+        "translation_state": "auto",
+        "safe": 0,
+        "languages": [
+            "de"
+        ],
+        "status": [
+            "embed",
+            "archived",
+            "hidden"
+        ],
+        "embedded_in": 2255,
+        "last_update": "2022-06-26",
+        "compatibilities": {},
+        "tp2": "bgsodde"
+    },
+    {
+        "id": 2282,
+        "name": "Detective Guild Tasks",
+        "description": "Une extension narrative et de nouvelles quêtes pour le mod [[1584]], proposant de nouvelles rencontres, de nouveaux personnages et un rééquilibrage des statistiques de Kagain (issu de [[1383]]).",
+        "urls": [
+            "https://arcanecoast.ru/forum/viewtopic.php?t=2053",
+            "https://forums.beamdog.com/discussion/88112",
+            "https://github.com/abalabokhin/Detective_Guild_Tasks"
+        ],
+        "categories": [
+            "Quête"
+        ],
+        "games": [
+            "BG2",
+            "BGT",
+            "BG2EE",
+            "EET"
+        ],
+        "authors": [
+            "Scheele",
+            "paladin84"
+        ],
+        "team": [],
+        "notes": [],
+        "translation_state": "auto",
+        "safe": 2,
+        "languages": [
+            "en",
+            "ru"
+        ],
+        "status": [
+            "stable"
+        ],
+        "last_update": "2026-11-30",
+        "compatibilities": {
+            "requires": [
+                1584
+            ]
+        },
+        "tp2": "Detective_Guild_Tasks"
     }
 ]

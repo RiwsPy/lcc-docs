@@ -22272,12 +22272,14 @@
             "source": "Le mod ajoute un nouveau bâtiment : la guilde des détectives dans les Bas-Quartier, qui peut devenir un bastion supplémentaire pour un joueur de n'importe quelle classe - s'il parvient à sauver la guilde de la faillite en deux semaines de jeu. Créée par le sorcier excentrique Adelard le Vagabond. La quête commencera après avoir rencontré un nouveau personnage inhabituel dans le bâtiment du Conseil des Six, dans le quartier du gouvernement."
         },
         "notes": [
-            "This mod is compatible with the original versions provided you install [[548]]."
+            "This mod is compatible with the original versions provided you install [[548]].",
+            "An add-on is offered by [[2282]]."
         ],
         "notes_meta": {
             "status": "needs_review",
             "source": [
-                "Ce mod est compatible avec les version originelles sous condition d'installer [[548]]."
+                "Ce mod est compatible avec les version originelles sous condition d'installer [[548]].",
+                "Une extension est proposée par [[2282]]."
             ]
         }
     },
@@ -31500,6 +31502,149 @@
         "description_meta": {
             "status": "needs_review",
             "source": "Cet outil permet de recenser les créatures disposant de dialogues dans un mod ou dans l'ensemble du jeu, et d'identifier celles dont le portrait est absent ou partagé avec d'autres créatures. Il permet de sélectionner ou de générer des portraits adaptés à leur apparence, puis de créer un mod installable."
+        },
+        "notes": [],
+        "notes_meta": {
+            "status": "done",
+            "source": []
+        }
+    },
+    {
+        "id": 2272,
+        "description": "Restores Imoen's original pause and glance toward the cage during the opening cutscene of Baldur's Gate II: Enhanced Edition.",
+        "description_meta": {
+            "status": "done",
+            "source": "Rétablit la pause initiale d'Imoen et son regard vers la cage lors de la cinématique d'ouverture de Baldur's Gate II : Enhanced Edition."
+        },
+        "notes": [],
+        "notes_meta": {
+            "status": "done",
+            "source": []
+        }
+    },
+    {
+        "id": 2273,
+        "description": "Walk from one street area to another and sometimes you get jumped on the way, like in Baldur's Gate II. You end up in a Hive back alley and have to fight your way out. Once they're all dead, walk off the edge of the map and you're back where you were.",
+        "description_meta": {
+            "status": "done",
+            "source": "En vous déplaçant d'un quartier à l'autre, il arrive parfois que vous vous fassiez attaquer en chemin, comme dans Baldur's Gate II. Vous vous retrouvez alors dans une ruelle de Hive et devez vous battre pour vous en sortir. Une fois tous les ennemis éliminés, marchez jusqu'au bord de la carte et vous reviendrez à votre point de départ."
+        },
+        "notes": [],
+        "notes_meta": {
+            "status": "done",
+            "source": []
+        }
+    },
+    {
+        "id": 2274,
+        "description": "This mod, builds on [[1867]], quadruple the maps resolution, the water effects, the environmental animations, the creature sprites, and the spell effects.",
+        "description_meta": {
+            "status": "needs_review",
+            "source": "Ce mod, basé sur [[1867]], multiplie la résolution des cartes par 4, les mouvements de l'eau, les animations de l'environnement, les sprites des créatures ainsi que les effets des sorts."
+        },
+        "notes": [],
+        "notes_meta": {
+            "status": "done",
+            "source": []
+        }
+    },
+    {
+        "id": 2275,
+        "description": "",
+        "description_meta": {
+            "status": "done",
+            "source": ""
+        },
+        "notes": [],
+        "notes_meta": {
+            "status": "done",
+            "source": []
+        }
+    },
+    {
+        "id": 2276,
+        "description": "A WeiDU mod for Baldur's Gate II: Enhanced Edition with EET. You come in out of the rain to an inn where quest givers offer standalone adventures based on your level. Finish one, come back, and new offers open up. The long-term aim is a toolbox that other adventures, including mod-added ones, can plug into.",
+        "description_meta": {
+            "status": "needs_review",
+            "source": "Un mod WeiDU pour Baldur's Gate II : Enhanced Edition avec EET. Vous vous réfugiez de la pluie dans une auberge où des donneurs de quêtes vous proposent des aventures indépendantes adaptées à votre niveau. Terminez-en une, revenez, et de nouvelles offres s'offrent à vous. L'objectif à long terme est de créer une boîte à outils à laquelle d'autres aventures, y compris celles ajoutées par des mods, pourront se connecter."
+        },
+        "notes": [],
+        "notes_meta": {
+            "status": "done",
+            "source": []
+        }
+    },
+    {
+        "id": 2277,
+        "description": "",
+        "description_meta": {
+            "status": "done",
+            "source": ""
+        },
+        "notes": [],
+        "notes_meta": {
+            "status": "done",
+            "source": []
+        }
+    },
+    {
+        "id": 2278,
+        "description": "",
+        "description_meta": {
+            "status": "done",
+            "source": ""
+        },
+        "notes": [],
+        "notes_meta": {
+            "status": "done",
+            "source": []
+        }
+    },
+    {
+        "id": 2279,
+        "description": "",
+        "description_meta": {
+            "status": "done",
+            "source": ""
+        },
+        "notes": [],
+        "notes_meta": {
+            "status": "done",
+            "source": []
+        }
+    },
+    {
+        "id": 2280,
+        "description": "",
+        "description_meta": {
+            "status": "done",
+            "source": ""
+        },
+        "notes": [],
+        "notes_meta": {
+            "status": "done",
+            "source": []
+        }
+    },
+    {
+        "id": 2281,
+        "description": "",
+        "description_meta": {
+            "status": "done",
+            "source": ""
+        },
+        "notes": [],
+        "notes_meta": {
+            "status": "done",
+            "source": []
+        }
+    },
+    {
+        "id": 2282,
+        "description": "A compact story and gameplay add-on for the [[1584]] mod, introducing new encounters, characters, and a stat rebalance for Kagain (from [[1383]]).",
+        "description_meta": {
+            "status": "needs_review",
+            "source": "Une extension narrative et de nouvelles quêtes pour le mod [[1584]], proposant de nouvelles rencontres, de nouveaux personnages et un rééquilibrage des statistiques de Kagain (issu de [[1383]])."
         },
         "notes": [],
         "notes_meta": {
