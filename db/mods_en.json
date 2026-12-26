@@ -16604,18 +16604,20 @@
     },
     {
         "id": 1179,
-        "description": "Something evil has emerged from the Astral Plane, and ancient dark powers are gathering to rise again. Even the evil deities are trembling... This mod features 38 new areas, numerous new monsters and new animations. The Vecna campaign follows the events of the Die Vecne Die! mod. As its writing left something to be desired, a [text patch](https://github.com/Spellhold-Studios/Miscellaneous/raw/refs/heads/main/mods/Vecna-v23-Text-Overhaul-v1.1.7z) has been released. Extract it into the Language directory of the mod and overwrite the existing files BEFORE installing the mod.",
+        "description": "Something evil is being born in the Astral Plane, Dark powers gather to revive an evil the Gods themselves fear, do you have the will and power to become involved and not end up dust?|This mod features 38 new areas, numerous new monsters and new animations. The Vecna campaign follows the events of the [Die Vecna Die!](https://dungeonsdragons.fandom.com/wiki/Die_Vecna_Die!) adventure module.",
         "description_meta": {
             "status": "needs_review",
-            "source": "Quelque chose de maléfique a émergé du Plan astral, d'anciennes puissances sombres se regroupent pour revire. El même les divinités maléfiques tremblent... Aurez vous la volonté et la puissance de vous impliquer sans finir en poussière ?|Ce mod propose 38 nouvelles zones, de nombreux nouveaux monstres et de nouvelles animations. La campagne de Vecna suit les événements du module Die Vecne Die!.|Comme son écriture laissait à désirer, un [correctif des textes](https://github.com/Spellhold-Studios/Miscellaneous/raw/refs/heads/main/mods/Vecna-v23-Text-Overhaul-v1.1.7z) a été publié. Extrayez-le dans le répertoire Language du mod et écrasez les fichiers existants AVANT d'installer le mod."
+            "source": "Quelque chose de maléfique a émergé du Plan astral, d'anciennes puissances sombres se regroupent pour revire. El même les divinités maléfiques tremblent... Aurez vous la volonté et la puissance de vous impliquer sans finir en poussière ?|Ce mod propose 38 nouvelles zones, de nombreux nouveaux monstres et de nouvelles animations. La campagne de Vecna suit les événements du module d'aventure [Die Vecna Die!](https://dungeonsdragons.fandom.com/wiki/Die_Vecna_Die!)."
         },
         "notes": [
-            "Choose the github link for the EE version and the shs link for the original versions."
+            "As its writing left something to be desired, a [text patch](https://github.com/Spellhold-Studios/Miscellaneous/raw/refs/heads/main/mods/Vecna-v23-Text-Overhaul-v1.1.7z) has been released by klatu. Extract it into the Language directory of the mod and overwrite the existing files BEFORE installing the mod.",
+            "An unofficial, outdated version (V16) that is compatible with BG2EE/EET is available via [this link](https://github.com/The-Draiken/Vecna-Fix)."
         ],
         "notes_meta": {
             "status": "needs_review",
             "source": [
-                "Choisissez le lien github pour la version EE et le lien shs pour les versions originelles."
+                "Comme son écriture laissait à désirer, un [correctif des textes](https://github.com/Spellhold-Studios/Miscellaneous/raw/refs/heads/main/mods/Vecna-v23-Text-Overhaul-v1.1.7z) a été publié par klatu. Extrayez-le dans le répertoire Language du mod et écrasez les fichiers existants AVANT d'installer le mod.",
+                "Une version non officielle et en retard (V16) mais compatible BG2EE/EET sur disponible via [ce lien](https://github.com/The-Draiken/Vecna-Fix)."
             ]
         }
     },

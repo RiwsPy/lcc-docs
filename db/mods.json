@@ -42097,26 +42097,26 @@
     },
     {
         "id": 1179,
-        "name": "Vecna Artifacts",
-        "description": "Quelque chose de maléfique a émergé du Plan astral, d'anciennes puissances sombres se regroupent pour revire. El même les divinités maléfiques tremblent... Aurez vous la volonté et la puissance de vous impliquer sans finir en poussière ?|Ce mod propose 38 nouvelles zones, de nombreux nouveaux monstres et de nouvelles animations. La campagne de Vecna suit les événements du module Die Vecne Die!.|Comme son écriture laissait à désirer, un [correctif des textes](https://github.com/Spellhold-Studios/Miscellaneous/raw/refs/heads/main/mods/Vecna-v23-Text-Overhaul-v1.1.7z) a été publié. Extrayez-le dans le répertoire Language du mod et écrasez les fichiers existants AVANT d'installer le mod.",
+        "name": "The Vecna Campaign",
+        "description": "Quelque chose de maléfique a émergé du Plan astral, d'anciennes puissances sombres se regroupent pour revire. El même les divinités maléfiques tremblent... Aurez vous la volonté et la puissance de vous impliquer sans finir en poussière ?|Ce mod propose 38 nouvelles zones, de nombreux nouveaux monstres et de nouvelles animations. La campagne de Vecna suit les événements du module d'aventure [Die Vecna Die!](https://dungeonsdragons.fandom.com/wiki/Die_Vecna_Die!).",
         "urls": [
             "https://www.shsforums.net/topic/43975-vecna/",
-            "https://github.com/vecna808/vecna"
+            "https://github.com/Spellhold-Studios/Miscellaneous/releases/download/large/VecnaV23.rar"
         ],
         "categories": [
             "Quête"
         ],
         "games": [
             "BG2",
-            "BGT",
-            "BG2EE"
+            "BGT"
         ],
         "authors": [
-            "vecna808"
+            "jube"
         ],
         "team": [],
         "notes": [
-            "Choisissez le lien github pour la version EE et le lien shs pour les versions originelles."
+            "Comme son écriture laissait à désirer, un [correctif des textes](https://github.com/Spellhold-Studios/Miscellaneous/raw/refs/heads/main/mods/Vecna-v23-Text-Overhaul-v1.1.7z) a été publié par klatu. Extrayez-le dans le répertoire Language du mod et écrasez les fichiers existants AVANT d'installer le mod.",
+            "Une version non officielle et en retard (V16) mais compatible BG2EE/EET sur disponible via [ce lien](https://github.com/The-Draiken/Vecna-Fix)."
         ],
         "translation_state": "auto",
         "safe": 1,
@@ -42126,7 +42126,7 @@
         "status": [
             "stable"
         ],
-        "last_update": "2017-04-25",
+        "last_update": "2011-08-14",
         "compatibilities": {},
         "tp2": "vecna"
     },
@@ -42139,7 +42139,7 @@
         ],
         "categories": [
             "Objet",
-            "Gameplay"
+            "PNJ (autre)"
         ],
         "games": [
             "Tutu",
