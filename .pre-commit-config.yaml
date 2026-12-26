@@ -1,0 +1,22 @@
+repos:
+  - repo: https://github.com/charliermarsh/ruff-pre-commit
+    rev: v0.17.8
+    hooks:
+      - id: ruff
+        args: [--select, I, --fix]
+      - id: ruff-format
+  - repo: local
+    hooks:
+      - id: pytest
+        name: pytest (pre-push)
+        entry: uv run pytest tests/ -v
+        language: system
+        types: [python]
+        pass_filenames: false
+        stages: [pre-push]
+      - id: check_mods
+        name: check mods (pre-push)
+        entry: uv run main.py scripts/check_mods_json.py
+        language: system
+        pass_filenames: false
+        stages: [pre-push]
