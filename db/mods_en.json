@@ -5484,9 +5484,9 @@
     },
     {
         "id": 389,
-        "description": "This mod removes experience limits and makes HLA available to triclassed players.",
+        "description": "This mod removes experience cap and allows multi-class F/M/T and F/M/C characters",
         "description_meta": {
-            "status": "needs_review",
+            "status": "done",
             "source": "Ce mod retire les limites d'expérience et rend les HLA disponibles pour les triclassés."
         },
         "notes": [],
@@ -5510,10 +5510,10 @@
     },
     {
         "id": 391,
-        "description": "This mod adds around 10 new random encounters to BG1, as well as new magic and other items. Its aim is to make certain areas of the game empty of opposition \"more interesting\".",
+        "description": "This mod adds a few additional encounters to BG1, with some additional items. Its aim is to make certain areas of the game empty of opposition \"more interesting\".",
         "description_meta": {
             "status": "needs_review",
-            "source": "Ce mod ajoute environ 10 nouvelles rencontres aléatoires dans BG1, ainsi que de nouveaux objets magiques et autres. Son objectif est de rendre \"plus intéressantes\" certaines zones du jeu vides de toute opposition."
+            "source": "Ce mod ajoute quelques nouvelles rencontres dans BG1, ainsi que de nouveaux objets magiques et autres. Son objectif est de rendre \"plus intéressantes\" certaines zones du jeu vides de toute opposition."
         },
         "notes": [],
         "notes_meta": {
@@ -5526,7 +5526,7 @@
         "description": "This mod adds six new divine kits to the game: Priest of Baervan, Priest of Baravar, Priest of Clangeddin, Priest of Aerdrie, Priest of Arvoreen and Priest of Gruumsh.",
         "description_meta": {
             "status": "needs_review",
-            "source": "Ce mod ajoute six nouveaux profils divins dans le jeu : Priest of Baervan, Priest of Baravar, Priest of Clangeddin, Priest of Aerdrie, Priest of Arvoreen et Priest of Gruumsh."
+            "source": "Ce mod ajoute six nouveaux kits divins dans le jeu : Prêtre de Baervan, Prêtre de Baravar, Prêtre de Clangeddin, Prêtre d'Aerdrie, Prêtre d'Arvoreen et Prêtre de Gruumsh."
         },
         "notes": [],
         "notes_meta": {
@@ -20615,10 +20615,10 @@
     },
     {
         "id": 1467,
-        "description": "Morg is an evil dwarf (Duergar) fighter/necromancer. Because of his race, he can cast invisibility as an innate ability. He has no banters yet.|STR 15, DEX 18, CON 18, INT 15, WIS 16, CHA 7.|The mod also adds a small extra dungeon, see README for more information.",
+        "description": "Morg is a Lawful Evil Dwarven (Duergar) Fighter/Necromancer. Because of his Duergar race, he can cast invisibility as an innate ability. He does not have any banters yet.|The mod includes a small playable dungeon with some interesting enemies and loot.|STR 15, DEX 18, CON 18, INT 15, WIS 16, CHA 7.",
         "description_meta": {
-            "status": "needs_review",
-            "source": "Morg est un guerrier/nécromancien nain (Duergar) maléfique. En raison de sa race, il peut lancer l'invisibilité comme une capacité innée. Il n'a pas encore de banters.|FOR 15, DEX 18, CON 18, INT 15, SAG 16, CHA 7.|Le mod ajoute également un petit donjon supplémentaire, voir le README pour plus d'informations."
+            "status": "done",
+            "source": "Morg est un guerrier/nécromancien nain (Duergar) maléfique. En raison de sa race, il peut lancer l'invisibilité comme une capacité innée. Il n'a pas encore de banters.|Le mod ajoute également un petit donjon supplémentaire, avec quelques ennemis et récompenses intéressantes.|FOR 15, DEX 18, CON 18, INT 15, SAG 16, CHA 7."
         },
         "notes": [],
         "notes_meta": {
@@ -30267,10 +30267,10 @@
     },
     {
         "id": 2179,
-        "description": "Combines the Baldurdash patches for BG1 and Easy Tutu in the WeiDU format, improves some of them and adds others.",
+        "description": "Combines the [[2017]] patches for BG1 and [[353]] in the WeiDU format, improves some of them and adds others.",
         "description_meta": {
             "status": "needs_review",
-            "source": "Réunit au format WeiDU les correctifs Baldurdash pour BG1 et Easy Tutu, en améliore certains et en ajoute d'autres."
+            "source": "Réunit au format WeiDU les correctifs [[2017]] pour BG1 et [[353]], en améliore certains et en ajoute d'autres."
         },
         "notes": [],
         "notes_meta": {
@@ -31647,6 +31647,58 @@
         "description_meta": {
             "status": "needs_review",
             "source": "Une extension narrative et de nouvelles quêtes pour le mod [[1584]], proposant de nouvelles rencontres, de nouveaux personnages et un rééquilibrage des statistiques de Kagain (issu de [[1383]])."
+        },
+        "notes": [],
+        "notes_meta": {
+            "status": "done",
+            "source": []
+        }
+    },
+    {
+        "id": 2283,
+        "description": "This mod aims to enhance the acoustic environment of the areas in BG1EE and BG2EE. Voices, footsteps and combat sounds get a reverb that matches the size of the place.",
+        "description_meta": {
+            "status": "done",
+            "source": "Ce mod vise à améliorer l'environnement sonore des zones de BG1EE et BG2EE. Les voix, les bruits de pas et les sons de combat bénéficient désormais d'une réverbération adaptée à la taille du lieu."
+        },
+        "notes": [],
+        "notes_meta": {
+            "status": "done",
+            "source": []
+        }
+    },
+    {
+        "id": 2284,
+        "description": "Meet Riniya, a gentle elven sorceress who longs for warmth, sunlight, and a life far removed from adventure. So what brought her to Icewind Dale? Discover her story through a branching friendship, personal encounters, and player-initiated conversations. Features a custom sorcerer kit, unique items, and partial voice acting.",
+        "description_meta": {
+            "status": "done",
+            "source": "Voici Riniya, une douce sorcière elfe qui aspire à la chaleur, à la lumière du soleil et à une vie loin des aventures. Mais qu'est-ce qui l'a amenée à Icewind Dale ? Découvrez son histoire à travers une amitié aux multiples rebondissements, des rencontres personnelles et des conversations initiées par le joueur. Le jeu propose un kit de sorcière personnalisé, des objets uniques et un doublage partiel."
+        },
+        "notes": [],
+        "notes_meta": {
+            "status": "done",
+            "source": []
+        }
+    },
+    {
+        "id": 2285,
+        "description": "",
+        "description_meta": {
+            "status": "done",
+            "source": ""
+        },
+        "notes": [],
+        "notes_meta": {
+            "status": "done",
+            "source": []
+        }
+    },
+    {
+        "id": 2286,
+        "description": "A mod that adds features related to metamagic; it is inspired by mod [[768]] but does not require [[348]].",
+        "description_meta": {
+            "status": "needs_review",
+            "source": "Un mod qui ajoute des fonctionnalités liées à la métamagie, il s'inspire du mod [[768]] mais en se passant de [[348]]."
         },
         "notes": [],
         "notes_meta": {

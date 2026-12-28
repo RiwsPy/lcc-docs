@@ -13892,6 +13892,7 @@
         ],
         "games": [
             "Tutu",
+            "BG2",
             "BGT"
         ],
         "authors": [
@@ -13985,7 +13986,7 @@
     {
         "id": 391,
         "name": "Extra Enhanced Expanded Encounters!",
-        "description": "Ce mod ajoute environ 10 nouvelles rencontres aléatoires dans BG1, ainsi que de nouveaux objets magiques et autres. Son objectif est de rendre \"plus intéressantes\" certaines zones du jeu vides de toute opposition.",
+        "description": "Ce mod ajoute quelques nouvelles rencontres dans BG1, ainsi que de nouveaux objets magiques et autres. Son objectif est de rendre \"plus intéressantes\" certaines zones du jeu vides de toute opposition.",
         "urls": [
             "https://forums.beamdog.com/discussion/73749",
             "https://github.com/GraionDilach/ExtraExpandedEnhancedEncounters"
@@ -13998,8 +13999,8 @@
             "EET"
         ],
         "authors": [
-            "Graion Dilach",
-            "Within Amnesia"
+            "Within Amnesia",
+            "Graion Dilach"
         ],
         "team": [],
         "notes": [],
@@ -14023,7 +14024,7 @@
     {
         "id": 392,
         "name": "FG Cleric Kits",
-        "description": "Ce mod ajoute six nouveaux profils divins dans le jeu : Priest of Baervan, Priest of Baravar, Priest of Clangeddin, Priest of Aerdrie, Priest of Arvoreen et Priest of Gruumsh.",
+        "description": "Ce mod ajoute six nouveaux kits divins dans le jeu : Prêtre de Baervan, Prêtre de Baravar, Prêtre de Clangeddin, Prêtre d'Aerdrie, Prêtre d'Arvoreen et Prêtre de Gruumsh.",
         "urls": [
             "https://forums.beamdog.com/discussion/46717"
         ],
@@ -52234,13 +52235,14 @@
     {
         "id": 1467,
         "name": "Morgul NPC",
-        "description": "Morg est un guerrier/nécromancien nain (Duergar) maléfique. En raison de sa race, il peut lancer l'invisibilité comme une capacité innée. Il n'a pas encore de banters.|FOR 15, DEX 18, CON 18, INT 15, SAG 16, CHA 7.|Le mod ajoute également un petit donjon supplémentaire, voir le README pour plus d'informations.",
+        "description": "Morg est un guerrier/nécromancien nain (Duergar) maléfique. En raison de sa race, il peut lancer l'invisibilité comme une capacité innée. Il n'a pas encore de banters.|Le mod ajoute également un petit donjon supplémentaire, avec quelques ennemis et récompenses intéressantes.|FOR 15, DEX 18, CON 18, INT 15, SAG 16, CHA 7.",
         "urls": [
             "https://forums.beamdog.com/discussion/88693",
             "https://github.com/toopok4k3/Morg_BG1"
         ],
         "categories": [
-            "PNJ One Day"
+            "PNJ One Day",
+            "Quête"
         ],
         "games": [
             "BGEE"
@@ -75843,7 +75845,7 @@
             "https://america.iegmc.com/mods_by_ab/abm4dagg/ABM4DAGG.zip"
         ],
         "categories": [
-            "Gameplay"
+            "Objet"
         ],
         "games": [
             "BG",
@@ -75946,7 +75948,7 @@
     {
         "id": 2179,
         "name": "FixPack 1 for Baldur's Gate 1 & Easy TUTU",
-        "description": "Réunit au format WeiDU les correctifs Baldurdash pour BG1 et Easy Tutu, en améliore certains et en ajoute d'autres.",
+        "description": "Réunit au format WeiDU les correctifs [[2017]] pour BG1 et [[353]], en améliore certains et en ajoute d'autres.",
         "urls": [
             "https://america.iegmc.com/mods_by_ab/abfixpack1/ABFixPack1.zip"
         ],
@@ -79451,5 +79453,138 @@
             ]
         },
         "tp2": "Detective_Guild_Tasks"
+    },
+    {
+        "id": 2283,
+        "name": "BGHall",
+        "description": "Ce mod vise à améliorer l'environnement sonore des zones de BG1EE et BG2EE. Les voix, les bruits de pas et les sons de combat bénéficient désormais d'une réverbération adaptée à la taille du lieu.",
+        "urls": [
+            "https://www.gibberlings3.net/forums/topic/41795-a-mod-to-bring-environmental-reverb-eax-back-to-the-enhanced-editions/",
+            "https://github.com/AciferBG/BGHall"
+        ],
+        "categories": [
+            "Cosmétique"
+        ],
+        "games": [
+            "BGEE",
+            "SoD",
+            "BG2EE",
+            "EET"
+        ],
+        "authors": [
+            "Acifer"
+        ],
+        "team": [],
+        "notes": [],
+        "translation_state": "n/a",
+        "safe": 1,
+        "languages": [],
+        "status": [
+            "beta"
+        ],
+        "last_update": "2026-12-27",
+        "compatibilities": {
+            "requires": [
+                "Windows",
+                "EE version >= 2.6"
+            ]
+        },
+        "tp2": "BGHall"
+    },
+    {
+        "id": 2284,
+        "name": "Riniya – A Troubled Soul",
+        "description": "Voici Riniya, une douce sorcière elfe qui aspire à la chaleur, à la lumière du soleil et à une vie loin des aventures. Mais qu'est-ce qui l'a amenée à Icewind Dale ? Découvrez son histoire à travers une amitié aux multiples rebondissements, des rencontres personnelles et des conversations initiées par le joueur. Le jeu propose un kit de sorcière personnalisé, des objets uniques et un doublage partiel.",
+        "urls": [
+            "https://forums.beamdog.com/discussion/90948",
+            "https://www.nexusmods.com/icewinddaleenhancededition/mods/14",
+            "https://github.com/jessicq/IcewindDaleMods/tree/main/Riniya"
+        ],
+        "categories": [
+            "PNJ recrutable"
+        ],
+        "games": [
+            "IWDEE"
+        ],
+        "authors": [
+            "jmaeq"
+        ],
+        "team": [],
+        "notes": [],
+        "translation_state": "auto",
+        "safe": 2,
+        "languages": [
+            "en"
+        ],
+        "status": [
+            "stable"
+        ],
+        "last_update": "2026-12-27",
+        "compatibilities": {},
+        "tp2": "Riniya"
+    },
+    {
+        "id": 2285,
+        "name": "Kesslan",
+        "description": "",
+        "urls": [
+            "https://github.com/jessicq/IcewindDaleMods/tree/main/Kesslan"
+        ],
+        "categories": [
+            "PNJ recrutable"
+        ],
+        "games": [
+            "IWDEE"
+        ],
+        "authors": [
+            "jmaeq"
+        ],
+        "team": [],
+        "notes": [],
+        "translation_state": "auto",
+        "safe": 1,
+        "languages": [
+            "en"
+        ],
+        "status": [
+            "unreleased"
+        ],
+        "last_update": "2026-12-27",
+        "compatibilities": {},
+        "tp2": "Kesslan"
+    },
+    {
+        "id": 2286,
+        "name": "Feats and Metamagic",
+        "description": "Un mod qui ajoute des fonctionnalités liées à la métamagie, il s'inspire du mod [[768]] mais en se passant de [[348]].",
+        "urls": [
+            "https://www.gibberlings3.net/forums/topic/41719-feats-and-metamagic/",
+            "https://github.com/The-Draiken/Feats-and-Metamagic"
+        ],
+        "categories": [
+            "Sort"
+        ],
+        "games": [
+            "BGEE",
+            "BG2EE",
+            "EET",
+            "IWDEE"
+        ],
+        "authors": [
+            "DraikenWeAre"
+        ],
+        "team": [],
+        "notes": [],
+        "translation_state": "auto",
+        "safe": 1,
+        "languages": [
+            "en"
+        ],
+        "status": [
+            "beta"
+        ],
+        "last_update": "2026-11-14",
+        "compatibilities": {},
+        "tp2": "Feats"
     }
 ]
