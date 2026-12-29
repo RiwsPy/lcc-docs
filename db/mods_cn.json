@@ -65,9 +65,9 @@
     },
     {
         "id": 5,
-        "description": "此模组的目的是用D&D 5e的规则（“半即时”施法）来替换IE引擎游戏的施法机制。",
+        "description": "这个模组让游戏中采用第二版“瓦尼安式”（Vancien）记忆施法机制的法术施放者，能够使用类似第五版的施法系统，作者称之为“半自发”施法（区别于术士所用的“完全自发”系统）。这样，施法者既能享有经典施法者能够学习大量法术的灵活性，也能享有术士自发施放法术的灵活性。",
         "description_meta": {
-            "status": "needs_review",
+            "status": "done",
             "source": "Ce mod permet aux lanceurs de sorts 'vanciens' de la 2e édition présents dans le jeu d'utiliser un système de lancement de sorts de type 5e édition, que l'auteur appelle le lancement « semi-spontané » (par opposition au système « entièrement spontané » utilisé par les sorciers). Ainsi, les lanceurs de sorts bénéficieront à la fois de la flexibilité des lanceurs de sorts classiques, qui leur permet d'apprendre de nombreux sorts, et de celle des sorciers, qui leur permet de lancer des sorts de manière spontanée."
         },
         "notes": [],
@@ -91,9 +91,9 @@
     },
     {
         "id": 7,
-        "description": "这个小模组有两个组件：|- 第一个组件移除了某些地图的“主要区域”状态，从而消除了需要集结队伍才能前往其他地方的必要性。请注意，这也会在切换区域时禁用自动存档。这包括塔佐克的帐篷（在强盗营地）（内部的战斗可以继续到外部，如果内部区域仍然活跃——内部始终有一名队员，敌人会追击角色）。盗贼迷宫变成了楼上盗贼公会的延伸，你可以把困难的怪物引到盗贼之剑那里。你也可以让队伍成员分别进出友善之臂旅店（塔内什可以在那里追击你）。地下城的巴尔神殿也是如此（你可以把沙洛佛克和他的党羽引到外面）。|- 第二个组件修改了所有可探测的地面陷阱，使其对敌人和NPC的经过也会做出反应，而不仅仅是对队伍：你可以自由地策划伏击。",
+        "description": "这个模组有两个组件：|- 第一个取消某些地图的“主区域”状态，从而不再要求队伍全员到齐才能前往别处。请注意，这也会禁用切换区域时的自动存档。它涉及强盗营地中塔兹克（Tazok）的帐篷。帐篷内发生的战斗可以转移到外面，而且只要内部区域仍然处于活动状态（即仍有队伍成员在里面），敌人就可以追击队伍。盗贼迷宫成为上层盗贼公会的延伸，你可以把难缠的怪物引进去，让它们撞上盗贼们的刀剑。你也可以让队伍成员分别进出友善之臂旅店（塔尼什/Tarnesh 可能追着你进去）。地下城中的巴尔神殿同理（你可以把沙洛佛克及其爪牙引到外面）。|- 第二个修改所有可探测的地面陷阱，使其不仅对队伍，也对经过的敌人和NPC作出反应：你可以自由策划伏击。",
         "description_meta": {
-            "status": "needs_review",
+            "status": "done",
             "source": "Ce mod dispose de deux composants :|- Le premier enlève le statut de \"zone principale\" à certaines cartes, supprimant ainsi l'obligation de réunir le groupe pour aller ailleurs. Notez que cela désactive aussi l'enregistrement automatique lors du changement de zone. Cela concerne la tente de Tazok dans le camp de bandits. Le combat qui se déroule à l'intérieur peut être déplacé à l'extérieur et les ennemis peuvent poursuivre le groupe si la zone intérieure est toujours active (s'il y a toujours un membre du groupe à l'intérieur). Le labyrinthe des voleurs devient une extension de la guilde des voleurs à l'étage, et vous pouvez y conduire des monstres difficiles pour qu'ils se heurtent aux épées des voleurs. Vous pouvez aussi faire entrer et sortir séparément les membres de votre groupe de l'auberge du Bras amical (Tarnesh peut vous y poursuivre). Idem pour le Temple de Bhaal dans la Cité souterraine (vous pouvez attirer Sarevok et ses sbires à l'extérieur).|- le second modifie tous les pièges détectables au sol pour qu'ils réagissent aussi au passage des ennemis et des PNJ, pas seulement au groupe : libre à vous de planifier des embuscades."
         },
         "notes": [],
@@ -160,9 +160,9 @@
     },
     {
         "id": 12,
-        "description": "这是一个由8张（Christine Leonardi的）肖像组成的集合，已重新调整尺寸，可在任何无限引擎游戏（PsT和PsT:EE除外）中用于你的角色。",
+        "description": "这是一组8张肖像（ 来自[Christine Leonardi](https://www.artstation.com/shiroixue) ）。它们经过缩放和整理，以便与大多数使用无限引擎的游戏兼容。",
         "description_meta": {
-            "status": "needs_review",
+            "status": "done",
             "source": "Il s'agit d'une collection de 8 portraits (de [Christine Leonardi](https://www.artstation.com/shiroixue)). Ils ont été redimensionnés et regroupés afin de fonctionner avec la plupart des jeux utilisant l'Infinity Engine."
         },
         "notes": [],
@@ -186,9 +186,9 @@
     },
     {
         "id": 14,
-        "description": "此模组添加了一个专注于造成酸伤害的武器和法术的战士职业。它还为此宗派添加了相应的武器。",
+        "description": "这个模组添加了一个战士宗派，专精于造成强酸伤害的武器和法术。它还为该宗派添加了适配的武器。",
         "description_meta": {
-            "status": "needs_review",
+            "status": "done",
             "source": "Ce mod ajoute un profil de guerrier spécialisé dans les armes et les sorts infligeant des dégâts d'acide. Il rajoute également des armes adaptées à ce kit."
         },
         "notes": [],
@@ -203,9 +203,9 @@
         "team": [
             "Lzw104522773"
         ],
-        "description": "此迷你模组主要允许善良阵营的玩家完成大桥区的谋杀任务，而无需杀死艾达隆来获取它的血液。邪恶阵营的玩家也可以尝试他们的运气：他们将会有很小的机会欺骗这头银龙。有了血液，现在就有可能找出制革商的幕后黑手，并在神殿中净化盔甲。",
+        "description": "这个模组主要让善良阵营玩家能够在不杀死阿达隆（Adalon）取血的情况下，完成大桥区（district du Pont）的谋杀案任务。邪恶阵营玩家也可以碰碰运气：他们将有很小的机会欺骗这头银龙。拿到龙血后，就有可能揪出制皮匠背后的主使，并在神殿中清洁那件护甲。",
         "description_meta": {
-            "status": "needs_review",
+            "status": "done",
             "source": "Ce mod permet aux joueurs d'alignement bon principalement, de terminer la quête des meurtres du district du Pont sans avoir à tuer Adalon pour récupérer son sang. Les joueurs d'alignement mauvais peuvent également tenter leur chance : ils auront alors une petite chance de duper le dragon d'argent. Muni du sang, il sera désormais possible de débusquer les commanditaires du tanneur et de nettoyer l'armure dans un temple."
         },
         "notes": [],
@@ -255,9 +255,9 @@
     },
     {
         "id": 19,
-        "description": "这个迷你模组不过是个玩笑。它让你可以在游戏中遇见并交谈一支传奇乐队——披头士。你会在五酒壶旅店里找到他们。",
+        "description": "这个模组添加了一些有趣对话，主角是四位传奇音乐家，被称为“披头士”（les Beatles）。你可以在五酒壶旅店（auberge des Cinq Chopes）的剧场遇到他们。命运使这几位著名音乐家来到了费伦。这只是一次离奇的相遇和几段对话；没有新内容、新法术或新任务。",
         "description_meta": {
-            "status": "needs_review",
+            "status": "done",
             "source": "Ce mod ajoute quelques dialogues amusants mettant en scène quatre musiciens légendaires appelés `les Beatles`. Vous pouvez les rencontrer au théâtre de l'auberge des Cinq Chopes. Le destin a voulu que ces célèbres musiciens se retrouvent sur Féérune. Il s'agit simplement d'une rencontre insolite et de quelques dialogues ; il n'y a ni nouveau contenu, ni sorts, ni quêtes."
         },
         "notes": [],
@@ -386,9 +386,9 @@
         "team": [
             "barkingdog"
         ],
-        "description": "这个模组最初是为安装了[[1062]]模组的《博德之门2》而制作的，现已重写为可独立运行。它增加了新的内容：任务（其中一些非常短）、怪物、物品以及新的区域。",
+        "description": "这个模组最初是为《博德之门2》配合[[1062]]号模组创建的，后来经过重写以独立运行。它添加了新内容：一个中等规模的任务，包含新区域、新怪物和新物品。任务始于阿斯卡特拉（Athkatla），有人请你护送一位被法师追杀的富人。",
         "description_meta": {
-            "status": "needs_review",
+            "status": "done",
             "source": "Créé à l'origine pour Baldur's Gate 2 avec le mod [[1062]], ce mod a été réécrit pour fonctionner en stand-alone. Il ajoute du nouveau contenu : une quête de taille moyenne avec de nouvelles zones, des monstres et des objets. La quête commence à Athkatla, où l'on vous demande d'escorter un homme riche poursuivi par des mages."
         },
         "notes": [],
@@ -433,9 +433,9 @@
     },
     {
         "id": 30,
-        "description": "一个中立邪恶的女盗贼，有配音、一些轻松的闲聊和一张原创肖像。你可以在贫民区找到她。|力量10，敏捷15，体质9，智力14，智慧12，魅力16。",
+        "description": "一名中立邪恶的女盗贼，使用索尔莎娜（Sorschana）的语音，拥有若干同伴对话、一张原创肖像和一个小任务。你可以在贫民区（Bas Quartiers）找到她。|力量10，敏捷15，体质9，智力14，智慧12，魅力16。",
         "description_meta": {
-            "status": "needs_review",
+            "status": "done",
             "source": "Une voleuse neutre mauvaise avec la voix de Sorschana, quelques banters, un portrait original et une petite quête. Vous pouvez la trouver dans les Bas Quartiers.|FOR 10, DEX 15, CON 9, INT 14, SAG 12, CHA 16."
         },
         "notes": [
@@ -463,9 +463,9 @@
     },
     {
         "id": 32,
-        "description": "这个扩展模组为寇根添加了一段对话，让他可以在前往幽狱之前在酒馆里过一夜。",
+        "description": "这个模组在第3章结尾、玩家向艾朗·林维尔（Aran Linvail）同意前往禁魔监狱（SpellHold）时（就在展示艾瑞尼卡斯越狱的过场动画之前），增加了一段角色互动。寇根（Korgan）必须在队伍中。",
         "description_meta": {
-            "status": "needs_review",
+            "status": "done",
             "source": "Ce mod rajoute une interaction entre les personnages à la fin du chapitre 3, au moment où le joueur donne son accord à Aran Linvail pour partir à SpellHold (juste avant la cutscene montrant l'évasion d'Irenicus). Korgan doit faire partie du groupe."
         },
         "notes": [],
@@ -489,9 +489,9 @@
     },
     {
         "id": 34,
-        "description": "这位年轻、活泼、色彩斑斓的精灵德鲁伊在德鲁伊圣树丛向你求助，甚至提议加入你，以结束法多的统治。她与游戏中的许多NPC都有大量对话。|力量 14，敏捷 14，体质 7，智力 12，智慧 18，魅力 12。",
+        "description": "这位年轻活泼、色彩鲜明的精灵德鲁伊在德鲁圣林（Bosquet des Druides）向你求助，甚至提出加入你，以终结法多（Faldorn）的统治。她与游戏中的不同NPC有若干同伴对话，并且拥有完整的英语配音。|力量14，敏捷14，体质7，智力12，智慧18，魅力12。",
         "description_meta": {
-            "status": "needs_review",
+            "status": "done",
             "source": "Cette jeune elfe druide, enjouée et haute en couleurs vous demande de l'aide au Bosquet des Druides, et vous propose même de vous rejoindre pour mettre fin au règne de Faldorn. Elle possède quelques banters avec les différents PNJ du jeu et est entièrement vocalisée en anglais.|FOR 14, DEX 14, CON 7, INT 12, SAG 18, CHA 12."
         },
         "notes": [],
@@ -647,12 +647,10 @@
             "source": "Ce mod ajoute un profil de combattante, l'Amazone (très) librement adapté de celui du Manuel complet du guerrier, et disponible pour un personnage humain, demi-elfe ou demi-orque. Il propose aussi un portrait basé sur une photo de Keira Knightley que vous pouvez utiliser pour votre personnage.|Elles possèdent un bonus de vitesse de déplacement, une maîtrise du combat à deux armes, Charme animal, certaines immunités sont gagnées au fil des niveaux.|En contrepartie, elle ne peut se spécialiser que dans l'arc long, la lance et la hache, et ne peut porter d'armures métalliques."
         },
         "notes": [
-            "对于第一个链接，您需要在arcanecoast论坛上注册才能下载。",
-            "第二个链接允许您无需注册即可下载该模组。",
-            "第一个链接应该提供俄语版本，而第二个则不是，请核实它们是否为同一个模组。"
+            "这里有一个俄语翻译：[链接](https://mods.arcanecoast.ru/mod/amazon-kit) 。"
         ],
         "notes_meta": {
-            "status": "needs_review",
+            "status": "done",
             "source": [
                 "Une traduction russe est présente [ici](https://mods.arcanecoast.ru/mod/amazon-kit)."
             ]
@@ -799,9 +797,9 @@
     },
     {
         "id": 56,
-        "description": "这个模组是八个职业档案系列的一部分，这些档案是在旧的 IE customisation & add-ons 网站上创建的：Apprentice、[[61]]、[[271]]、[[322]]、[[362]]、[[380]]、[[428]] 和 [[1154]]。|这个安装了一个剑术专家的职业档案。",
+        "description": "剑客，男女皆有，他们游历已知世界，师从各路名师，以精进剑术。他们遵循一套独特的荣誉准则，多少类似骑士或武士的准则，并凭借速度、力量与独特的击剑技法来眩晕并击溃对手。",
         "description_meta": {
-            "status": "needs_review",
+            "status": "done",
             "source": "Des épéistes, hommes et femmes, qui parcourent le monde connu et étudient auprès de divers maîtres afin de perfectionner leur maîtrise de l'épée. Ils suivent un code d'honneur unique, un peu à l'image de celui des chevaliers ou des samouraïs, et mettent à profit leur rapidité, leur puissance et leurs techniques d'escrime singulières pour étourdir et anéantir leurs adversaires."
         },
         "notes": [],
@@ -812,9 +810,9 @@
     },
     {
         "id": 57,
-        "description": "这个模组有点特殊，因为它的代码是“开源的”。作者将其留给其他模组制作者使用，以便继续改进。|阿兰·白手（Aran Whitehand）有一些带新区域的次要可选任务，但没有特殊武器或可成长物品——他的专长是与队伍成员互动并适应各种情况。对他而言，工作至关重要，而他的工作就是陪伴玩家。他并不抗拒执行扭曲道德的指令，尽管他讨厌这样做。他会与任何种族、任何阵营的主角建立友谊，不过他应对各种情况的方式肯定会让玩家知道他的感受。阿兰是个粗人，惯于佣兵生活，可以被雇为抄写员、会计，也可以当保镖。他言语粗鲁，行事风格毫不精致。如果你不喜欢他，他会很乐意告诉你，你的看法到底值几个钱。|他是一名人类战士，可兼职/转职，因此可以成为修理工、裁缝、士兵、间谍……你的队伍需要什么，他就能做什么。大体上说，就是一个为友谊/温情而招募的人类瑞士军刀。需要注意的是，这个模组是由成年人为成年人设计的；除非你能接受费伦粗口和成人恋爱内容，否则不应安装。",
+        "description": "这个模组有点特殊，因为它的代码是“开源的”。作者将其留给其他模组制作者使用，以便继续改进。|阿兰·白手（Aran Whitehand）有一些带新区域的次要可选任务，但没有特殊武器或可成长物品——他的专长是与队伍成员互动并适应各种情况。对他而言，工作至关重要，而他的工作就是陪伴玩家。他并不抗拒执行扭曲道德的指令，尽管他讨厌这样做。他会与任何种族、任何阵营的主角建立友谊，不过他应对各种情况的方式肯定会让玩家知道他的感受。阿兰是个粗人，惯于佣兵生活，可以被雇为抄写员、会计，也可以当保镖。他言语粗鲁，行事风格毫不精致。如果你不喜欢他，他会很乐意告诉你，你的看法到底值几个钱。|他是一名人类战士，可兼职/转职，因此可以成为修理工、裁缝、士兵、间谍……你的队伍需要什么，他就能做什么。大体上说，就是一个为友谊/温情而招募的人类瑞士军刀。需要注意的是，这个模组是由成年人为成年人设计的；除非你能接受费伦粗口和成人恋爱内容，否则不应安装。|力量17，敏捷16，体质15，智力12，智慧13，魅力12。",
         "description_meta": {
-            "status": "needs_review",
+            "status": "done",
             "source": "Ce mod est un peu particulier dans la mesure ou son code est \"open source\". Son auteur l'a laissé à la disposition d'autres modeurs pour le faire évoluer.|Aran Whitehand a des quêtes facultatives mineures avec une nouvelle zone, mais n'a pas d'armes spéciales ni d'objets évolutifs - sa spécialité est d'interagir avec les membres du groupe et de s'adapter aux situations. Pour lui, le travail est primordial, et son travail est d'accompagner le joueur. Il n'est pas réticent à devoir exécuter des ordres qui déforment la morale, bien qu'il déteste le faire. Il se liera d'amitié avec n'importe quel protagoniste de n'importe quelle race ou alignement, bien que la façon dont il réagira aux situations fera certainement savoir au joueur ce qu'il ressent. Homme rude, habitué au mercenariat, Aran peut être embauché comme scribe, comptable, mais aussi garde du corps. Son langage est rude, son approche peu raffinée. Et si vous ne l'aimez pas, il se fera un plaisir de vous dire exactement ce que vaut votre opinion.|C'est un combattant humain, double classable, afin qu'il puisse être bricoleur, tailleur, soldat, espion... tout ce dont votre groupe a besoin. En gros, un couteau suisse humain enrôlé pour l'amitié/les câlins. Il convient de noter que ce mod est conçu par des adultes pour des adultes et ne doit pas être installé à moins que vous ne soyez à l'aise avec les jurons fééruniens et la partie romance pour adultes.|FOR 17, DEX 16, CON 15, INT 12, SAG 13, CHA 12."
         },
         "notes": [],
@@ -825,9 +823,9 @@
     },
     {
         "id": 58,
-        "description": "一位新的人类德鲁伊，带有 SoA 和 ToB 的内容。这个角色在观点和信仰上被认为是复杂的。他是享乐主义者，可能会对男性或女性玩家角色感兴趣，并且方式相当直接，尽管他并不总能如愿以偿。他厌恶不死生物和所有非自然的生物。还有一个新的任务（第6章），以及友谊路线、对主角任务的反应、banters……你将在第2章的奴隶贩子任务期间遇到他。|力量 13，敏捷 11，体质 13，智力 13，智慧 16，魅力 15。",
+        "description": "一位新的人类德鲁伊，在《安姆阴影》（SoA）和《巴尔王座》（ToB）全程提供友谊对话和恋爱线。这个角色被塑造成一个非常复杂、自信、幽默且享乐主义的德鲁伊，除了自己和其对自然的热爱之外，几乎不关心其他事物。他喜爱人类形态，无论男女，并且毫不犹豫地直白表达自己想要什么——尽管他并不总能如愿，这令他颇为懊恼。他对异怪、不死生物以及一切偏离自然秩序的事物怀有强烈的憎恨。你会在第二章的任务系列中遇到他。|力量13，敏捷11，体质13，智力13，智慧16，魅力15。",
         "description_meta": {
-            "status": "needs_review",
+            "status": "done",
             "source": "Un nouveau druide humain proposant à la fois des dialogues d'amitié et une romance tout au long de SoA et TOB. Ce personnage est présenté comme un druide très complexe, sûr de lui, plein d'humour et hédoniste, qui ne se soucie guère d'autre chose que de lui-même et de son amour pour la nature. Il adore la forme humaine, tant masculine que féminine, et n'hésite pas à exprimer sans détour ce qu'il veut — même s'il ne parvient pas toujours à l'obtenir, à son grand dam. Il nourrit une haine passionnée envers les aberrations, les morts-vivants et tout ce qui s'écarte de l'ordre naturel des choses. Vous le rencontrerez au cours de la série de quêtes du chapitre 2.|FOR 13, DEX 11, CON 13, INT 13, SAG 16, CHA 15."
         },
         "notes": [],
@@ -838,9 +836,9 @@
     },
     {
         "id": 59,
-        "description": "这个模组将 D&D3 的弓箭手法师这个高级职业改编为 Baldur's Gate II 的战士职业档案。仅限精灵使用，可以创造出随等级提升而威力增强的特殊箭矢。",
+        "description": "这个模组将D&D3的[奥术弓箭手进阶职业](https://www.d20srd.org/srd/prestigeClasses/arcaneArcher) 改编为《博德之门II》的战士宗派。这些精灵战士利用其与生俱来的魔法天赋，来补充他们可怕的射击精准度。奥术弓箭手能够制造特殊箭矢，使他们能够做到普通战士做不到的事情。",
         "description_meta": {
-            "status": "needs_review",
+            "status": "done",
             "source": "Ce mod adapte la [classe de prestige d'Archer-mage](https://www.d20srd.org/srd/prestigeClasses/arcaneArcher) de D&D3 comme profil de guerrier pour Baldur's Gate II. Ces guerriers elfiques mettent à profit leur talent inné pour la magie afin de compléter leur précision redoutable au tir. Les Archer-mages sont capables de créer des flèches spéciales qui leur permettent d'accomplir ce dont un combattant ordinaire est incapable."
         },
         "notes": [],
@@ -851,9 +849,9 @@
     },
     {
         "id": 60,
-        "description": "这个模组在游戏中添加了一个新的职业档案：一个专注于远程攻击并可以制造特殊箭矢的战士或战士/法师。",
+        "description": "精灵小队的队长，奥术弓箭手是一名擅长运用魔法来强化战斗本领的战士。在森林之外，奥术弓箭手因其超自然的射箭精准度以及为箭矢注入魔法的能力，在整个王国中享有盛名。在团队中，他们能让整支敌军陷入恐惧。尽管人类奥术弓箭手很罕见——因为精灵将这些技艺秘而不宣——但他们的存在并非无人知晓。",
         "description_meta": {
-            "status": "needs_review",
+            "status": "done",
             "source": "Maître des escouades elfiques, l'Archer-mage est un guerrier habile à utiliser la magie pour renforcer ses prouesses au combat. Au-delà des bois, les Archer-mages sont réputés dans des royaumes entiers pour leur précision surnaturelle à l'arc et leur capacité à imprégner leurs flèches de magie. En groupe, ils peuvent semer la terreur au sein d'une armée ennemie tout entière. Bien que les Archer-mages humains soient rares, les Elfes gardant leurs techniques secrètes pour eux, leur existence n'est pas pour autant inconnue."
         },
         "notes": [],
@@ -864,9 +862,9 @@
     },
     {
         "id": 61,
-        "description": "这个模组是八个档案文件系列的一部分，这些文件是在旧的IE定制与附加组件网站上创建的：[[56]], Arcane Fist, [[271]], [[322]], [[362]], [[380]], [[428]] 和 [[1154]]。|奥术之拳是费伦一个古老的法师团体，但很少能见到他们。他们并非真正的空手格斗大师，也不是奥术艺术的宗师，但当两者结合时，他们会成为可怕的对手。从很小的时候起，他们就学习空手格斗的技巧并获得神秘的力量。他们通常是独来独往的人，只与同类聚集，除非遇到巨大的危险，他们才会与“外人”结盟。奥术之拳内部有三个教派：光明之序、巴库兄弟会和死亡之法。",
+        "description": "奥术之拳（Les Poings Arcaniques）是费伦一个古老的术士教团，极为罕见。他们既不完全精通徒手战斗，也不完全是奥术大师，但这两门技艺的结合使他们成为可怕的对手。他们从幼年起就学习徒手战斗所需的技术，并掌握神秘力量。他们通常是独行者，只与同类聚集，除非面临巨大危险时才会与“外人”结盟。奥术之拳内部有三个派系：光明教团（l'Ordre de la Lumière）、巴库尔兄弟会（la Confrérie de Bakur）和死亡法则（la Loi de la Mort）。",
         "description_meta": {
-            "status": "needs_review",
+            "status": "done",
             "source": "Les Poings Arcaniques constituent un ancien ordre de sorciers de Féérune, que l'on aperçoit très rarement. Ils ne sont ni tout à fait des maîtres du combat à mains nues, ni des maîtres des arts arcaniques, mais la combinaison de ces deux disciplines fait d'eux des adversaires redoutables. Dès leur plus jeune âge, ils apprennent les techniques nécessaires au combat à mains nues et à maîtriser des pouvoirs mystiques. Ce sont généralement des solitaires qui ne se regroupent qu'avec leurs semblables, sauf en cas de grand danger où ils s'allient à des « étrangers ». Il existe trois sectes au sein des Poings Arcaniques : l'Ordre de la Lumière, la Confrérie de Bakur et la Loi de la Mort."
         },
         "notes": [],
@@ -877,9 +875,9 @@
     },
     {
         "id": 62,
-        "description": "这个模组为博德之门系列增加了60个新物品，其中许多是为法师设计的，它们被放置在商店、容器和敌人的背包中。",
+        "description": "这个模组为《博德之门》系列添加了60件新物品，其中许多面向法师，并将它们放入商店、容器和敌人的物品栏中。|这些物品大多拥有独特的全新 BAM 模型，由艺术家 Moteelde 专门为该模组制作。",
         "description_meta": {
-            "status": "needs_review",
+            "status": "done",
             "source": "Ce mod ajoute 60 nouveaux objets à la série Baldur's Gate, dont beaucoup sont destinés aux mages, les plaçant dans des boutiques, des conteneurs et les inventaires des ennemis.|La plupart de ces objets disposent de nouveaux modèles BAM uniques, créés spécialement pour ce mod par l'artiste Moteelde."
         },
         "notes": [],
@@ -903,9 +901,9 @@
     },
     {
         "id": 64,
-        "description": "这个模组汇集了Icendoan创建的3个小模组：|- [[1980]] 给予角色永久石肤术，彻底影响战斗。|- #!Lightening：一个疯狂的组件，安装一根像次元袋一样行为的法杖……是的，拼写错误，真糟糕……|- #!Brage ([[190]])：在BG中添加布莱奇作为可招募NPC。他完全沉默，但有一个小任务。这个模组是为了庆祝《博德之门1》10周年而用40分钟创建的。",
+        "description": "这个模组整合了 Icendoan 制作的3个小模组：|- [[1980]]：赋予角色永久石肤术，对战斗产生根本性影响。|- 闪电魔杖（Wand of Lightening）：一个离谱的组件，安装一根行为像容器袋的魔杖……没错，拼写错误真要命……|- [[190]]：将布雷格（Brage）添加为《博德之门》中的可招募NPC。他完全沉默，但有一个小任务。|这个模组是为了庆祝《博德之门1》十周年而在40分钟内制作出来的。",
         "description_meta": {
-            "status": "needs_review",
+            "status": "done",
             "source": "Ce mod regroupe 3 petits mods créés par Icendoan :|- [[1980]] : donne une peau de pierre permanente aux personnages, impactant radicalement les combats.|- Wand of Lightening : un composant délire qui installe une baguette se comportant comme un sac de contenance... ET oui, les fautes d'orthographe, ça craint...|- [[190]] : ajoute Brage comme PNJ recrutable dans BG. Il est complètement silencieux, mais a une petite quête.|Ce mod a été créé en 40 minutes pour fêter le 10e anniversaire de BG1."
         },
         "notes": [],
@@ -916,9 +914,9 @@
     },
     {
         "id": 65,
-        "description": "这个模组为你的前厅增添了一些刺激。它的概念很简单：一旦你获得了进入前厅的权限，你就会注意到在出口门附近有两个新的NPC，竞技场主和奖励发放者。你需要在竞技场内完成几个挑战并赢得一些奖励。",
+        "description": "这个模组为你的“前厅”（Antichambre）增添了一点刺激。原理很简单：一旦你获得“前厅”能力，你会注意到里面出口门附近有两个新NPC——竞技场之主（Maître de l'arène）和奖励接收者（Récepteur de récompenses）。你必须先完成前厅内的第一个挑战，才能进入竞技场。完成该挑战后，你就可以在竞技场中继续。你从第1级的第一场战斗开始。你必须完成每场战斗才能解锁下一场。完成一整个等级后，可以通过奖励接收者领取奖励。",
         "description_meta": {
-            "status": "needs_review",
+            "status": "done",
             "source": "Ce mod ajoute un peu de piment à votre Antichambre. Le principe est simple : une fois que vous aurez accédé à votre capacité Antichambre, vous remarquerez deux nouveaux PNJ à l'intérieur, près de la porte de sortie. Le Maître de l'arène et le Récepteur de récompenses. Vous DEVEZ avoir terminé le premier défi à l'intérieur de votre Antichambre avant de pouvoir accéder à l'arène. Une fois ce défi terminé, vous pouvez continuer dans l'arène. Vous commencez au niveau 1, premier combat. Vous devez terminer chaque combat pour débloquer le suivant. Une fois que vous aurez terminé un niveau entier, une récompense sera disponible via le Récepteur de récompenses."
         },
         "notes": [],
@@ -929,9 +927,9 @@
     },
     {
         "id": 66,
-        "description": "这个模组已经是一个可玩的测试版，它是更宏大的项目“The Mod for the Wicked”的一部分。半兽人隧道战士Ariena拥有Arch Enemy乐队的Angela Gossow般的嗓音，已经有很多闲聊、一种任务和有趣的破碎英语。她和Salvanas在铜冠旅店的小对话值得一听...|力量 18, 敏捷 15, 体质 17, 智力 7, 智慧 11, 魅力 10。",
+        "description": "这个模组是一个更宏大项目“恶人模组”（The Mod for the Wicked）的一部分。阿丽埃娜（Ariena）是一名半兽人隧道战士，拥有类似《Arch Enemy》乐队安吉拉·戈索（Angela Gossow）风格的嗓音，已有不少同伴对话、某种任务，以及有趣的蹩脚英语（broken english）。她在铜冠酒馆（Couronne）与萨尔瓦纳斯（Salvanas）的那段小对话值得一看……|力量18，敏捷15，体质17，智力7，智慧11，魅力10。",
         "description_meta": {
-            "status": "needs_review",
+            "status": "done",
             "source": "Ce mod fait partie d'un projet plus ambitieux : `The Mod for the Wicked`. Combattante des tunnels demi-orque, Ariena est dotée d'une voix à la Angela Gossow d'Arch Enemy avec déjà pas mal de banters, d'une sorte de quête et d'un langage broken english amusant. Son petit dialogue avec Salvanas à la Couronne vaut le détour...|FOR 18, DEX 15, CON 17, INT 7, SAG 11, CHA 10."
         },
         "notes": [
@@ -946,9 +944,9 @@
     },
     {
         "id": 67,
-        "description": "这个模组安装了一个战士宗派，护甲卫士。他是防御型战斗的专家。他依靠自己的盔甲，获得基于反击的增强护甲等级和能力。当其他战士依靠速度或巧妙的格挡来防御时，护甲卫士则创造自己的防护装备并随着时间的推移不断改进它。他可以面对数十个敌人，相信盔甲会保护他免受攻击。",
+        "description": "这个模组在游戏中引入了一个新的战士宗派，名为“披甲卫士”（Armiger）。他是防御战专家，拥有更高的护甲等级和强化能力，这些能力以反击为核心。其他战士依靠速度或巧妙的招架来防御，而披甲卫士则把一切都押在自己的盔甲上。披甲卫士自己制作防护装备，并随着时间推移加以改进。他们能够面对数十名对手，坚信自己的盔甲能保护他们免受一切危险。",
         "description_meta": {
-            "status": "needs_review",
+            "status": "done",
             "source": "Ce mod introduit dans le jeu un nouveau kit de guerrier appelé Armiger. Spécialiste du combat défensif, il bénéficie d'une classe d'armure et de capacités améliorées, qui reposent sur les contre-attaques. Alors que d'autres guerriers comptent sur leur vitesse ou sur des parades astucieuses pour se défendre, l'Armiger mise tout sur son armure. Les Armigers fabriquent eux-mêmes leur équipement de protection et l'améliorent au fil du temps. Ils peuvent affronter des dizaines d'adversaires, convaincus que leur armure les protégera de tout danger."
         },
         "notes": [],
@@ -972,9 +970,9 @@
     },
     {
         "id": 69,
-        "description": "这个模组添加了与娜里亚的完整爱情线，包括生命之树的对话、芭荻绑架娜里亚以及与其他爱情相关的任务。它还添加了新的任务和与角色的互动。建议队伍中有明斯克...",
+        "description": "这个模组为娜里亚（Nalia）添加了一段完整的恋爱线，包括与生命之树（Arbre de vie）相关的对话、娜里亚被芭荻（Bodhi）绑架，以及其他与恋爱线相关的任务。它还增加了新任务和角色之间的互动。建议队伍中带上明斯克（Minsc）……",
         "description_meta": {
-            "status": "needs_review",
+            "status": "done",
             "source": "Ce mod ajoute une romance complète avec Nalia, comprenant les dialogues liés à l'Arbre de vie, l'enlèvement de Nalia par Bodhi et d'autres quêtes liées à la romance. Il ajoute également de nouvelles quêtes et interactions entre les personnages. Il est recommandé d'avoir Minsc dans l'équipe..."
         },
         "notes": [],
@@ -5681,7 +5679,7 @@
         "team": [
             "Yoshimo0417"
         ],
-        "description": "这个模组让你可以招募《博德之门》中的暗影德鲁伊法尔多恩（Faldorn）。不过请记住，她野性难驯，不会像大多数德鲁伊那样平和。相反，她是可能引发燎原大火的狂野火花。|法尔多恩可以在《安姆阴影》（SoA）中她原本的剧情结束后加入你的队伍。当你完成商贸集会（Franc-Marché）的任务并成为该城的英雄后，等待一两天，就会有一位德鲁伊来找你，请你返回林地，因为那里发生了怪事。|该模组在《安姆阴影》中增加了三个与法尔多恩相关的小任务，并在《巴尔王座》（ToB）中增加了另一个任务。任何混乱阵营、力量13或以上且体质11或以上的男性或女性主角都可以与她发展恋爱线。但请记住，她并不是一个温暖友善的角色，这体现在她的所有对话中。|为了让她更加实用，她的宗派包含一项特殊能力，允许她变身为蜈蚣。在这种形态下，她可以使用盗贼能力，但无法施放法术，并且在战斗中会变得相当脆弱。|力量12，敏捷15，体质11，智力10，智慧16，魅力15。",
+        "description": "这个模组让你可以招募《博德之门》中的暗影德鲁伊法多（Faldorn）。不过请记住，她野性难驯，不会像大多数德鲁伊那样平和。相反，她是可能引发燎原大火的狂野火花。|法多可以在《安姆阴影》（SoA）中她原本的剧情结束后加入你的队伍。当你完成商贸集会（Franc-Marché）的任务并成为该城的英雄后，等待一两天，就会有一位德鲁伊来找你，请你返回林地，因为那里发生了怪事。|该模组在《安姆阴影》中增加了三个与法多相关的小任务，并在《巴尔王座》（ToB）中增加了另一个任务。任何混乱阵营、力量13或以上且体质11或以上的男性或女性主角都可以与她发展恋爱线。但请记住，她并不是一个温暖友善的角色，这体现在她的所有对话中。|为了让她更加实用，她的宗派包含一项特殊能力，允许她变身为蜈蚣。在这种形态下，她可以使用盗贼能力，但无法施放法术，并且在战斗中会变得相当脆弱。|力量12，敏捷15，体质11，智力10，智慧16，魅力15。",
         "description_meta": {
             "status": "done",
             "source": "Ce mod vous permet de recruter Faldorn, la druidesse de l'ombre de BG. Cependant, vous devez vous rappeler qu'elle est sauvage et qu'elle ne sera pas aussi paisible que la plupart des druides. Au contraire, elle est l'étincelle sauvage qui peut déclencher un grand feu.|Faldorn peut rejoindre votre groupe après son intrigue originale dans SoA. Une fois que vous aurez terminé les quêtes de Franc-Marché et que vous serez devenu le héros de la ville, attendez un jour ou deux, et un druide vous approchera et vous demandera de retourner au bosquet, car quelque chose d'étrange s'est produit.|Ce mod ajoute trois petites quêtes liées à Faldorn dans SoA et une autre dans ToB. Elle peut être romancée par des hommes et des femmes de n'importe quel alignement chaotique ayant une force de 13 ou plus et une constitution de 11 ou plus. Cependant, gardez à l'esprit qu'elle n'est pas exactement un personnage chaleureux et gentil, et cela se reflète dans tous ses dialogues.|Pour la rendre encore plus utile, son profil comprend une capacité spéciale qui lui permet de se transformer en centipède. Sous cette forme, elle peut utiliser des capacités de voleur, mais ne peut pas lancer de sorts et devient assez faible en combat.|FOR 12, DEX 15, CON 11, INT 10, SAG 16, CHA 15."
@@ -10202,9 +10200,9 @@
     },
     {
         "id": 716,
-        "description": "这是一个现有配置文件和配置文件修改的汇编，主要基于牧师职业（游侠、德鲁伊）。它集成了[[1607]]，该模组修改了德鲁伊的配置文件并添加了一个新的“暗影精灵”。奥术弓箭手和地狱战士配置文件也包含在此模组中。|最后，还有对堕落圣武士和牧师、德鲁伊的改动，以及一个关于邪恶角色在卡拉要塞的 fortified tower 的任务。此列表并不详尽，因为此模组还包括旧模组[[1142]]的调整。|请仔细阅读readme文件，以熟悉其所有组件。",
+        "description": "这是一个宗派合集以及对现有宗派的修改，主要基于牧师类职业（游侠、德鲁伊）。它整合了[[1607]]，该模组修改德鲁伊宗派并新增一个宗派“暗链”（Sombrelien）。[[1605]]和“地狱犬战士”（guerrier Hellion）宗派也包含在该模组中。|最后，还有针对堕落圣武士和牧师的改动、德鲁伊的改动，以及一个面向邪恶角色的卡拉斯要塞塔楼（tour fortifiée de Kalah）任务。这份清单并不详尽，因为该模组还包含了旧模组[[1142]]的调整。|请仔细阅读 readme，以熟悉其所有组件。",
         "description_meta": {
-            "status": "needs_review",
+            "status": "done",
             "source": "Il s'agit d'une compilation de profils et de modifications de profils existants, basée largement sur les classes de prêtres (rôdeurs, druides). Il intègre [[1607]] qui modifie les profils de druides et en ajoute un également, le Sombrelien. Les profils [[1605]] et guerrier Hellion sont également contenus dans ce mod.|Enfin, des changements pour les paladins et clercs déchus, les druides et une quête concernant la tour fortifiée de Kalah pour les personnages mauvais. Cette liste n'est pas exhaustive, car ce mod inclue également les ajustements de l'ancien mod [[1142]].|Lisez bien le readme pour vous familiariser avec tous ses composants."
         },
         "notes": [],
@@ -12098,9 +12096,9 @@
     },
     {
         "id": 849,
-        "description": "这个模组修改了一些现有的职业并添加了其他职业：|- 战士：奥术弓箭手（在用弓和用魔法方面同样出色，并拥有强大的能力来驱散所有幻术）、地狱狂者（崇拜地狱王子，他可以在战斗中召唤强大的恶魔）和士兵。|- 冰之骑士（游侠）。|- 法术编织者（狂乱法师）。|- 野小丑和弄臣（吟游诗人或盗贼，可选）。|- 法剑战士（战士/狂乱法师）。",
+        "description": "这个模组修改了一些现有宗派，并添加了其他宗派：|-战士：[[1605]]、地狱犬（Hellion，崇拜地狱王子，能在战斗中召唤强大的恶魔生物）和士兵（Soldat）。|-冰骑士（Ice Knight，游侠）。|-织法者（Spell Weaver，狂乱术士）。|-狂野小丑（Wild Jester）和弄臣（Buffoon，吟游诗人或盗贼，任选）。|-魔剑士（Spellsword，战士/狂乱法师）。",
         "description_meta": {
-            "status": "needs_review",
+            "status": "done",
             "source": "Ce mod modifie certains profils existants et en ajoute d'autres :|- guerrier : [[1605]], Hellion (adorant le Prince des Enfers, il peut invoquer de puissantes créatures démoniaques durant le combat) et Soldat.|- Ice Knight (rôdeur).|- Spell Weaver (sorcier entropiste).|- Wild Jester et Buffoon (bardes ou voleurs, au choix).|- Spellsword (guerrier/entropiste)."
         },
         "notes": [],
@@ -22930,9 +22928,9 @@
     },
     {
         "id": 1605,
-        "description": "一个拥有敏锐视力的敏捷战士宗派，可以制作原版游戏中的箭矢，并能施展侦测和真知术等法术。",
+        "description": "奥术弓箭手是一名能够运用魔法来补充其武技的战斗者。作为弓术大师和见习法师，这位弓箭手跻身最优秀的箭矢制造者之列。其锐利的双眼和强化视觉使弓箭手很难被敌对的幻术所欺骗。",
         "description_meta": {
-            "status": "needs_review",
+            "status": "done",
             "source": "L'Archer Arcanique est un combattant capable d'utiliser la magie pour compléter ses compétences martiales. Maître de l'arc et apprenti magicien, l'archer figure parmi les meilleurs fabricants de flèches. Ses yeux perçants et sa vision améliorée font que l'Archer est difficilement trompé par les illusions hostiles."
         },
         "notes": [],
@@ -32153,9 +32151,9 @@
     },
     {
         "id": 2287,
-        "description": "",
+        "description": "一张武器精通再平衡表。",
         "description_meta": {
-            "status": "todo",
+            "status": "done",
             "source": "Une table de rééquilibrage des maîtrises d'armes."
         },
         "notes": [],
