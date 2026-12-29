@@ -5604,9 +5604,9 @@
         "team": [
             "Lzw104522773"
         ],
-        "description": "这个模组在BG1中增加了大约10个新的随机遭遇，以及新的魔法物品等。其目标是让游戏中一些完全没有对手的区域变得“更有趣”。",
+        "description": "这个模组在《博德之门1》中添加了一些新遭遇，以及新的魔法物品等。其目标是让游戏中某些完全没有敌人的区域变得“更有趣”。",
         "description_meta": {
-            "status": "needs_review",
+            "status": "done",
             "source": "Ce mod ajoute quelques nouvelles rencontres dans BG1, ainsi que de nouveaux objets magiques et autres. Son objectif est de rendre \"plus intéressantes\" certaines zones du jeu vides de toute opposition."
         },
         "notes": [],
@@ -5617,9 +5617,9 @@
     },
     {
         "id": 392,
-        "description": "这个模组在游戏中增加了六个新的神圣宗派：贝尔凡牧师，巴拉瓦牧师，克兰格丁牧师，艾德丽牧师，阿尔孚琳牧师和格鲁什牧师。",
+        "description": "这个模组在游戏中添加了六个新的神术宗派：贝尔凡牧师、巴拉瓦牧师、克兰吉丁牧师、艾德莉牧师、阿尔孚琳牧师和格乌什牧师。",
         "description_meta": {
-            "status": "needs_review",
+            "status": "done",
             "source": "Ce mod ajoute six nouveaux kits divins dans le jeu : Prêtre de Baervan, Prêtre de Baravar, Prêtre de Clangeddin, Prêtre d'Aerdrie, Prêtre d'Arvoreen et Prêtre de Gruumsh."
         },
         "notes": [],
@@ -16879,16 +16879,17 @@
     },
     {
         "id": 1179,
-        "description": "有邪恶之物从星界浮现，古老的黑暗力量正在集结图谋复仇。就连邪恶的神祇也为之颤抖……你是否有足够的意志和力量介入，最终不至于化为尘土？|这个模组提供了38个新区域、许多新怪物和新动画。维克娜的战役遵循着“杀死维克娜！”模组的事件。|由于其文本编写不尽如人意，一个[文本修正补丁](https://github.com/Spellhold-Studios/Miscellaneous/raw/refs/heads/main/mods/Vecna-v23-Text-Overhaul-v1.1.7z)已被发布。将其解压到模组的Language目录中，并在安装模组之前覆盖现有文件。",
+        "description": "某种邪恶之物已从星界（Plan astral）浮现，古老而黑暗的力量正重新集结以图复仇。就连邪恶神祇也在颤抖……你是否有意志和力量投身其中，而不至于化为尘埃？|这个模组提供38个新区域、大量新怪物和新动画。维克那战役（La campagne de Vecna）沿用了冒险模组[Die Vecna Die!](https://dungeonsdragons.fandom.com/wiki/Die_Vecna_Die!)的事件。",
         "description_meta": {
-            "status": "needs_review",
+            "status": "done",
             "source": "Quelque chose de maléfique a émergé du Plan astral, d'anciennes puissances sombres se regroupent pour revire. El même les divinités maléfiques tremblent... Aurez vous la volonté et la puissance de vous impliquer sans finir en poussière ?|Ce mod propose 38 nouvelles zones, de nombreux nouveaux monstres et de nouvelles animations. La campagne de Vecna suit les événements du module d'aventure [Die Vecna Die!](https://dungeonsdragons.fandom.com/wiki/Die_Vecna_Die!)."
         },
         "notes": [
-            "请选择GitHub链接以获取增强版（EE）版本，选择SHS链接以获取原始版本。"
+            "由于它的文本写作不太理想，klatu 发布了一个[文本修正补丁](https://github.com/Spellhold-Studios/Miscellaneous/raw/refs/heads/main/mods/Vecna-v23-Text-Overhaul-v1.1.7z)。请将其解压到模组的 Language 目录中，并在安装模组**之前**覆盖现有文件。",
+			"一个非官方且版本较旧（V16）、但兼容BG2EE/EET的版本可通过[此链接](https://github.com/The-Draiken/Vecna-Fix)获取。"
         ],
         "notes_meta": {
-            "status": "needs_review",
+            "status": "done",
             "source": [
                 "Comme son écriture laissait à désirer, un [correctif des textes](https://github.com/Spellhold-Studios/Miscellaneous/raw/refs/heads/main/mods/Vecna-v23-Text-Overhaul-v1.1.7z) a été publié par klatu. Extrayez-le dans le répertoire Language du mod et écrasez les fichiers existants AVANT d'installer le mod.",
                 "Une version non officielle et en retard (V16) mais compatible BG2EE/EET sur disponible via [ce lien](https://github.com/The-Draiken/Vecna-Fix)."
@@ -20996,9 +20997,9 @@
     },
     {
         "id": 1467,
-        "description": "莫格是一名邪恶的矮人（杜尔加）/战士/死灵师。由于他的种族，他可以将隐形作为种族能力来施放。他还没有闲聊。|力量 15，敏捷 18，体质 18，智力 15，智慧 16，魅力 7。|该模组还额外添加了一个小型地牢，更多信息请参阅README。",
+        "description": "莫格（Morg）是一名邪恶的矮人（灰矮人）战士/死灵法师。由于他的种族，他可以作为先天能力施展隐形术。他目前还没有同伴对话。|该模组还增加了一个小型额外地下城，其中有一些敌人和有趣的奖励。|力量15，敏捷18，体质18，智力15，智慧16，魅力7。",
         "description_meta": {
-            "status": "needs_review",
+            "status": "done",
             "source": "Morg est un guerrier/nécromancien nain (Duergar) maléfique. En raison de sa race, il peut lancer l'invisibilité comme une capacité innée. Il n'a pas encore de banters.|Le mod ajoute également un petit donjon supplémentaire, avec quelques ennemis et récompenses intéressantes.|FOR 15, DEX 18, CON 18, INT 15, SAG 16, CHA 7."
         },
         "notes": [],
@@ -30697,9 +30698,9 @@
     },
     {
         "id": 2179,
-        "description": "以WeiDU格式整合适用于BG1和Easy Tutu的Baldurdash修正，改进其中部分修正并新增其他修正。",
+        "description": "以WeiDU格式整合适用于BG1的[[2017]]修正和[[353]]，改进其中部分修正并新增其他修正。",
         "description_meta": {
-            "status": "needs_review",
+            "status": "done",
             "source": "Réunit au format WeiDU les correctifs [[2017]] pour BG1 et [[353]], en améliore certains et en ajoute d'autres."
         },
         "notes": [],
@@ -32130,9 +32131,9 @@
     },
     {
         "id": 2283,
-        "description": "",
+        "description": "这个模组旨在改善《博德之门：增强版》和《博德之门II：增强版》区域的声音环境。人声、脚步声和战斗音效现在会根据场所大小获得相应的混响效果。",
         "description_meta": {
-            "status": "todo",
+            "status": "done",
             "source": "Ce mod vise à améliorer l'environnement sonore des zones de BG1EE et BG2EE. Les voix, les bruits de pas et les sons de combat bénéficient désormais d'une réverbération adaptée à la taille du lieu."
         },
         "notes": [],
@@ -32143,9 +32144,9 @@
     },
     {
         "id": 2284,
-        "description": "",
+        "description": "这是里妮娅（Riniya），一位温柔的精灵术士，渴望温暖、阳光，以及远离冒险的生活。但究竟是什么把她带到了冰风谷？通过一段波折不断的友谊、个人遭遇以及由玩家发起的对话，去发现她的故事吧。游戏中提供了一个自定义的女巫宗派、独特物品以及部分配音。",
         "description_meta": {
-            "status": "todo",
+            "status": "done",
             "source": "Voici Riniya, une douce sorcière elfe qui aspire à la chaleur, à la lumière du soleil et à une vie loin des aventures. Mais qu'est-ce qui l'a amenée à Icewind Dale ? Découvrez son histoire à travers une amitié aux multiples rebondissements, des rencontres personnelles et des conversations initiées par le joueur. Le jeu propose un kit de sorcière personnalisé, des objets uniques et un doublage partiel."
         },
         "notes": [],
@@ -32169,9 +32170,9 @@
     },
     {
         "id": 2286,
-        "description": "",
+        "description": "一个添加超魔相关功能的模组，它受[[768]]号模组启发，但不依赖[[348]]。",
         "description_meta": {
-            "status": "todo",
+            "status": "done",
             "source": "Un mod qui ajoute des fonctionnalités liées à la métamagie, il s'inspire du mod [[768]] mais en se passant de [[348]]."
         },
         "notes": [],
