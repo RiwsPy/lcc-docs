@@ -136,13 +136,13 @@
     {
         "id": 5,
         "name": "5E Spellcasting",
-        "description": "Ce mod a pour ambition de remplacer les mécanismes de lancement de sorts des jeux IE par les règles de D&D 5e (lancement de sort \"semi-instantané\" ).",
+        "description": "Ce mod permet aux lanceurs de sorts 'vanciens' de la 2e édition présents dans le jeu d'utiliser un système de lancement de sorts de type 5e édition, que l'auteur appelle le lancement « semi-spontané » (par opposition au système « entièrement spontané » utilisé par les sorciers). Ainsi, les lanceurs de sorts bénéficieront à la fois de la flexibilité des lanceurs de sorts classiques, qui leur permet d'apprendre de nombreux sorts, et de celle des sorciers, qui leur permet de lancer des sorts de manière spontanée.",
         "urls": [
-            "https://www.gibberlings3.net/forums/topic/32551-5e-spellcasting-rules-conversion/",
+            "https://www.gibberlings3.net/forums/topic/32551-subtlemods-5e-spellcasting-rules-conversion",
             "https://github.com/UnearthedArcana/5E_spellcasting"
         ],
         "categories": [
-            "Gameplay"
+            "Sort"
         ],
         "games": [
             "BGEE",
@@ -204,9 +204,9 @@
     {
         "id": 7,
         "name": "A Few Less Master Areas and Something for Traps",
-        "description": "Ce petit mod dispose de deux composants :|- Le premier enlève le statut de \"zone principale\" à certaines cartes, supprimant ainsi l'obligation de réunir le groupe pour aller ailleurs. Notez que cela désactive aussi l'enregistrement automatique lors du changement de zone. Cela concerne la tente de Tazok dans le camp de bandits (Le combat à l'intérieur peut être continué à l'extérieur, les ennemis poursuivant des personnages si la zone intérieure est toujours active - il y a toujours un membre du groupe à l'intérieur). Le labyrinthe des voleurs devient une extension de la guilde des voleurs à l'étage, et vous pouvez conduire des monstres difficiles jusqu'aux épées des voleurs. Vous pouvez aussi faire entrer et sortir séparément les membres de votre groupe de l'auberge du Bras amical (Tarnesh peut vous y poursuivre). Idem pour le Temple de Bhaal dans la Cité souterraine (vous pouvez attirer Sarevok et ses sbires à l'extérieur).|- le second modifie tous les pièges détectables au sol pour qu'ils réagissent aussi au passage des ennemis et des PNJ, pas seulement au groupe : libre à vous de planifier des embuscades.",
+        "description": "Ce mod dispose de deux composants :|- Le premier enlève le statut de \"zone principale\" à certaines cartes, supprimant ainsi l'obligation de réunir le groupe pour aller ailleurs. Notez que cela désactive aussi l'enregistrement automatique lors du changement de zone. Cela concerne la tente de Tazok dans le camp de bandits. Le combat qui se déroule à l'intérieur peut être déplacé à l'extérieur et les ennemis peuvent poursuivre le groupe si la zone intérieure est toujours active (s'il y a toujours un membre du groupe à l'intérieur). Le labyrinthe des voleurs devient une extension de la guilde des voleurs à l'étage, et vous pouvez y conduire des monstres difficiles pour qu'ils se heurtent aux épées des voleurs. Vous pouvez aussi faire entrer et sortir séparément les membres de votre groupe de l'auberge du Bras amical (Tarnesh peut vous y poursuivre). Idem pour le Temple de Bhaal dans la Cité souterraine (vous pouvez attirer Sarevok et ses sbires à l'extérieur).|- le second modifie tous les pièges détectables au sol pour qu'ils réagissent aussi au passage des ennemis et des PNJ, pas seulement au groupe : libre à vous de planifier des embuscades.",
         "urls": [
-            "https://www.gibberlings3.net/forums/topic/31674-a-few-less-master-areas-mod-for-bg1/"
+            "https://www.gibberlings3.net/forums/topic/31674-a-few-less-master-areas-and-something-for-traps-mod/"
         ],
         "categories": [
             "Gameplay"
@@ -221,9 +221,7 @@
             "temnix"
         ],
         "team": [],
-        "notes": [
-            "Malheureusement, comme souvent avec la production de cet auteur, la qualité de ce mod laisse à désirer. De son propre aveu, il n'est pas très fiable..."
-        ],
+        "notes": [],
         "translation_state": "n/a",
         "safe": 1,
         "languages": [
@@ -380,9 +378,10 @@
     {
         "id": 12,
         "name": "Ace's Enchanters Portrait Pack",
-        "description": "Il s'agit d'une collection de 8 portraits (de Christine Leonardi) redimensionnés pour être utilisés par vos personnages dans n'importe quel jeu Infinity Engine (sauf PsT et PsT:EE).",
+        "description": "Il s'agit d'une collection de 8 portraits (de [Christine Leonardi](https://www.artstation.com/shiroixue)). Ils ont été redimensionnés et regroupés afin de fonctionner avec la plupart des jeux utilisant l'Infinity Engine.",
         "urls": [
-            "https://www.gibberlings3.net/files/file/1007-aces-enchanters-portrait-pack/"
+            "https://www.gibberlings3.net/files/file/1007-aces-enchanters-portrait-pack/",
+            "https://www.gibberlings3.net/gallery/album/38-aces-enchanters-portrait-pack/"
         ],
         "categories": [
             "Portrait et son"
@@ -459,7 +458,7 @@
     {
         "id": 14,
         "name": "Acid Elementalist Kit",
-        "description": "Ce mod ajoute le profil un profil de guerrier spécialisé dans les armes et les sorts infligeant des dégâts d'acide. Il rajoute également des armes adaptées à ce kit.",
+        "description": "Ce mod ajoute un profil de guerrier spécialisé dans les armes et les sorts infligeant des dégâts d'acide. Il rajoute également des armes adaptées à ce kit.",
         "urls": [
             "https://www.sorcerers.net/Games/dl.php?s=BG2&f=BG2/acidelem.zip"
         ],
@@ -490,7 +489,7 @@
     {
         "id": 15,
         "name": "Adalon's Blood",
-        "description": "Ce mini mod permet aux joueurs d'alignement bon principalement, de terminer la quête des meurtres du district du Pont sans avoir à tuer Adalon pour récupérer son sang. Les joueurs d'alignement mauvais peuvent également tenter leur chance : ils auront alors une petite chance de duper le dragon d'argent. Muni du sang, il sera désormais possible de débusquer les commanditaires du tanneur et de nettoyer l'armure dans un temple.",
+        "description": "Ce mod permet aux joueurs d'alignement bon principalement, de terminer la quête des meurtres du district du Pont sans avoir à tuer Adalon pour récupérer son sang. Les joueurs d'alignement mauvais peuvent également tenter leur chance : ils auront alors une petite chance de duper le dragon d'argent. Muni du sang, il sera désormais possible de débusquer les commanditaires du tanneur et de nettoyer l'armure dans un temple.",
         "urls": [
             "https://www.baldurs-gate.de/index.php?threads/38198/",
             "https://www.gibberlings3.net/forums/topic/36018-adalons-blood-mod-get-silver-dragons-blood-without-killing-adalon/",
@@ -581,7 +580,8 @@
             "EET"
         ],
         "authors": [
-            "Rhaella"
+            "Rhaella",
+            "K'aeloree"
         ],
         "team": [],
         "notes": [],
@@ -625,9 +625,7 @@
             "temnix"
         ],
         "team": [],
-        "notes": [
-            "Malheureusement, comme souvent avec la production de cet auteur, la qualité de ce mod laisse à désirer. De plus, il a tendance à affirmer que ces mods sont compatibles avec tous les types de jeu ; ce qui s'avère souvent faux... À installer à vos risques et périls."
-        ],
+        "notes": [],
         "translation_state": "auto",
         "safe": 1,
         "languages": [
@@ -643,8 +641,9 @@
     {
         "id": 19,
         "name": "Adventures in Papperland",
-        "description": "Ce mini mod n'est rien d'autre qu'une plaisanterie. Il vous permet de rencontrer et de discuter avec un groupe légendaire, les Beatles. Vous les trouverez dans l'auberge des Cinq Chopes.",
+        "description": "Ce mod ajoute quelques dialogues amusants mettant en scène quatre musiciens légendaires appelés `les Beatles`. Vous pouvez les rencontrer au théâtre de l'auberge des Cinq Chopes. Le destin a voulu que ces célèbres musiciens se retrouvent sur Féérune. Il s'agit simplement d'une rencontre insolite et de quelques dialogues ; il n'y a ni nouveau contenu, ni sorts, ni quêtes.",
         "urls": [
+            "https://www.shsforums.net/topic/60787-adventures-in-papperland-updated-to-v6/",
             "https://github.com/Spellhold-Studios/Adventures-in-Papperland"
         ],
         "categories": [
@@ -748,7 +747,7 @@
             "https://github.com/The-Gate-Project/AerieBG1"
         ],
         "categories": [
-            "PNJ (autre)"
+            "Quête"
         ],
         "games": [
             "BGEE",
@@ -842,9 +841,7 @@
             "temnix"
         ],
         "team": [],
-        "notes": [
-            "Malheureusement, comme souvent avec la production de cet auteur, la qualité de ce mod laisse à désirer. De plus, il a tendance à affirmer que ces mods sont compatibles avec tous les types de jeu ; ce qui s'avère souvent faux... À installer à vos risques et périls."
-        ],
+        "notes": [],
         "translation_state": "auto",
         "safe": 1,
         "languages": [
@@ -941,9 +938,9 @@
     {
         "id": 27,
         "name": "Ajoc's Mini Mod",
-        "description": "Créé à l'origine pour Baldur's Gate 2 avec le mod [[1062]], ce mod a été réécrit pour fonctionner en stand-alone. Il ajoute du nouveau contenu : des quêtes (dont certaines très courtes), des monstres, des objets et de nouvelles zones.",
+        "description": "Créé à l'origine pour Baldur's Gate 2 avec le mod [[1062]], ce mod a été réécrit pour fonctionner en stand-alone. Il ajoute du nouveau contenu : une quête de taille moyenne avec de nouvelles zones, des monstres et des objets. La quête commence à Athkatla, où l'on vous demande d'escorter un homme riche poursuivi par des mages.",
         "urls": [
-            "https://www.shsforums.net/topic/26126-ajocs-minimod/",
+            "https://www.shsforums.net/topic/59054-ajocmod-for-ee-and-eet/",
             "https://github.com/Spellhold-Studios/AjocMod"
         ],
         "categories": [
@@ -974,7 +971,11 @@
             "stable"
         ],
         "last_update": "2026-04-27",
-        "compatibilities": {},
+        "compatibilities": {
+            "requires": [
+                "ToB"
+            ]
+        },
         "tp2": "AjocMod"
     },
     {
@@ -1055,7 +1056,7 @@
     {
         "id": 30,
         "name": "Alassa",
-        "description": "Une voleuse neutre mauvaise avec voix, quelques banters légers et un portrait original. Vous pouvez la trouver dans les Bas Quartiers.|FOR 10, DEX 15, CON 9, INT 14, SAG 12, CHA 16.",
+        "description": "Une voleuse neutre mauvaise avec la voix de Sorschana, quelques banters, un portrait original et une petite quête. Vous pouvez la trouver dans les Bas Quartiers.|FOR 10, DEX 15, CON 9, INT 14, SAG 12, CHA 16.",
         "urls": [
             "https://www.pocketplane.net/one-day-npcs/",
             "https://github.com/Plutonium-X/1D_NPC_Alassa"
@@ -1133,7 +1134,7 @@
     {
         "id": 32,
         "name": "Alcool",
-        "description": "Ce mod d'expansion ajoute un dialogue à l'initiative de Korgan pour passer une soirée dans une taverne avant de partir pour Spellhold.",
+        "description": "Ce mod rajoute une interaction entre les personnages à la fin du chapitre 3, au moment où le joueur donne son accord à Aran Linvail pour partir à SpellHold (juste avant la cutscene montrant l'évasion d'Irenicus). Korgan doit faire partie du groupe.",
         "urls": [
             "https://www.baldursgateworld.fr/viewtopic.php?t=24079",
             "https://github.com/The-Gate-Project/Alcool"
@@ -1198,14 +1199,14 @@
         "status": [
             "stable"
         ],
-        "last_update": "2010-02-01",
+        "last_update": "2010-02-15",
         "compatibilities": {},
         "tp2": "AM"
     },
     {
         "id": 34,
         "name": "Allison",
-        "description": "Cette jeune elfe druide, enjouée et haute en couleurs vous demande de l'aide au Bosquet des Druides, et vous propose même de vous rejoindre pour mettre fin au règne de Faldorn. Elle possède de nombreux banters avec les différents PNJ du jeu.|FOR 14, DEX 14, CON 7, INT 12, SAG 18, CHA 12.",
+        "description": "Cette jeune elfe druide, enjouée et haute en couleurs vous demande de l'aide au Bosquet des Druides, et vous propose même de vous rejoindre pour mettre fin au règne de Faldorn. Elle possède quelques banters avec les différents PNJ du jeu et est entièrement vocalisée en anglais.|FOR 14, DEX 14, CON 7, INT 12, SAG 18, CHA 12.",
         "urls": [
             "https://github.com/Spellhold-Studios/Allison-One-Day-NPC"
         ],
@@ -1241,7 +1242,9 @@
         "id": 35,
         "name": "Almateria's Enhanced Smaller Locations",
         "description": "Ce petit mod ajoute des lieux abandonnés et inutilisés tout en maintenant une sorte de cohésion avec l'histoire. En gros, [[1157]], mais en beaucoup plus petit :|- Vestiaire réaliste d'Aran Linvail : les rampes de capes sont maintenant remplies de divers assortiments de cape, convenant surtout aux voleurs. Le butin est complètement aléatoire, alors bonne chance pour obtenir le meilleur résultat !|- Tente restaurée à Franc-Marché : une nouvelle tente est ouverte aux visiteurs ! Située près de la caravane, son contenu vaut le coup d'œil.|- Chambre à coucher de Kiser restaurée : ajout d'une chambre d'amis à la maison de Kiser, présente mais non utilisée par le jeu. Les escaliers vers la chambre se trouvent à l'est de l'entrée, derrière le mur.",
-        "urls": [],
+        "urls": [
+            "https://almrep.blogspot.com/p/almaterias-enhanced-smaller-locations.html"
+        ],
         "categories": [
             "Quête",
             "Gameplay"
@@ -1254,18 +1257,17 @@
             "Almateria"
         ],
         "team": [],
-        "notes": [
-            "Notez qu'une grande partie de son contenu a été intégré dans [[37]] et [[1510]] du même auteur.",
-            "Ce mod a disparu de https://almrep.blogspot.com/p/almaterias-enhanced-smaller-locations.html"
-        ],
+        "notes": [],
         "translation_state": "auto",
         "safe": 0,
         "languages": [
             "en"
         ],
         "status": [
-            "embed"
+            "embed",
+            "missing"
         ],
+        "embedded_in": 38,
         "last_update": "2012-03-01",
         "compatibilities": {},
         "tp2": ""
@@ -1426,7 +1428,7 @@
             "https://github.com/Spellhold-Studios/Miscellaneous/raw/refs/heads/main/mods/PO_SpellSystem.zip"
         ],
         "categories": [
-            "Gameplay"
+            "Sort"
         ],
         "games": [
             "BG2",
@@ -1470,16 +1472,14 @@
             "Moongaze"
         ],
         "team": [],
-        "notes": [
-            "Notez que le portrait n'a pas été converti au standard des jeux EE.",
-            "Directement ajouté dans le mod [[456]]."
-        ],
+        "notes": [],
         "translation_state": "n/a",
         "safe": 0,
         "languages": [],
         "status": [
             "embed"
         ],
+        "embedded_in": 456,
         "last_update": "2008-01-01",
         "compatibilities": {},
         "tp2": "non-weidu"
@@ -1489,7 +1489,7 @@
         "name": "Alternatives",
         "description": "Ce mod offre deux nouvelles possibilités au traditionnel choix d'aider les Voleurs de l'Ombre ou la maîtresse de Valen. Le PJ pourra ainsi opter pour un groupe pour lequel les paladins n'émettront même aucune objection. La 2ème possibilité consiste à ignorer ces 3 voies et à prendre la mer pour Maztica.",
         "urls": [
-            "https://www.gibberlings3.net/mods/quests/alternatives/",
+            "https://www.gibberlings3.net/forums/forum/173-alternatives/",
             "https://github.com/Gibberlings3/Alternatives"
         ],
         "categories": [
@@ -1607,11 +1607,10 @@
     },
     {
         "id": 45,
-        "name": "Amazon Fighter kit",
+        "name": "Amazon kit",
         "description": "Ce mod ajoute un profil de combattante, l'Amazone (très) librement adapté de celui du Manuel complet du guerrier, et disponible pour un personnage humain, demi-elfe ou demi-orque. Il propose aussi un portrait basé sur une photo de Keira Knightley que vous pouvez utiliser pour votre personnage.|Elles possèdent un bonus de vitesse de déplacement, une maîtrise du combat à deux armes, Charme animal, certaines immunités sont gagnées au fil des niveaux.|En contrepartie, elle ne peut se spécialiser que dans l'arc long, la lance et la hache, et ne peut porter d'armures métalliques.",
         "urls": [
-            "https://arcanecoast.ru/mod/amazon-kit",
-            "https://america.iegmc.com/amazonkit/"
+            "https://america.iegmc.com/amazonkit/BG2_amazonkit_bv05.zip"
         ],
         "categories": [
             "Kit"
@@ -1625,9 +1624,7 @@
         ],
         "team": [],
         "notes": [
-            "Pour le premier lien, il faut s'inscrire sur le forum arcanecoast pour pouvoir le télécharger.",
-            "Le second lien permet de télécharger le mod sans avoir à s'inscrire.",
-            "Le premier lien doit proposer une version russe contrairement au second, à vérifier qu'il s'agisse du même mod."
+            "Une traduction russe est présente [ici](https://mods.arcanecoast.ru/mod/amazon-kit)."
         ],
         "translation_state": "auto",
         "safe": 1,
@@ -1659,26 +1656,28 @@
             "EET"
         ],
         "authors": [
-            "CamDawg",
             "Meira",
             "Ville Marttila"
         ],
         "team": [],
-        "notes": [
-            "À installer avant [[1141]]."
-        ],
+        "notes": [],
         "translation_state": "auto",
         "safe": 2,
         "languages": [
             "en",
             "de",
-            "es"
+            "es",
+            "cn"
         ],
         "status": [
             "stable"
         ],
-        "last_update": "2024-11-01",
-        "compatibilities": {},
+        "last_update": "2025-05-07",
+        "compatibilities": {
+            "requires": [
+                "ToB"
+            ]
+        },
         "tp2": "amber"
     },
     {
@@ -1730,8 +1729,7 @@
         ],
         "authors": [
             "Sister Vigilante",
-            "Kulyok",
-            "CamDawg"
+            "Kulyok"
         ],
         "team": [],
         "notes": [],
@@ -1911,8 +1909,7 @@
             "EET"
         ],
         "authors": [
-            "Barren Fischa",
-            "CamDawg"
+            "Barren"
         ],
         "team": [],
         "notes": [],
@@ -1974,7 +1971,7 @@
     {
         "id": 55,
         "name": "Another Fine Hell for SoD",
-        "description": "Ce mod introduit une nouvelle raison pour laquelle le PJ tombe en disgrace à la fin de SoD et doit quitter la ville.",
+        "description": "Ce mod introduit une nouvelle raison pour laquelle le PJ tombe en disgrâce à la fin de SoD et doit quitter la ville.",
         "urls": [
             "https://baldurs-gate.de/index.php?threads/45305/",
             "https://www.gibberlings3.net/mods/quests/anotherfinehell",
@@ -2010,7 +2007,7 @@
     {
         "id": 56,
         "name": "Apprentice",
-        "description": "Ce mod fait partie d'une série de huit profils créés sur le vieux site IE customisation & add-ons : Apprentice, [[61]], [[271]], [[322]], [[362]], [[380]], [[428]] et [[1154]].|Celui-ci installe un profil d'expert en épées.",
+        "description": "Des épéistes, hommes et femmes, qui parcourent le monde connu et étudient auprès de divers maîtres afin de perfectionner leur maîtrise de l'épée. Ils suivent un code d'honneur unique, un peu à l'image de celui des chevaliers ou des samouraïs, et mettent à profit leur rapidité, leur puissance et leurs techniques d'escrime singulières pour étourdir et anéantir leurs adversaires.",
         "urls": [
             "https://github.com/11jo/Unarchived_Mods/raw/main/Unarchived_Mods/Apprentice.zip"
         ],
@@ -2041,7 +2038,7 @@
     {
         "id": 57,
         "name": "Aran Whitehand",
-        "description": "Ce mod est un peu particulier dans la mesure ou son code est \"open source\". Son auteur l'a laissé à la disposition d'autres modeurs pour le faire évoluer.|Aran Whitehand a des quêtes facultatives mineures avec une nouvelle zone, mais n'a pas d'armes spéciales ni d'objets évolutifs - sa spécialité est d'interagir avec les membres du groupe et de s'adapter aux situations. Pour lui, le travail est primordial, et son travail est d'accompagner le joueur. Il n'est pas réticent à devoir exécuter des ordres qui déforment la morale, bien qu'il déteste le faire. Il se liera d'amitié avec n'importe quel protagoniste de n'importe quelle race ou alignement, bien que la façon dont il réagira aux situations fera certainement savoir au joueur ce qu'il ressent. Homme rude, habitué au mercenariat, Aran peut être embauché comme scribe, comptable, mais aussi garde du corps. Son langage est rude, son approche peu raffinée. Et si vous ne l'aimez pas, il se fera un plaisir de vous dire exactement ce que vaut votre opinion.|C'est un combattant humain, double classable, afin qu'il puisse être bricoleur, tailleur, soldat, espion... tout ce dont votre groupe a besoin. En gros, un couteau suisse humain enrôlé pour l'amitié/les câlins. Il convient de noter que ce mod est conçu par des adultes pour des adultes et ne doit pas être installé à moins que vous ne soyez à l'aise avec les jurons fééruniens et la partie romance pour adultes.",
+        "description": "Ce mod est un peu particulier dans la mesure ou son code est \"open source\". Son auteur l'a laissé à la disposition d'autres modeurs pour le faire évoluer.|Aran Whitehand a des quêtes facultatives mineures avec une nouvelle zone, mais n'a pas d'armes spéciales ni d'objets évolutifs - sa spécialité est d'interagir avec les membres du groupe et de s'adapter aux situations. Pour lui, le travail est primordial, et son travail est d'accompagner le joueur. Il n'est pas réticent à devoir exécuter des ordres qui déforment la morale, bien qu'il déteste le faire. Il se liera d'amitié avec n'importe quel protagoniste de n'importe quelle race ou alignement, bien que la façon dont il réagira aux situations fera certainement savoir au joueur ce qu'il ressent. Homme rude, habitué au mercenariat, Aran peut être embauché comme scribe, comptable, mais aussi garde du corps. Son langage est rude, son approche peu raffinée. Et si vous ne l'aimez pas, il se fera un plaisir de vous dire exactement ce que vaut votre opinion.|C'est un combattant humain, double classable, afin qu'il puisse être bricoleur, tailleur, soldat, espion... tout ce dont votre groupe a besoin. En gros, un couteau suisse humain enrôlé pour l'amitié/les câlins. Il convient de noter que ce mod est conçu par des adultes pour des adultes et ne doit pas être installé à moins que vous ne soyez à l'aise avec les jurons fééruniens et la partie romance pour adultes.|FOR 17, DEX 16, CON 15, INT 12, SAG 13, CHA 12.",
         "urls": [
             "https://www.gibberlings3.net/mods/npcs/aranw/",
             "https://github.com/Gibberlings3/Aran-Whitehand"
@@ -2075,7 +2072,7 @@
     {
         "id": 58,
         "name": "Arath NPC mod for Baldur's Gate 2: SoA & ToB",
-        "description": "Un nouveau druide humain, avec du contenu pour SoA et ToB. Ce personnage est présenté comme complexe dans ses opinions et croyances. Hédoniste, il peut s'intéresser aux PJ masculins comme féminins, et est relativement direct dans ses manières même s'il n'arrivera pas toujours à ses fins. Il a une aversion pour les morts-vivants et toutes les créatures non naturelles. Une nouvelle quête (chapitre 6) est également au programme, ainsi qu'une voie de l'amitié, des réactions à la quête du PJ, banters... Vous le rencontrerez durant la quête des esclavagistes au chapitre 2.|FOR 13, DEX 11, CON 13, INT 13, SAG 16, CHA 15.",
+        "description": "Un nouveau druide humain proposant à la fois des dialogues d'amitié et une romance tout au long de SoA et TOB. Ce personnage est présenté comme un druide très complexe, sûr de lui, plein d'humour et hédoniste, qui ne se soucie guère d'autre chose que de lui-même et de son amour pour la nature. Il adore la forme humaine, tant masculine que féminine, et n'hésite pas à exprimer sans détour ce qu'il veut — même s'il ne parvient pas toujours à l'obtenir, à son grand dam. Il nourrit une haine passionnée envers les aberrations, les morts-vivants et tout ce qui s'écarte de l'ordre naturel des choses. Vous le rencontrerez au cours de la série de quêtes du chapitre 2.|FOR 13, DEX 11, CON 13, INT 13, SAG 16, CHA 15.",
         "urls": [
             "https://www.shsforums.net/forum/624-arath/",
             "https://github.com/Spellhold-Studios/Arath-NPC"
@@ -2104,13 +2101,17 @@
             "stable"
         ],
         "last_update": "2024-12-15",
-        "compatibilities": {},
+        "compatibilities": {
+            "requires": [
+                "ToB"
+            ]
+        },
         "tp2": "arath"
     },
     {
         "id": 59,
         "name": "Arcane Archer",
-        "description": "Ce mod adapte la classe de prestige d'Archer-mage de D&D3 comme profil de guerrier pour Baldur's Gate II. Réservé aux elfes, il permet de créer des flèches uniques dont la puissance augmente au fil des niveaux.",
+        "description": "Ce mod adapte la [classe de prestige d'Archer-mage](https://www.d20srd.org/srd/prestigeClasses/arcaneArcher) de D&D3 comme profil de guerrier pour Baldur's Gate II. Ces guerriers elfiques mettent à profit leur talent inné pour la magie afin de compléter leur précision redoutable au tir. Les Archer-mages sont capables de créer des flèches spéciales qui leur permettent d'accomplir ce dont un combattant ordinaire est incapable.",
         "urls": [
             "https://www.shsforums.net/topic/53558-arcane-archer/",
             "https://github.com/Spellhold-Studios/Miscellaneous/raw/refs/heads/main/mods/ArcaneArcher.zip"
@@ -2142,7 +2143,7 @@
     {
         "id": 60,
         "name": "Arcane Archer Redone",
-        "description": "Ce mod ajoute un nouveau profil dans le jeu : un guerrier ou un guerrier/mage spécialisé dans les attaques à distance et qui peut créer des flèches spéciales.",
+        "description": "Maître des escouades elfiques, l'Archer-mage est un guerrier habile à utiliser la magie pour renforcer ses prouesses au combat. Au-delà des bois, les Archer-mages sont réputés dans des royaumes entiers pour leur précision surnaturelle à l'arc et leur capacité à imprégner leurs flèches de magie. En groupe, ils peuvent semer la terreur au sein d'une armée ennemie tout entière. Bien que les Archer-mages humains soient rares, les Elfes gardant leurs techniques secrètes pour eux, leur existence n'est pas pour autant inconnue.",
         "urls": [
             "https://forums.beamdog.com/discussion/52606"
         ],
@@ -2178,7 +2179,7 @@
     {
         "id": 61,
         "name": "Arcane Fist",
-        "description": "Ce mod fait partie d'une série de huit profils créés sur le vieux site IE customisation & add-ons : [[56]], Arcane Fist, [[271]], [[322]], [[362]], [[380]], [[428]] et [[1154]].|Les Poings arcaniques sont un ancien ordre de sorciers de Faerûn, que l'on aperçoit rarement. Ils ne sont pas vraiment les maîtres du combat à mains nues, ni ceux des arts arcaniques, mais ils deviennent des adversaires redoutables lorsqu'ils combinent les deux. Dès leur plus jeune âge, ils apprennent les techniques nécessaires au combat à mains nues et acquièrent des pouvoirs mystiques. Ce sont généralement des solitaires qui ne se regroupent qu'avec leurs semblables, sauf en cas de grand danger où ils s'allient à des « étrangers ». Il existe trois sectes au sein des Poings arcaniques : l'Ordre de la Lumière, la Confrérie de Bakur et la Loi de la Mort.",
+        "description": "Les Poings Arcaniques constituent un ancien ordre de sorciers de Féérune, que l'on aperçoit très rarement. Ils ne sont ni tout à fait des maîtres du combat à mains nues, ni des maîtres des arts arcaniques, mais la combinaison de ces deux disciplines fait d'eux des adversaires redoutables. Dès leur plus jeune âge, ils apprennent les techniques nécessaires au combat à mains nues et à maîtriser des pouvoirs mystiques. Ce sont généralement des solitaires qui ne se regroupent qu'avec leurs semblables, sauf en cas de grand danger où ils s'allient à des « étrangers ». Il existe trois sectes au sein des Poings Arcaniques : l'Ordre de la Lumière, la Confrérie de Bakur et la Loi de la Mort.",
         "urls": [
             "https://github.com/11jo/Unarchived_Mods/raw/main/Unarchived_Mods/ArcaneFist.zip"
         ],
@@ -2210,8 +2211,9 @@
     {
         "id": 62,
         "name": "Arcane Treasury",
-        "description": "Ce mod ajoute 60 nouveaux objets à la série Baldur's Gate, dont beaucoup sont destinés aux mages, les plaçant dans des boutiques, des conteneurs et les inventaires des ennemis.",
+        "description": "Ce mod ajoute 60 nouveaux objets à la série Baldur's Gate, dont beaucoup sont destinés aux mages, les plaçant dans des boutiques, des conteneurs et les inventaires des ennemis.|La plupart de ces objets disposent de nouveaux modèles BAM uniques, créés spécialement pour ce mod par l'artiste Moteelde.",
         "urls": [
+            "https://mods.arcanecoast.ru/mod/arcane-treasury-mod",
             "https://forums.beamdog.com/discussion/81703",
             "https://github.com/Alexander12-creator/Arcane-Treasury-mod"
         ],
@@ -2271,14 +2273,18 @@
             "embed"
         ],
         "last_update": "2006-03-01",
-        "compatibilities": {},
+        "compatibilities": {
+            "requires": [
+                "ToB"
+            ]
+        },
         "embedded_in": 982,
         "tp2": "ADPack"
     },
     {
         "id": 64,
         "name": "Archive of Icendoan",
-        "description": "Ce mod regroupe 3 petits mods créés par Icendoan :|- [[1980]] qui donne une peau de pierre permanente aux personnages, impactant radicalement les combats.|- #!Lightening : un composant délire qui installe une baguette se comportant comme un sac de contenance... ET oui, les fautes d'orthographe, ça craint...|- #!Brage ([[190]]) : ajoute Brage comme PNJ recrutable dans BG. Il est complètement silencieux, mais a une petite quête. Ce mod a été créé en 40 minutes pour fêter le 10e anniversaire de BG1.",
+        "description": "Ce mod regroupe 3 petits mods créés par Icendoan :|- [[1980]] : donne une peau de pierre permanente aux personnages, impactant radicalement les combats.|- Wand of Lightening : un composant délire qui installe une baguette se comportant comme un sac de contenance... ET oui, les fautes d'orthographe, ça craint...|- [[190]] : ajoute Brage comme PNJ recrutable dans BG. Il est complètement silencieux, mais a une petite quête.|Ce mod a été créé en 40 minutes pour fêter le 10e anniversaire de BG1.",
         "urls": [
             "https://www.shsforums.net/topic/38859-archive-of-icendoan/",
             "https://github.com/Spellhold-Studios/Miscellaneous/raw/refs/heads/main/mods/Icen_Archive.zip"
@@ -2310,7 +2316,7 @@
     {
         "id": 65,
         "name": "The Arena Project",
-        "description": "Ce mod ajoute un peu de piment à votre Antichambre. Son concept est simple : une fois que vous aurez gagné la possibilité d'aller dans votre Antichambre, vous remarquerez deux nouveaux PNJ à l'intérieur près de la porte de sortie, le maître de l'arène et le donneur de récompenses. Vous devrez accomplir plusieurs défis à l'intérieur de l'arène et gagner quelques récompenses.",
+        "description": "Ce mod ajoute un peu de piment à votre Antichambre. Le principe est simple : une fois que vous aurez accédé à votre capacité Antichambre, vous remarquerez deux nouveaux PNJ à l'intérieur, près de la porte de sortie. Le Maître de l'arène et le Récepteur de récompenses. Vous DEVEZ avoir terminé le premier défi à l'intérieur de votre Antichambre avant de pouvoir accéder à l'arène. Une fois ce défi terminé, vous pouvez continuer dans l'arène. Vous commencez au niveau 1, premier combat. Vous devez terminer chaque combat pour débloquer le suivant. Une fois que vous aurez terminé un niveau entier, une récompense sera disponible via le Récepteur de récompenses.",
         "urls": [
             "https://www.shsforums.net/topic/46747-arena-v1/",
             "https://github.com/Spellhold-Studios/Miscellaneous/raw/refs/heads/main/mods/arena_v1.zip"
@@ -2336,13 +2342,17 @@
             "stable"
         ],
         "last_update": "2010-12-30",
-        "compatibilities": {},
+        "compatibilities": {
+            "requires": [
+                "ToB"
+            ]
+        },
         "tp2": "Arena"
     },
     {
         "id": 66,
         "name": "Ariena the Half Orc",
-        "description": "En version bêta déjà jouable, ce mod fait partie d'un projet plus ambitieux, le The Mod for the Wicked. Combattante des tunnels demi-orque, Ariena est dotée d'une voix à la Angela Gossow d'Arch Enemy avec déjà pas mal de banters, d'une sorte de quête et d'un langage broken english amusant. Son petit dialogue avec Salvanas à la Couronne vaut le détour...|FOR 18, DEX 15, CON 17, INT 7, SAG 11, CHA 10.",
+        "description": "Ce mod fait partie d'un projet plus ambitieux : `The Mod for the Wicked`. Combattante des tunnels demi-orque, Ariena est dotée d'une voix à la Angela Gossow d'Arch Enemy avec déjà pas mal de banters, d'une sorte de quête et d'un langage broken english amusant. Son petit dialogue avec Salvanas à la Couronne vaut le détour...|FOR 18, DEX 15, CON 17, INT 7, SAG 11, CHA 10.",
         "urls": [
             "https://www.shsforums.net/forum/149-mod-for-the-wicked/",
             "https://github.com/Spellhold-Studios/Ariena-NPC"
@@ -2370,13 +2380,17 @@
             "stable"
         ],
         "last_update": "2025-09-18",
-        "compatibilities": {},
+        "compatibilities": {
+            "requires": [
+                "ToB"
+            ]
+        },
         "tp2": "ariena"
     },
     {
         "id": 67,
         "name": "Armiger Kit for BG2: ToB",
-        "description": "Ce mod installe un kit de guerrier, l'Armiger. C'est un spécialiste du style de combat défensif. Faisant confiance à son armure, il bénéficie d'une classe d'armure et de capacités améliorées qui reposent sur les contre-attaques. Alors que les autres guerriers comptent sur la vitesse ou des parades astucieuses pour se défendre, l'Armiger crée son propre équipement de protection et l'améliore au fil du temps. Il peut se tenir devant des dizaines d'adversaires, confiant que son armure le protégera des coups.",
+        "description": "Ce mod introduit dans le jeu un nouveau kit de guerrier appelé Armiger. Spécialiste du combat défensif, il bénéficie d'une classe d'armure et de capacités améliorées, qui reposent sur les contre-attaques. Alors que d'autres guerriers comptent sur leur vitesse ou sur des parades astucieuses pour se défendre, l'Armiger mise tout sur son armure. Les Armigers fabriquent eux-mêmes leur équipement de protection et l'améliorent au fil du temps. Ils peuvent affronter des dizaines d'adversaires, convaincus que leur armure les protégera de tout danger.",
         "urls": [
             "https://www.shsforums.net/topic/40562-armiger-kit-for-bg2-tob/",
             "https://github.com/Spellhold-Studios/Miscellaneous/raw/refs/heads/main/mods/Armiger_mod_1.0.rar"
@@ -2440,7 +2454,7 @@
     {
         "id": 69,
         "name": "Arnel Nalia Romance Revision",
-        "description": "Ce mod ajoute une romance complète avec Nalia, y compris les dialogues de l'arbre de vie, l'enlèvement de Nalia par Bodhi et d'autres quêtes liées à l'amour. Il ajoute également de nouvelles quêtes et interactions avec les personnages. Il est recommandé d'avoir Minsc dans l'équipe...",
+        "description": "Ce mod ajoute une romance complète avec Nalia, comprenant les dialogues liés à l'Arbre de vie, l'enlèvement de Nalia par Bodhi et d'autres quêtes liées à la romance. Il ajoute également de nouvelles quêtes et interactions entre les personnages. Il est recommandé d'avoir Minsc dans l'équipe...",
         "urls": [
             "https://www.shsforums.net/topic/61119-arnels-nalia-romance-revision-updated-to-v200-ee-compatible/",
             "https://github.com/Spellhold-Studios/Arnel-Nalia-Romance-Revision"
@@ -25419,9 +25433,9 @@
     {
         "id": 716,
         "name": "Morrow Gate",
-        "description": "Il s'agit d'une compilation de profils et de modifications de profils existants, basée largement sur les classes de prêtres (rôdeurs, druides). Il intègre [[1607]] qui modifie les profils de druides et en ajoute un également, le Sombrelien. Les profils Archer arcanique et guerrier Hellion sont également contenus dans ce mod.|Enfin, des changements pour les paladins et clercs déchus, les druides et une quête concernant la tour fortifiée de Kalah pour les personnages mauvais. Cette liste n'est pas exhaustive, car ce mod inclue également les ajustements de l'ancien mod [[1142]].|Lisez bien le readme pour vous familiariser avec tous ses composants.",
+        "description": "Il s'agit d'une compilation de profils et de modifications de profils existants, basée largement sur les classes de prêtres (rôdeurs, druides). Il intègre [[1607]] qui modifie les profils de druides et en ajoute un également, le Sombrelien. Les profils [[1605]] et guerrier Hellion sont également contenus dans ce mod.|Enfin, des changements pour les paladins et clercs déchus, les druides et une quête concernant la tour fortifiée de Kalah pour les personnages mauvais. Cette liste n'est pas exhaustive, car ce mod inclue également les ajustements de l'ancien mod [[1142]].|Lisez bien le readme pour vous familiariser avec tous ses composants.",
         "urls": [
-            "https://www.shsforums.net/topic/57823-morrowgate-v09e-a-mod-from-woundedlion/",
+            "https://www.shsforums.net/topic/32318-morrow-gate-new-release-available/",
             "https://github.com/Spellhold-Studios/Miscellaneous/raw/refs/heads/main/mods/MorrowGateV9E.zip"
         ],
         "categories": [
@@ -27723,7 +27737,7 @@
         "name": "Osvald's shop in BG1",
         "description": "Osvald, le nain d'Icewind Dale, s'est écrasé dans le carnaval de Nashkel. Il vend des potions pour les voyageurs.",
         "urls": [
-            "https://arcanecoast.ru/mod/osvald-s-shop-in-bg1"
+            "https://mods.arcanecoast.ru/mod/osvald-s-shop-in-bg1"
         ],
         "categories": [
             "Forgeron et marchand"
@@ -28010,6 +28024,7 @@
         "description": "Un ensemble homogène de portraits réalisé par [Artastrophe](https://artastrophe.deviantart.com) pour tous les personnages recrutables, plusieurs personnages de mods et plusieurs personnages principaux des jeux, ainsi qu'une trentaine de portraits pour le personnage principal.",
         "urls": [
             "https://www.shsforums.net/topic/55677-paintbg-introduction-and-samples/",
+            "https://forums.beamdog.com/discussion/13507",
             "https://github.com/Spellhold-Studios/PaintBG"
         ],
         "categories": [
@@ -30130,7 +30145,7 @@
     {
         "id": 849,
         "name": "RPG Dungeon Kit Pack",
-        "description": "Ce mod modifie certains profils existants et en ajoute d'autres :|- guerrier : Archer arcanique (aussi doué avec son arc qu'avec la magie et possédant des qualités redoutables pour dissiper toutes les illusions), Hellion (adorant le Prince des Enfers, il peut invoquer de puissantes créatures démoniaques durant le combat) et Soldat.|- Ice Knight (rôdeur).|- Spell Weaver (sorcier entropiste).|- Wild Jester et Buffoon (bardes ou voleurs, au choix).|- Spellsword (guerrier/entropiste).",
+        "description": "Ce mod modifie certains profils existants et en ajoute d'autres :|- guerrier : [[1605]], Hellion (adorant le Prince des Enfers, il peut invoquer de puissantes créatures démoniaques durant le combat) et Soldat.|- Ice Knight (rôdeur).|- Spell Weaver (sorcier entropiste).|- Wild Jester et Buffoon (bardes ou voleurs, au choix).|- Spellsword (guerrier/entropiste).",
         "urls": [
             "https://github.com/Spellhold-Studios/RPG-Dungeon-Kit-Pack"
         ],
@@ -56841,9 +56856,9 @@
     {
         "id": 1605,
         "name": "Arcane Archer Kit",
-        "description": "Un kit de guerrier agile à la vue perçante qui peut fabriquer des flèches du jeu vanilla et lancer des sorts de détection et de Vision véritable.",
+        "description": "L'Archer Arcanique est un combattant capable d'utiliser la magie pour compléter ses compétences martiales. Maître de l'arc et apprenti magicien, l'archer figure parmi les meilleurs fabricants de flèches. Ses yeux perçants et sa vision améliorée font que l'Archer est difficilement trompé par les illusions hostiles.",
         "urls": [
-            "https://aerie.ru/download/mods/translation/ArcaneArcherKit-v4(rus).zip"
+            "https://mods.arcanecoast.ru/mod/arcane-archer-kit"
         ],
         "categories": [
             "Kit"
@@ -56857,14 +56872,16 @@
         "team": [],
         "notes": [],
         "translation_state": "auto",
-        "safe": 2,
+        "safe": 1,
         "languages": [
             "en",
             "ru"
         ],
         "status": [
-            "stable"
+            "stable",
+            "embed"
         ],
+        "embedded_in": 716,
         "last_update": "2005-12-01",
         "compatibilities": {},
         "tp2": "ArcaneArcher"
@@ -79586,5 +79603,34 @@
         "last_update": "2026-11-14",
         "compatibilities": {},
         "tp2": "Feats"
+    },
+    {
+        "id": 2287,
+        "name": "Revised Grandmastery",
+        "description": "Une table de rééquilibrage des maîtrises d'armes.",
+        "urls": [
+            "https://www.gibberlings3.net/forums/topic/17307-revised-grandmastery/"
+        ],
+        "categories": [
+            "Gameplay"
+        ],
+        "games": [
+            "BG2",
+            "BGT"
+        ],
+        "authors": [
+            "Demivrgvs"
+        ],
+        "team": [],
+        "notes": [],
+        "translation_state": "n/a",
+        "safe": 0,
+        "languages": [],
+        "status": [
+            "obsolete"
+        ],
+        "last_update": "2009-03-03",
+        "compatibilities": {},
+        "tp2": "non-weidu"
     }
 ]

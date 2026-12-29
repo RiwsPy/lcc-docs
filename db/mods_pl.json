@@ -62,7 +62,7 @@
         "description": "",
         "description_meta": {
             "status": "todo",
-            "source": "Ce mod a pour ambition de remplacer les mécanismes de lancement de sorts des jeux IE par les règles de D&D 5e (lancement de sort \"semi-instantané\" )."
+            "source": "Ce mod permet aux lanceurs de sorts 'vanciens' de la 2e édition présents dans le jeu d'utiliser un système de lancement de sorts de type 5e édition, que l'auteur appelle le lancement « semi-spontané » (par opposition au système « entièrement spontané » utilisé par les sorciers). Ainsi, les lanceurs de sorts bénéficieront à la fois de la flexibilité des lanceurs de sorts classiques, qui leur permet d'apprendre de nombreux sorts, et de celle des sorciers, qui leur permet de lancer des sorts de manière spontanée."
         },
         "notes": [],
         "notes_meta": {
@@ -88,14 +88,12 @@
         "description": "",
         "description_meta": {
             "status": "todo",
-            "source": "Ce petit mod dispose de deux composants :|- Le premier enlève le statut de \"zone principale\" à certaines cartes, supprimant ainsi l'obligation de réunir le groupe pour aller ailleurs. Notez que cela désactive aussi l'enregistrement automatique lors du changement de zone. Cela concerne la tente de Tazok dans le camp de bandits (Le combat à l'intérieur peut être continué à l'extérieur, les ennemis poursuivant des personnages si la zone intérieure est toujours active - il y a toujours un membre du groupe à l'intérieur). Le labyrinthe des voleurs devient une extension de la guilde des voleurs à l'étage, et vous pouvez conduire des monstres difficiles jusqu'aux épées des voleurs. Vous pouvez aussi faire entrer et sortir séparément les membres de votre groupe de l'auberge du Bras amical (Tarnesh peut vous y poursuivre). Idem pour le Temple de Bhaal dans la Cité souterraine (vous pouvez attirer Sarevok et ses sbires à l'extérieur).|- le second modifie tous les pièges détectables au sol pour qu'ils réagissent aussi au passage des ennemis et des PNJ, pas seulement au groupe : libre à vous de planifier des embuscades."
+            "source": "Ce mod dispose de deux composants :|- Le premier enlève le statut de \"zone principale\" à certaines cartes, supprimant ainsi l'obligation de réunir le groupe pour aller ailleurs. Notez que cela désactive aussi l'enregistrement automatique lors du changement de zone. Cela concerne la tente de Tazok dans le camp de bandits. Le combat qui se déroule à l'intérieur peut être déplacé à l'extérieur et les ennemis peuvent poursuivre le groupe si la zone intérieure est toujours active (s'il y a toujours un membre du groupe à l'intérieur). Le labyrinthe des voleurs devient une extension de la guilde des voleurs à l'étage, et vous pouvez y conduire des monstres difficiles pour qu'ils se heurtent aux épées des voleurs. Vous pouvez aussi faire entrer et sortir séparément les membres de votre groupe de l'auberge du Bras amical (Tarnesh peut vous y poursuivre). Idem pour le Temple de Bhaal dans la Cité souterraine (vous pouvez attirer Sarevok et ses sbires à l'extérieur).|- le second modifie tous les pièges détectables au sol pour qu'ils réagissent aussi au passage des ennemis et des PNJ, pas seulement au groupe : libre à vous de planifier des embuscades."
         },
         "notes": [],
         "notes_meta": {
-            "status": "todo",
-            "source": [
-                "Malheureusement, comme souvent avec la production de cet auteur, la qualité de ce mod laisse à désirer. De son propre aveu, il n'est pas très fiable..."
-            ]
+            "status": "done",
+            "source": []
         }
     },
     {
@@ -157,7 +155,7 @@
         "description": "",
         "description_meta": {
             "status": "todo",
-            "source": "Il s'agit d'une collection de 8 portraits (de Christine Leonardi) redimensionnés pour être utilisés par vos personnages dans n'importe quel jeu Infinity Engine (sauf PsT et PsT:EE)."
+            "source": "Il s'agit d'une collection de 8 portraits (de [Christine Leonardi](https://www.artstation.com/shiroixue)). Ils ont été redimensionnés et regroupés afin de fonctionner avec la plupart des jeux utilisant l'Infinity Engine."
         },
         "notes": [],
         "notes_meta": {
@@ -183,7 +181,7 @@
         "description": "",
         "description_meta": {
             "status": "todo",
-            "source": "Ce mod ajoute le profil un profil de guerrier spécialisé dans les armes et les sorts infligeant des dégâts d'acide. Il rajoute également des armes adaptées à ce kit."
+            "source": "Ce mod ajoute un profil de guerrier spécialisé dans les armes et les sorts infligeant des dégâts d'acide. Il rajoute également des armes adaptées à ce kit."
         },
         "notes": [],
         "notes_meta": {
@@ -199,7 +197,7 @@
         "description": "",
         "description_meta": {
             "status": "todo",
-            "source": "Ce mini mod permet aux joueurs d'alignement bon principalement, de terminer la quête des meurtres du district du Pont sans avoir à tuer Adalon pour récupérer son sang. Les joueurs d'alignement mauvais peuvent également tenter leur chance : ils auront alors une petite chance de duper le dragon d'argent. Muni du sang, il sera désormais possible de débusquer les commanditaires du tanneur et de nettoyer l'armure dans un temple."
+            "source": "Ce mod permet aux joueurs d'alignement bon principalement, de terminer la quête des meurtres du district du Pont sans avoir à tuer Adalon pour récupérer son sang. Les joueurs d'alignement mauvais peuvent également tenter leur chance : ils auront alors une petite chance de duper le dragon d'argent. Muni du sang, il sera désormais possible de débusquer les commanditaires du tanneur et de nettoyer l'armure dans un temple."
         },
         "notes": [],
         "notes_meta": {
@@ -242,10 +240,8 @@
         },
         "notes": [],
         "notes_meta": {
-            "status": "todo",
-            "source": [
-                "Malheureusement, comme souvent avec la production de cet auteur, la qualité de ce mod laisse à désirer. De plus, il a tendance à affirmer que ces mods sont compatibles avec tous les types de jeu ; ce qui s'avère souvent faux... À installer à vos risques et périls."
-            ]
+            "status": "done",
+            "source": []
         }
     },
     {
@@ -253,7 +249,7 @@
         "description": "",
         "description_meta": {
             "status": "todo",
-            "source": "Ce mini mod n'est rien d'autre qu'une plaisanterie. Il vous permet de rencontrer et de discuter avec un groupe légendaire, les Beatles. Vous les trouverez dans l'auberge des Cinq Chopes."
+            "source": "Ce mod ajoute quelques dialogues amusants mettant en scène quatre musiciens légendaires appelés `les Beatles`. Vous pouvez les rencontrer au théâtre de l'auberge des Cinq Chopes. Le destin a voulu que ces célèbres musiciens se retrouvent sur Féérune. Il s'agit simplement d'une rencontre insolite et de quelques dialogues ; il n'y a ni nouveau contenu, ni sorts, ni quêtes."
         },
         "notes": [],
         "notes_meta": {
@@ -326,10 +322,8 @@
         },
         "notes": [],
         "notes_meta": {
-            "status": "todo",
-            "source": [
-                "Malheureusement, comme souvent avec la production de cet auteur, la qualité de ce mod laisse à désirer. De plus, il a tendance à affirmer que ces mods sont compatibles avec tous les types de jeu ; ce qui s'avère souvent faux... À installer à vos risques et périls."
-            ]
+            "status": "done",
+            "source": []
         }
     },
     {
@@ -368,7 +362,7 @@
         "description": "",
         "description_meta": {
             "status": "todo",
-            "source": "Créé à l'origine pour Baldur's Gate 2 avec le mod [[1062]], ce mod a été réécrit pour fonctionner en stand-alone. Il ajoute du nouveau contenu : des quêtes (dont certaines très courtes), des monstres, des objets et de nouvelles zones."
+            "source": "Créé à l'origine pour Baldur's Gate 2 avec le mod [[1062]], ce mod a été réécrit pour fonctionner en stand-alone. Il ajoute du nouveau contenu : une quête de taille moyenne avec de nouvelles zones, des monstres et des objets. La quête commence à Athkatla, où l'on vous demande d'escorter un homme riche poursuivi par des mages."
         },
         "notes": [],
         "notes_meta": {
@@ -409,7 +403,7 @@
         "description": "",
         "description_meta": {
             "status": "todo",
-            "source": "Une voleuse neutre mauvaise avec voix, quelques banters légers et un portrait original. Vous pouvez la trouver dans les Bas Quartiers.|FOR 10, DEX 15, CON 9, INT 14, SAG 12, CHA 16."
+            "source": "Une voleuse neutre mauvaise avec la voix de Sorschana, quelques banters, un portrait original et une petite quête. Vous pouvez la trouver dans les Bas Quartiers.|FOR 10, DEX 15, CON 9, INT 14, SAG 12, CHA 16."
         },
         "notes": [],
         "notes_meta": {
@@ -437,7 +431,7 @@
         "description": "",
         "description_meta": {
             "status": "todo",
-            "source": "Ce mod d'expansion ajoute un dialogue à l'initiative de Korgan pour passer une soirée dans une taverne avant de partir pour Spellhold."
+            "source": "Ce mod rajoute une interaction entre les personnages à la fin du chapitre 3, au moment où le joueur donne son accord à Aran Linvail pour partir à SpellHold (juste avant la cutscene montrant l'évasion d'Irenicus). Korgan doit faire partie du groupe."
         },
         "notes": [],
         "notes_meta": {
@@ -463,7 +457,7 @@
         "description": "",
         "description_meta": {
             "status": "todo",
-            "source": "Cette jeune elfe druide, enjouée et haute en couleurs vous demande de l'aide au Bosquet des Druides, et vous propose même de vous rejoindre pour mettre fin au règne de Faldorn. Elle possède de nombreux banters avec les différents PNJ du jeu.|FOR 14, DEX 14, CON 7, INT 12, SAG 18, CHA 12."
+            "source": "Cette jeune elfe druide, enjouée et haute en couleurs vous demande de l'aide au Bosquet des Druides, et vous propose même de vous rejoindre pour mettre fin au règne de Faldorn. Elle possède quelques banters avec les différents PNJ du jeu et est entièrement vocalisée en anglais.|FOR 14, DEX 14, CON 7, INT 12, SAG 18, CHA 12."
         },
         "notes": [],
         "notes_meta": {
@@ -480,11 +474,8 @@
         },
         "notes": [],
         "notes_meta": {
-            "status": "todo",
-            "source": [
-                "Notez qu'une grande partie de son contenu a été intégré dans [[37]] et [[1510]] du même auteur.",
-                "Ce mod a disparu de https://almrep.blogspot.com/p/almaterias-enhanced-smaller-locations.html"
-            ]
+            "status": "done",
+            "source": []
         }
     },
     {
@@ -566,11 +557,8 @@
         },
         "notes": [],
         "notes_meta": {
-            "status": "todo",
-            "source": [
-                "Notez que le portrait n'a pas été converti au standard des jeux EE.",
-                "Directement ajouté dans le mod [[456]]."
-            ]
+            "status": "done",
+            "source": []
         }
     },
     {
@@ -623,9 +611,7 @@
         "notes_meta": {
             "status": "todo",
             "source": [
-                "Pour le premier lien, il faut s'inscrire sur le forum arcanecoast pour pouvoir le télécharger.",
-                "Le second lien permet de télécharger le mod sans avoir à s'inscrire.",
-                "Le premier lien doit proposer une version russe contrairement au second, à vérifier qu'il s'agisse du même mod."
+                "Une traduction russe est présente [ici](https://mods.arcanecoast.ru/mod/amazon-kit)."
             ]
         }
     },
@@ -638,10 +624,8 @@
         },
         "notes": [],
         "notes_meta": {
-            "status": "todo",
-            "source": [
-                "À installer avant [[1141]]."
-            ]
+            "status": "done",
+            "source": []
         }
     },
     {
@@ -760,7 +744,7 @@
         "description": "",
         "description_meta": {
             "status": "todo",
-            "source": "Ce mod introduit une nouvelle raison pour laquelle le PJ tombe en disgrace à la fin de SoD et doit quitter la ville."
+            "source": "Ce mod introduit une nouvelle raison pour laquelle le PJ tombe en disgrâce à la fin de SoD et doit quitter la ville."
         },
         "notes": [],
         "notes_meta": {
@@ -773,7 +757,7 @@
         "description": "",
         "description_meta": {
             "status": "todo",
-            "source": "Ce mod fait partie d'une série de huit profils créés sur le vieux site IE customisation & add-ons : Apprentice, [[61]], [[271]], [[322]], [[362]], [[380]], [[428]] et [[1154]].|Celui-ci installe un profil d'expert en épées."
+            "source": "Des épéistes, hommes et femmes, qui parcourent le monde connu et étudient auprès de divers maîtres afin de perfectionner leur maîtrise de l'épée. Ils suivent un code d'honneur unique, un peu à l'image de celui des chevaliers ou des samouraïs, et mettent à profit leur rapidité, leur puissance et leurs techniques d'escrime singulières pour étourdir et anéantir leurs adversaires."
         },
         "notes": [],
         "notes_meta": {
@@ -786,7 +770,7 @@
         "description": "",
         "description_meta": {
             "status": "todo",
-            "source": "Ce mod est un peu particulier dans la mesure ou son code est \"open source\". Son auteur l'a laissé à la disposition d'autres modeurs pour le faire évoluer.|Aran Whitehand a des quêtes facultatives mineures avec une nouvelle zone, mais n'a pas d'armes spéciales ni d'objets évolutifs - sa spécialité est d'interagir avec les membres du groupe et de s'adapter aux situations. Pour lui, le travail est primordial, et son travail est d'accompagner le joueur. Il n'est pas réticent à devoir exécuter des ordres qui déforment la morale, bien qu'il déteste le faire. Il se liera d'amitié avec n'importe quel protagoniste de n'importe quelle race ou alignement, bien que la façon dont il réagira aux situations fera certainement savoir au joueur ce qu'il ressent. Homme rude, habitué au mercenariat, Aran peut être embauché comme scribe, comptable, mais aussi garde du corps. Son langage est rude, son approche peu raffinée. Et si vous ne l'aimez pas, il se fera un plaisir de vous dire exactement ce que vaut votre opinion.|C'est un combattant humain, double classable, afin qu'il puisse être bricoleur, tailleur, soldat, espion... tout ce dont votre groupe a besoin. En gros, un couteau suisse humain enrôlé pour l'amitié/les câlins. Il convient de noter que ce mod est conçu par des adultes pour des adultes et ne doit pas être installé à moins que vous ne soyez à l'aise avec les jurons fééruniens et la partie romance pour adultes."
+            "source": "Ce mod est un peu particulier dans la mesure ou son code est \"open source\". Son auteur l'a laissé à la disposition d'autres modeurs pour le faire évoluer.|Aran Whitehand a des quêtes facultatives mineures avec une nouvelle zone, mais n'a pas d'armes spéciales ni d'objets évolutifs - sa spécialité est d'interagir avec les membres du groupe et de s'adapter aux situations. Pour lui, le travail est primordial, et son travail est d'accompagner le joueur. Il n'est pas réticent à devoir exécuter des ordres qui déforment la morale, bien qu'il déteste le faire. Il se liera d'amitié avec n'importe quel protagoniste de n'importe quelle race ou alignement, bien que la façon dont il réagira aux situations fera certainement savoir au joueur ce qu'il ressent. Homme rude, habitué au mercenariat, Aran peut être embauché comme scribe, comptable, mais aussi garde du corps. Son langage est rude, son approche peu raffinée. Et si vous ne l'aimez pas, il se fera un plaisir de vous dire exactement ce que vaut votre opinion.|C'est un combattant humain, double classable, afin qu'il puisse être bricoleur, tailleur, soldat, espion... tout ce dont votre groupe a besoin. En gros, un couteau suisse humain enrôlé pour l'amitié/les câlins. Il convient de noter que ce mod est conçu par des adultes pour des adultes et ne doit pas être installé à moins que vous ne soyez à l'aise avec les jurons fééruniens et la partie romance pour adultes.|FOR 17, DEX 16, CON 15, INT 12, SAG 13, CHA 12."
         },
         "notes": [],
         "notes_meta": {
@@ -799,7 +783,7 @@
         "description": "",
         "description_meta": {
             "status": "todo",
-            "source": "Un nouveau druide humain, avec du contenu pour SoA et ToB. Ce personnage est présenté comme complexe dans ses opinions et croyances. Hédoniste, il peut s'intéresser aux PJ masculins comme féminins, et est relativement direct dans ses manières même s'il n'arrivera pas toujours à ses fins. Il a une aversion pour les morts-vivants et toutes les créatures non naturelles. Une nouvelle quête (chapitre 6) est également au programme, ainsi qu'une voie de l'amitié, des réactions à la quête du PJ, banters... Vous le rencontrerez durant la quête des esclavagistes au chapitre 2.|FOR 13, DEX 11, CON 13, INT 13, SAG 16, CHA 15."
+            "source": "Un nouveau druide humain proposant à la fois des dialogues d'amitié et une romance tout au long de SoA et TOB. Ce personnage est présenté comme un druide très complexe, sûr de lui, plein d'humour et hédoniste, qui ne se soucie guère d'autre chose que de lui-même et de son amour pour la nature. Il adore la forme humaine, tant masculine que féminine, et n'hésite pas à exprimer sans détour ce qu'il veut — même s'il ne parvient pas toujours à l'obtenir, à son grand dam. Il nourrit une haine passionnée envers les aberrations, les morts-vivants et tout ce qui s'écarte de l'ordre naturel des choses. Vous le rencontrerez au cours de la série de quêtes du chapitre 2.|FOR 13, DEX 11, CON 13, INT 13, SAG 16, CHA 15."
         },
         "notes": [],
         "notes_meta": {
@@ -812,7 +796,7 @@
         "description": "",
         "description_meta": {
             "status": "todo",
-            "source": "Ce mod adapte la classe de prestige d'Archer-mage de D&D3 comme profil de guerrier pour Baldur's Gate II. Réservé aux elfes, il permet de créer des flèches uniques dont la puissance augmente au fil des niveaux."
+            "source": "Ce mod adapte la [classe de prestige d'Archer-mage](https://www.d20srd.org/srd/prestigeClasses/arcaneArcher) de D&D3 comme profil de guerrier pour Baldur's Gate II. Ces guerriers elfiques mettent à profit leur talent inné pour la magie afin de compléter leur précision redoutable au tir. Les Archer-mages sont capables de créer des flèches spéciales qui leur permettent d'accomplir ce dont un combattant ordinaire est incapable."
         },
         "notes": [],
         "notes_meta": {
@@ -825,7 +809,7 @@
         "description": "",
         "description_meta": {
             "status": "todo",
-            "source": "Ce mod ajoute un nouveau profil dans le jeu : un guerrier ou un guerrier/mage spécialisé dans les attaques à distance et qui peut créer des flèches spéciales."
+            "source": "Maître des escouades elfiques, l'Archer-mage est un guerrier habile à utiliser la magie pour renforcer ses prouesses au combat. Au-delà des bois, les Archer-mages sont réputés dans des royaumes entiers pour leur précision surnaturelle à l'arc et leur capacité à imprégner leurs flèches de magie. En groupe, ils peuvent semer la terreur au sein d'une armée ennemie tout entière. Bien que les Archer-mages humains soient rares, les Elfes gardant leurs techniques secrètes pour eux, leur existence n'est pas pour autant inconnue."
         },
         "notes": [],
         "notes_meta": {
@@ -838,7 +822,7 @@
         "description": "",
         "description_meta": {
             "status": "todo",
-            "source": "Ce mod fait partie d'une série de huit profils créés sur le vieux site IE customisation & add-ons : [[56]], Arcane Fist, [[271]], [[322]], [[362]], [[380]], [[428]] et [[1154]].|Les Poings arcaniques sont un ancien ordre de sorciers de Faerûn, que l'on aperçoit rarement. Ils ne sont pas vraiment les maîtres du combat à mains nues, ni ceux des arts arcaniques, mais ils deviennent des adversaires redoutables lorsqu'ils combinent les deux. Dès leur plus jeune âge, ils apprennent les techniques nécessaires au combat à mains nues et acquièrent des pouvoirs mystiques. Ce sont généralement des solitaires qui ne se regroupent qu'avec leurs semblables, sauf en cas de grand danger où ils s'allient à des « étrangers ». Il existe trois sectes au sein des Poings arcaniques : l'Ordre de la Lumière, la Confrérie de Bakur et la Loi de la Mort."
+            "source": "Les Poings Arcaniques constituent un ancien ordre de sorciers de Féérune, que l'on aperçoit très rarement. Ils ne sont ni tout à fait des maîtres du combat à mains nues, ni des maîtres des arts arcaniques, mais la combinaison de ces deux disciplines fait d'eux des adversaires redoutables. Dès leur plus jeune âge, ils apprennent les techniques nécessaires au combat à mains nues et à maîtriser des pouvoirs mystiques. Ce sont généralement des solitaires qui ne se regroupent qu'avec leurs semblables, sauf en cas de grand danger où ils s'allient à des « étrangers ». Il existe trois sectes au sein des Poings Arcaniques : l'Ordre de la Lumière, la Confrérie de Bakur et la Loi de la Mort."
         },
         "notes": [],
         "notes_meta": {
@@ -851,7 +835,7 @@
         "description": "",
         "description_meta": {
             "status": "todo",
-            "source": "Ce mod ajoute 60 nouveaux objets à la série Baldur's Gate, dont beaucoup sont destinés aux mages, les plaçant dans des boutiques, des conteneurs et les inventaires des ennemis."
+            "source": "Ce mod ajoute 60 nouveaux objets à la série Baldur's Gate, dont beaucoup sont destinés aux mages, les plaçant dans des boutiques, des conteneurs et les inventaires des ennemis.|La plupart de ces objets disposent de nouveaux modèles BAM uniques, créés spécialement pour ce mod par l'artiste Moteelde."
         },
         "notes": [],
         "notes_meta": {
@@ -877,7 +861,7 @@
         "description": "",
         "description_meta": {
             "status": "todo",
-            "source": "Ce mod regroupe 3 petits mods créés par Icendoan :|- [[1980]] qui donne une peau de pierre permanente aux personnages, impactant radicalement les combats.|- #!Lightening : un composant délire qui installe une baguette se comportant comme un sac de contenance... ET oui, les fautes d'orthographe, ça craint...|- #!Brage ([[190]]) : ajoute Brage comme PNJ recrutable dans BG. Il est complètement silencieux, mais a une petite quête. Ce mod a été créé en 40 minutes pour fêter le 10e anniversaire de BG1."
+            "source": "Ce mod regroupe 3 petits mods créés par Icendoan :|- [[1980]] : donne une peau de pierre permanente aux personnages, impactant radicalement les combats.|- Wand of Lightening : un composant délire qui installe une baguette se comportant comme un sac de contenance... ET oui, les fautes d'orthographe, ça craint...|- [[190]] : ajoute Brage comme PNJ recrutable dans BG. Il est complètement silencieux, mais a une petite quête.|Ce mod a été créé en 40 minutes pour fêter le 10e anniversaire de BG1."
         },
         "notes": [],
         "notes_meta": {
@@ -890,7 +874,7 @@
         "description": "",
         "description_meta": {
             "status": "todo",
-            "source": "Ce mod ajoute un peu de piment à votre Antichambre. Son concept est simple : une fois que vous aurez gagné la possibilité d'aller dans votre Antichambre, vous remarquerez deux nouveaux PNJ à l'intérieur près de la porte de sortie, le maître de l'arène et le donneur de récompenses. Vous devrez accomplir plusieurs défis à l'intérieur de l'arène et gagner quelques récompenses."
+            "source": "Ce mod ajoute un peu de piment à votre Antichambre. Le principe est simple : une fois que vous aurez accédé à votre capacité Antichambre, vous remarquerez deux nouveaux PNJ à l'intérieur, près de la porte de sortie. Le Maître de l'arène et le Récepteur de récompenses. Vous DEVEZ avoir terminé le premier défi à l'intérieur de votre Antichambre avant de pouvoir accéder à l'arène. Une fois ce défi terminé, vous pouvez continuer dans l'arène. Vous commencez au niveau 1, premier combat. Vous devez terminer chaque combat pour débloquer le suivant. Une fois que vous aurez terminé un niveau entier, une récompense sera disponible via le Récepteur de récompenses."
         },
         "notes": [],
         "notes_meta": {
@@ -903,7 +887,7 @@
         "description": "",
         "description_meta": {
             "status": "todo",
-            "source": "En version bêta déjà jouable, ce mod fait partie d'un projet plus ambitieux, le The Mod for the Wicked. Combattante des tunnels demi-orque, Ariena est dotée d'une voix à la Angela Gossow d'Arch Enemy avec déjà pas mal de banters, d'une sorte de quête et d'un langage broken english amusant. Son petit dialogue avec Salvanas à la Couronne vaut le détour...|FOR 18, DEX 15, CON 17, INT 7, SAG 11, CHA 10."
+            "source": "Ce mod fait partie d'un projet plus ambitieux : `The Mod for the Wicked`. Combattante des tunnels demi-orque, Ariena est dotée d'une voix à la Angela Gossow d'Arch Enemy avec déjà pas mal de banters, d'une sorte de quête et d'un langage broken english amusant. Son petit dialogue avec Salvanas à la Couronne vaut le détour...|FOR 18, DEX 15, CON 17, INT 7, SAG 11, CHA 10."
         },
         "notes": [],
         "notes_meta": {
@@ -918,7 +902,7 @@
         "description": "",
         "description_meta": {
             "status": "todo",
-            "source": "Ce mod installe un kit de guerrier, l'Armiger. C'est un spécialiste du style de combat défensif. Faisant confiance à son armure, il bénéficie d'une classe d'armure et de capacités améliorées qui reposent sur les contre-attaques. Alors que les autres guerriers comptent sur la vitesse ou des parades astucieuses pour se défendre, l'Armiger crée son propre équipement de protection et l'améliore au fil du temps. Il peut se tenir devant des dizaines d'adversaires, confiant que son armure le protégera des coups."
+            "source": "Ce mod introduit dans le jeu un nouveau kit de guerrier appelé Armiger. Spécialiste du combat défensif, il bénéficie d'une classe d'armure et de capacités améliorées, qui reposent sur les contre-attaques. Alors que d'autres guerriers comptent sur leur vitesse ou sur des parades astucieuses pour se défendre, l'Armiger mise tout sur son armure. Les Armigers fabriquent eux-mêmes leur équipement de protection et l'améliorent au fil du temps. Ils peuvent affronter des dizaines d'adversaires, convaincus que leur armure les protégera de tout danger."
         },
         "notes": [],
         "notes_meta": {
@@ -944,7 +928,7 @@
         "description": "",
         "description_meta": {
             "status": "todo",
-            "source": "Ce mod ajoute une romance complète avec Nalia, y compris les dialogues de l'arbre de vie, l'enlèvement de Nalia par Bodhi et d'autres quêtes liées à l'amour. Il ajoute également de nouvelles quêtes et interactions avec les personnages. Il est recommandé d'avoir Minsc dans l'équipe..."
+            "source": "Ce mod ajoute une romance complète avec Nalia, comprenant les dialogues liés à l'Arbre de vie, l'enlèvement de Nalia par Bodhi et d'autres quêtes liées à la romance. Il ajoute également de nouvelles quêtes et interactions entre les personnages. Il est recommandé d'avoir Minsc dans l'équipe..."
         },
         "notes": [],
         "notes_meta": {
@@ -9810,7 +9794,7 @@
         "description": "",
         "description_meta": {
             "status": "todo",
-            "source": "Il s'agit d'une compilation de profils et de modifications de profils existants, basée largement sur les classes de prêtres (rôdeurs, druides). Il intègre [[1607]] qui modifie les profils de druides et en ajoute un également, le Sombrelien. Les profils Archer arcanique et guerrier Hellion sont également contenus dans ce mod.|Enfin, des changements pour les paladins et clercs déchus, les druides et une quête concernant la tour fortifiée de Kalah pour les personnages mauvais. Cette liste n'est pas exhaustive, car ce mod inclue également les ajustements de l'ancien mod [[1142]].|Lisez bien le readme pour vous familiariser avec tous ses composants."
+            "source": "Il s'agit d'une compilation de profils et de modifications de profils existants, basée largement sur les classes de prêtres (rôdeurs, druides). Il intègre [[1607]] qui modifie les profils de druides et en ajoute un également, le Sombrelien. Les profils [[1605]] et guerrier Hellion sont également contenus dans ce mod.|Enfin, des changements pour les paladins et clercs déchus, les druides et une quête concernant la tour fortifiée de Kalah pour les personnages mauvais. Cette liste n'est pas exhaustive, car ce mod inclue également les ajustements de l'ancien mod [[1142]].|Lisez bien le readme pour vous familiariser avec tous ses composants."
         },
         "notes": [],
         "notes_meta": {
@@ -11624,7 +11608,7 @@
         "description": "",
         "description_meta": {
             "status": "todo",
-            "source": "Ce mod modifie certains profils existants et en ajoute d'autres :|- guerrier : Archer arcanique (aussi doué avec son arc qu'avec la magie et possédant des qualités redoutables pour dissiper toutes les illusions), Hellion (adorant le Prince des Enfers, il peut invoquer de puissantes créatures démoniaques durant le combat) et Soldat.|- Ice Knight (rôdeur).|- Spell Weaver (sorcier entropiste).|- Wild Jester et Buffoon (bardes ou voleurs, au choix).|- Spellsword (guerrier/entropiste)."
+            "source": "Ce mod modifie certains profils existants et en ajoute d'autres :|- guerrier : [[1605]], Hellion (adorant le Prince des Enfers, il peut invoquer de puissantes créatures démoniaques durant le combat) et Soldat.|- Ice Knight (rôdeur).|- Spell Weaver (sorcier entropiste).|- Wild Jester et Buffoon (bardes ou voleurs, au choix).|- Spellsword (guerrier/entropiste)."
         },
         "notes": [],
         "notes_meta": {
@@ -22031,7 +22015,7 @@
         "description": "",
         "description_meta": {
             "status": "todo",
-            "source": "Un kit de guerrier agile à la vue perçante qui peut fabriquer des flèches du jeu vanilla et lancer des sorts de détection et de Vision véritable."
+            "source": "L'Archer Arcanique est un combattant capable d'utiliser la magie pour compléter ses compétences martiales. Maître de l'arc et apprenti magicien, l'archer figure parmi les meilleurs fabricants de flèches. Ses yeux perçants et sa vision améliorée font que l'Archer est difficilement trompé par les illusions hostiles."
         },
         "notes": [],
         "notes_meta": {
@@ -31013,6 +30997,19 @@
         "description_meta": {
             "status": "todo",
             "source": "Un mod qui ajoute des fonctionnalités liées à la métamagie, il s'inspire du mod [[768]] mais en se passant de [[348]]."
+        },
+        "notes": [],
+        "notes_meta": {
+            "status": "done",
+            "source": []
+        }
+    },
+    {
+        "id": 2287,
+        "description": "",
+        "description_meta": {
+            "status": "todo",
+            "source": "Une table de rééquilibrage des maîtrises d'armes."
         },
         "notes": [],
         "notes_meta": {
