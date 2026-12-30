@@ -2536,7 +2536,7 @@
     {
         "id": 71,
         "name": "AionZ's House Rules",
-        "description": "Cette collection de corrections et de modifications est l'œuvre d'ArtemiusI. Elle comporte divers composants offrant une plus grande variété de races ennemis, de possibilité de métamorphose pour les druides, de bonus de race, de constitution, et bien d'autres choses comme la possibilité pour les moines d'utiliser des bâtons, etc.",
+        "description": "Cette collection de corrections et de modifications comporte divers composants offrant une plus grande variété de races ennemis, de possibilité de métamorphose pour les druides, de bonus de race, de constitution, et bien d'autres choses comme la possibilité pour les moines d'utiliser des bâtons, etc.",
         "urls": [
             "https://theartisanbg.github.io/The-Artisans-Corner/housetweaks",
             "https://www.shsforums.net/topic/60105-artemius-house-tweaks-for-ee/",
@@ -2571,7 +2571,7 @@
     {
         "id": 72,
         "name": "Ascalon's Breagar",
-        "description": "Ce mod ajoute Breagar du clan Bardormar en tant que PNJ recrutable. D'alignement loyal bon, il dispose de son propre kit de forgeron nain. Le mod contient des dialogues, des créatures, des objets et des quêtes.|Pour BGT et EET, Breagar fonctionne comme un personnage continu tout au long de la trilogie. Il existe trois épilogues différents dans ToB selon les choix du joueur.|FOR 17, DEX 14, CON 19, INT 10, SAG 12, CHA 11.",
+        "description": "Ce mod ajoute Breagar du clan Bardormar en tant que PNJ recrutable. D'alignement loyal bon, il dispose de son propre kit de `Forgeron Nain`. Le mod contient des dialogues, des créatures, des objets et des quêtes.|Pour BGT et EET, Breagar fonctionne comme un personnage continu tout au long de la trilogie. Il existe trois épilogues différents dans ToB selon les choix du joueur.|FOR 17, DEX 14, CON 19, INT 10, SAG 12, CHA 11.",
         "urls": [
             "https://baldurs-gate.de/index.php?threads/44520/",
             "https://www.gibberlings3.net/forums/topic/29259-breagar-npc-mod-for-bg1-and-bgii-kerzenburgforum/",
@@ -2614,7 +2614,7 @@
     {
         "id": 73,
         "name": "Ascalon's Questpack",
-        "description": "Aussi appelé \"Les Serpents d'Abbathor 1ere partie et d'autres histoires\", ce mod regroupe plusieurs quêtes ou histoires secondaires qui se déroulent parallèlement à l'histoire de l'enfant de Bhaal. Certaines sont humoristiques, d'autres sont un peu plus tragiques. Certaines sont des énigmes, d'autres sont liées au combat. Certaines exigent des compétences diplomatiques, d'autres ne peuvent être résolues que par certaines races ou classes.",
+        "description": "Aussi appelé `Les Serpents d'Abbathor 1ere partie et autres histoires`, ce mod rassemble plusieurs quêtes secondaires ou récits qui se déroulent parallèlement à l'histoire de l'enfant de Bhaal. Certaines sont humoristiques, d'autres sont un peu plus tragiques. Certaines sont des énigmes, d'autres sont des combats. Certaines exigent une certaine diplomatie, d'autres sont spécifiques à certaines races ou classes.",
         "urls": [
             "https://www.baldurs-gate.de/index.php?threads/39286/",
             "https://forums.beamdog.com/discussion/69160",
@@ -2678,16 +2678,20 @@
         ],
         "authors": [
             "David Gaider",
-            "Shawne",
+            "Cuveronious",
+            "Quitch",
+            "Xyx",
+            "Spork",
+            "Vulgar Zildrah",
+            "Kensai Ryu",
+            "Wes Weimer",
+            "Miloch",
+            "White Agnus",
             "JediMindTrix",
-            "Turambar",
             "ALIENQuake",
             "DawidW",
-            "Wes Weimer",
-            "Cuv",
-            "White Agnus",
-            "Miloch",
-            "agb1"
+            "Turambar",
+            "Shawnee"
         ],
         "team": [],
         "notes": [],
@@ -2720,13 +2724,13 @@
     {
         "id": 75,
         "name": "Ashar NPC",
-        "description": "Ce mod ajoute un nouveau PNJ recrutable, la barbare demi-orque Ashar qui se trouve près de l'entrée de la Couronne de Cuivre, juste après la mort du propriétaire de la taverne, Lehtinan. Ayant subi l'esclavage, Ashar est une femme agressive, simple, mais aussi un peu confuse. N'hésitez pas à lui dire ce que vous voulez, lors de vos entretiens, il n'y a pas de réponses \"correctes\" ou \"incorrectes\". Cependant, n'oubliez pas que vos paroles et vos actes peuvent avoir un grand impact sur son caractère. Le mod propose environ 20 dialogues avec le personnage principal, une petite romance, ainsi que de nombreuses interactions, commentaires et plaisanteries avec tous les PNJ officiels.|FOR 17, DEX 17, CON 17, INT 10, SAG 10, CHA 8.",
+        "description": "Ce mod ajoute un nouveau PNJ recrutable, la barbare demi-orque nommée Ashar. Elle se trouve près de l'entrée de la Couronne de Cuivre, juste après la mort du propriétaire de la taverne, Lehtinan.|Ashar est une femme au caractère bien trempé, qui n'a pas la langue dans sa poche, mais qui est un peu perdue. N'hésitez pas à lui dire ce que vous voulez, lors de vos conversations, il n'y a ni bonnes ni mauvaises réponses. Cependant, n'oubliez pas que vos paroles et vos actes peuvent avoir un impact considérable sur son caractère. Le mod propose une vingtaine de dialogues avec le personnage principal, une romance modeste, ainsi que de nombreuses interactions, commentaires et plaisanteries avec tous les PNJ officiels.|FOR 17, DEX 17, CON 17, INT 10, SAG 10, CHA 8.",
         "urls": [
             "https://athkatla.cob-bg.pl/viewtopic.php?t=6982",
             "https://www.shsforums.net/topic/59654-mod-ashar-npc/",
             "https://www.gibberlings3.net/forums/topic/29185-npc-mod-ashar/",
             "https://forums.beamdog.com/discussion/68262",
-            "https://www.nexusmods.com/baldursgate2ee/mods/37/"
+            "https://www.nexusmods.com/baldursgate2ee/mods/37"
         ],
         "categories": [
             "PNJ recrutable"
@@ -2734,7 +2738,8 @@
         "games": [
             "BG2",
             "BGT",
-            "BG2EE"
+            "BG2EE",
+            "EET"
         ],
         "authors": [
             "Pustak Stropowy"
@@ -2753,19 +2758,24 @@
             "stable"
         ],
         "last_update": "2021-08-15",
-        "compatibilities": {},
+        "compatibilities": {
+            "requires": [
+                "ToB"
+            ]
+        },
         "tp2": "AsharNPC"
     },
     {
         "id": 76,
         "name": "Ashes of Embers",
-        "description": "Ce mod réunit quelques unes des idées des projets d'un mod finalement abandonné, \"Embers of Empires\". Il introduit les changements suivants dans le jeu :|- Possibilité pour toutes les classes de personnages d'utiliser n'importe quel type d'arme (ainsi, un prêtre pourra utiliser une épée, mais seul un paladin pourra utiliser Carsomyr).|- Diminution de la durée de Peaux de pierre/fer.|- Augmentation de la RM des Tueurs de magiciens (8 % + 4 / niveau).|- 7 nouveaux profils : 6 de de prêtre (de dieux provenant d'un autre univers que Féérune : Prêtre de Cathoun, Prêtre de Lahan-Riyashal, Prêtre d'Oron, Prêtre de Thieron, Prêtre d'Uulix et Prêtre de Yathar) et un de guerrier (Combattant des tunnels).|- De nouvelles armures (écailles, à bandes, harnois de guerre) disponibles chez un marchand sur la Promenade de Waukyne, et armes (bolas, katars et javelots).|- Possibilité pour les humains de jouer un multi-classé.|- Nouvelles restrictions de Force et de Dextérité pour utiliser les armes.|- Attribuer de nouvelles spécialisations martiales à Anomen (épée longue, lance, arbalète), Keldorn (lance remplace arbalète) et Viconia (arbalète, fléau, style Arme à une main, cimeterre et épée courte).",
+        "description": "Ce mod réunit quelques unes des fonctionalités initialement prévues pour le mod, `Embers of Empires`. Il introduit les changements suivants au jeu :|- Utilisation universelle des armes : possibilité pour toutes les classes de personnages d'utiliser n'importe quel type d'arme (ainsi, un clerc pourra utiliser une épée, mais seul un paladin pourra utiliser Carsomyr).|- Les sorts Peaux de pierre/fer ont été affaiblis et leur durée est désormais de 4 rounds.|- 7 nouveaux kits : 6 de clerc (issus des dieux provenant d'Embers of Empires : Prêtre de Cathoun, Prêtre de Lahan-Riyashal, Prêtre d'Oron, Prêtre de Thieron, Prêtre d'Uulix et Prêtre de Yathar) et un de guerrier (Combattant des tunnels).|- De nouvelles armures (écailles, à bandes, harnois de guerre) disponibles chez un marchand sur la Promenade de Waukyne, et armes (bolas, katars et javelots).",
         "urls": [
+            "https://forums.pocketplane.net/index.php?board=5.0",
             "https://www.pocketplane.net/ashes-of-embers/"
         ],
         "categories": [
             "Kit",
-            "Gameplay"
+            "Objet"
         ],
         "games": [
             "BG2",
@@ -2788,7 +2798,7 @@
         "status": [
             "stable"
         ],
-        "last_update": "2008-01-01",
+        "last_update": "2008-01-21",
         "compatibilities": {},
         "tp2": "AshesofEmbers"
     },
@@ -2835,8 +2845,9 @@
     {
         "id": 78,
         "name": "Assassinations",
-        "description": "Envie de faire rejaillir la partie la plus sombre de votre âme d'enfant de dieu du meurtre ? Ce mod est fait pour vous ! Avec une dizaine de nouvelles quêtes visant à éprouver vos capacités de tueur froid, vous aurez de quoi assouvir vos pulsions d'attaque sournoise les plus sinistres... Vous aurez également la possibilité, pour les personnages masculins, de romancer Lynn, une voleuse qui vous mandatera lors de vos missions...",
+        "description": "Devenez d'un des meilleurs assassins d'Athkatla !|Ce mod comprend dix missions et plusieurs quêtes secondaires réparties tout au long de la partie Shadows of Amn du jeu. Il offre aux joueurs l'occasion d'explorer le côté obscur de la nature de leur personnage – de marcher plus pleinement sur les traces de Bhaal.|Vos cibles potentielles vont d'un prêtre corrompu à un agent des Ménestrels ; vous rencontrerez aussi bien des membres du Conseil des Six que des habitants des bas-fonds. Vous pourrez faire preuve de pitié ou de loyauté, trahir, tromper et être trompé, passer en jugement ou vous en sortir indemne.",
         "urls": [
+            "https://forums.pocketplane.net/index.php/board,90.0.html",
             "https://www.pocketplane.net/assassinations/",
             "https://github.com/Pocket-Plane-Group/Assassinations"
         ],
@@ -2850,8 +2861,7 @@
             "EET"
         ],
         "authors": [
-            "Kulyok",
-            "jastey"
+            "Kulyok"
         ],
         "team": [],
         "notes": [],
@@ -2944,8 +2954,8 @@
     },
     {
         "id": 81,
-        "name": "Au service d'Oghma",
-        "description": "Thot a développé un petit mod sympathique qui ajoute une quête, donnée par un moine du temple d'Oghma, dans les Docks.",
+        "name": "A Quest in the service of Oghma",
+        "description": "Le mod commence au temple d'Oghma, où un nouveau moine vous attend et vous propose une petite quête, qui peut vous apporter des pouvoirs supplémentaires.|Quelques PNJ peuvent faire des commentaires.",
         "urls": [
             "https://www.baldursgateworld.fr/viewtopic.php?t=24078",
             "https://github.com/Plutonium-X/Quete_Oghma"
@@ -2963,9 +2973,7 @@
             "Thot"
         ],
         "team": [],
-        "notes": [
-            "Choisissez le lien github pour la version BG2EE/EET."
-        ],
+        "notes": [],
         "translation_state": "auto",
         "safe": 2,
         "languages": [
@@ -2986,9 +2994,9 @@
     {
         "id": 82,
         "name": "Auden NPC",
-        "description": "Ce mod ajoute un nouveau PNJ recrutable, Auden, un moine loyal neutre, que vous pouvez recruter dans la Couronne de Cuivre, caché dans la fumerie d'opium. Si vous ne voulez pas qu'il se joigne à vous, demandez-lui de vous parler d'Athkatla...|FOR 15, DEX 18, CON 17, INT 13, SAG 17, CHA 8.",
+        "description": "Auden est un moine loyal neutre sans kit d'Aglarond qui a longtemps combattu Thay avant d'opter pour un mode de vie plus contemplatif. C'est du moins ce qu'il prétend... Il gagne des compétences spéciales au fil des niveaux. Il possède sa propre voix.|Vous le trouverez dans la fumerie d'opium de la Couronne de Cuivre située au bout du couloir menant aux enclos d’esclaves, à côté du passage secret vers les égouts. Si vous ne souhaitez pas qu’il se joigne à vous, vous pouvez lui poser quelques questions en passant sur Athkatla.|FOR 15, DEX 18, CON 17, INT 13, SAG 17, CHA 8.",
         "urls": [
-            "https://www.shsforums.net/topic/50833-auden-npc-monk-mod-for-bg2soa/#entry544318",
+            "https://www.shsforums.net/topic/50833-auden-npc-monk-mod-for-bg2soa/",
             "https://github.com/Spellhold-Studios/Miscellaneous/raw/refs/heads/main/mods/Auden-BG2-Mod-v1.3c.zip"
         ],
         "categories": [
@@ -2999,7 +3007,7 @@
             "BGT"
         ],
         "authors": [
-            "Danzig"
+            "Pop"
         ],
         "team": [],
         "notes": [],
@@ -3018,7 +3026,7 @@
     {
         "id": 83,
         "name": "Aura NPC",
-        "description": "Ce mod vous permet de recruter la gnome Aurelia Minerva Eveline Glimmershine. Dans BG1, vous la trouverez dans le centre de Bérégost, dans BG2 vous la trouverez dans la Promenade de Waukyne après avoir participé à un évènement dans la maison de Jan. En tant qu'artificier (profil de voleur), Aura peut modifier certains objets magiques que le groupe acquiert au cours de son voyage.|Gentille et idéaliste dans l'âme, elle peut être plutôt timide et inepte socialement lorsqu'elle interagit avec des étrangers, mais elle devient facilement enthousiaste et excitable lorsque le sujet s'écarte de ses domaines d'expertise, étant capable de parler ou (plus probablement) de faire la leçon aux autres pendant des heures. Aura est généralement amicale, faisant au moins un effort pour se lier avec tous ses compagnons de voyage, avec plus ou moins de succès. Elle approuve l'innovation, la recherche de connaissances et l'utilisation de ses talents pour aider les autres. Par conséquent, elle convient mieux aux parties d'alignement bon, bien qu'elle puisse suivre n'importe quel PC d'un niveau au moins moyen.|Un PC féminin de n'importe quelle race peut flirter avec Aura. Un PC compatible gagne des options de dialogue romantique pendant ses discussions d'amitié, mais il n'y a pas de romance.|Dans SoD, Aura peut commencer une romance avec une femme non maléfique de n'importe quelle race avec au mois 12 d'intelligence et 10 de charisme. Elle est généralement affectueuse et répondra amicalement à un partenaire qui est amical, intelligent et prêt à écouter. D'un autre côté, elle est prompte à s'éloigner si le PC ne montre aucun signe d'intérêt, et les réponses brutales sont promptes à la faire fuir.|FOR 8, DEX 16, CON 13, INT 19, SAG 14, CHA 15.",
+        "description": "Aura Glimmershine est une jeune gnome artificière et inventrice, d'alignement loyal bon, originaire de la nation insulaire de Lantan. Elle est gentille et idéaliste dans l'âme ; bien qu'elle puisse se montrer plutôt timide et maladroite en société lorsqu'elle interagit avec des inconnus, elle devient rapidement enthousiaste et passionnée dès que la conversation aborde ses domaines d'expertise. Aura utilise le kit de voleur-artisan personnalisé : bien qu'il ne soit pas adapté au combat direct, il est spécialisé dans diverses formes d'utilité telles que les pièges, l'alchimie et quelques prouesses magiques uniques.|Dans BG1, on peut la trouver sur la place principale de Beregost ; dans SoD, elle se trouve dans la forêt de Coast Way ; dans BG2, on peut la rencontrer en se rendant d'abord chez les Jansen dans les Bas-Quartiers, puis en quittant ce quartier après avoir assisté à un certain événement.|En tant qu'artificière (kit de voleur), Aura est spécialisée dans les pièges et dépense de l'or pour créer des objets consommables.|Ce mod contient du contenu romantique destiné aux personnages féminins. Dans Baldur's Gate I, il est possible de flirter avec elle, mais bien qu'il y ait des répliques supplémentaires dans ses dialogues pour les personnages compatibles, il n'y a pas de contenu exclusif.|Dans SoD, elle peut entamer une histoire d'amour avec une femme non mauvaise de n'importe quelle race ayant au moins 12 en Intelligence et 10 en Charisme. Elle est généralement affectueuse et réagira avec bienveillance face à un partenaire amical, intelligent et à l'écoute. En revanche, elle prendra rapidement ses distances si le personnage ne montre aucun signe d'intérêt, et des réponses froides auront vite fait de la rebuter.|BG1: FOR 8, DEX 16, CON 13, INT 19, SAG 14, CHA 15.|BG2: FOR 8, DEX 16, CON 13, INT 19, SAG 16, CHA 15.",
         "urls": [
             "https://theartisanbg.github.io/The-Artisans-Corner/aura-npc",
             "https://forums.beamdog.com/discussion/65891",
@@ -3052,9 +3060,10 @@
     },
     {
         "id": 84,
-        "name": "Auramaster Druid Kit",
-        "description": "Ce mod ajoute un profil de druide assez puissant qui peut utiliser l'énergie magique flottant dans la nature pour lancer des sorts plus rapidement et plus fréquemment. Il peut aussi lancer des sorts profanes et divins non disponibles pour les autres druides.",
+        "name": "Auramaster Kit",
+        "description": "Ce kit de druide possède la capacité particulière d'utiliser l'aura magique et l'énergie qui se diffusent et flottent dans la nature, ce qui leur permet de composer et de lancer des sorts plus rapidement et plus fréquemment que les lanceurs de sorts ordinaires. Ils peuvent également lancer des sorts qui ne sont pas accessibles aux autres druides. À bas niveau, ces sorts supplémentaires ne seront que des duplicatas de sorts de clercs et de mages, mais à haut niveau, ils pourront également lancer un certain nombre de sorts entièrement nouveaux.",
         "urls": [
+            "https://forums.blackwyrmlair.net?topic=2863",
             "https://baldur.cob-bg.pl/node/893",
             "https://github.com/Plutonium-X/KIT_Auramaster"
         ],
@@ -3073,9 +3082,7 @@
             "Sikret"
         ],
         "team": [],
-        "notes": [
-            "La version EE est disponible via le second lien."
-        ],
+        "notes": [],
         "translation_state": "auto",
         "safe": 2,
         "languages": [
@@ -3090,14 +3097,18 @@
             "stable"
         ],
         "last_update": "2024-10-27",
-        "compatibilities": {},
+        "compatibilities": {
+            "requires": [
+                "ToB"
+            ]
+        },
         "embedded_in": 530,
         "tp2": "AMDK"
     },
     {
         "id": 85,
         "name": "Auren Aseph NPC Mod for BG2",
-        "description": "Auren est une jeune humaine, guerrière, d'alignement neutre bon, originaire de Bérégost. On la trouve à l'intérieur de la Couronne de Cuivre, mais elle n'apparaît pas si le PJ est d'alignement mauvais, et disparaît pour de bon si on la vire du groupe. Auren a une romance gay avec Nalia si vous avez celle-ci dans l'équipe, et une quête personnelle. Elle commence la partie avec des compétences en combat à deux armes, épée longue et épée courte. Mod avec voix et musique personnalisée.|FOR 16, DEX 15, CON 16, INT 13, SAG 12, CHA 15.",
+        "description": "Auren Aseph est une jeune combattante pleine d'enthousiasme originaire de Beregost. Fille d'un marchand de la classe moyenne et de son épouse, elle a grandi en devenant une jeune fille au caractère bien trempé. Elle rejoindra votre groupe, vous offrira son amitié et entamera une histoire d'amour avec Nalia si celle-ci fait partie de votre groupe.|Vous la trouverez à l'intérieur de la Couronne de Cuivre, mais elle n'apparaîtra pas si votre personnage a un alignement mauvais. Tous ses dialogues sont doublés.|FOR 16, DEX 15, CON 16, INT 13, SAG 12, CHA 15.",
         "urls": [
             "https://www.gibberlings3.net/mods/npcs/auren/",
             "https://github.com/Gibberlings3/AurenAseph"
@@ -3136,14 +3147,15 @@
     {
         "id": 86,
         "name": "Auril's Bane",
-        "description": "Cet énorme mod combine les deux anciens mods Project Auril et Winter's Bane. Il ajoute un tas d'objets, de sorts et de créatures, quelques quêtes et de nouvelles fonctionnalités et correctifs.|Évitez son composant `Correction d'IWD par Grog` en faveur de [[522]]. Par ailleurs, le composant principal possède également sa propre version de la quête `la Voix de Durdel Anatha`, ce qui le rend incompatible avec le composant du même nom du mod [[1158]].",
+        "description": "Ce mod combine les deux anciens mods Project Auril et Winter's Bane. Il ajoute un tas d'objets, de sorts, de scripts, une nouvelle quête et une nouvelle rencontre, enfin de nouvelles fonctionnalités et correctifs.|Évitez son composant `Correction d'IWD par Grog` en faveur de [[522]]. Par ailleurs, le composant principal possède également sa propre version de la quête `la Voix de Durdel Anatha`, ce qui le rend incompatible avec le composant du même nom du mod [[1158]].",
         "urls": [
+            "https://www.shsforums.net/topic/9024-aurils-bane-released/",
             "https://sorcerers.net/community/resources/530/"
         ],
         "categories": [
-            "Quête",
             "Objet",
-            "Sort"
+            "Sort",
+            "Patch non officiel"
         ],
         "games": [
             "IWD"
@@ -3175,7 +3187,7 @@
     {
         "id": 87,
         "name": "Auror Kit for the Ranger Class",
-        "description": "Ce mod ajoute une archère unique avec une habilité exceptionnelle de contrôle de la glace et de l'hiver.",
+        "description": "Une rôdeuse plutôt singulière, compétente à l'arc et dotée d'une faculté remarquable pour contrôler les éléments associer à la glace et aux forces de l'hiver. Bien qu'on la prenne généralement pour une prêtresse d'Auril, l'Auror ne partage pas les tendances destructrices de la Fille du Gel et ses adeptes, au contraire elle applique rigoureusement la voie solitaire d'un dragon d'argent inconnue, connu pour être son hégémon.|Entraîné à développer son agilité, l'Auror est particulièrement rapide et précise dans ses mouvements, mais cette caractéristique tient davantage de la nécessité que du privilège, car le long chemin à parcourir pour devenir Auror est éprouvant et affaiblit le corps. Mais cela ne l'empêche pas d'aider ceux qui sont dans le besoin. C'est une protectrice énigmatique de tout ce qui est bon en ce monde, mais aussi une glaciale et impitoyable ennemie de ceux qui empruntent la voie du mal.",
         "urls": [
             "https://www.shsforums.net/topic/37463-auror-kit-for-the-ranger-class/",
             "https://github.com/The-Gate-Project/A4Auror"
@@ -3204,7 +3216,11 @@
             "stable"
         ],
         "last_update": "2026-05-27",
-        "compatibilities": {},
+        "compatibilities": {
+            "requires": [
+                "ToB"
+            ]
+        },
         "tp2": "A4Auror"
     },
     {
@@ -3212,6 +3228,7 @@
         "name": "Aurora NPC for BG2:TOB",
         "description": "La célèbre Aurora du mod [[89]] peut désormais vous rejoindre dans votre quête dans ToB ! Dans ToB, vous pourrez désormais la convoquer dans l'Antichambre afin qu'elle combatte à vos côtés. Aurora est une guerrière éclairée qui joutera avec passion les enfants de Bhaal. Elle ne semble pas regretter d'avoir été rappelée à sa « retraite » pour jouer un rôle plus actif. De nombreuses interjections, des banters et des dialogues avec le PJ sont au programme de la version ToB de ce mod.|FOR 15, DEX 16, CON 15, INT 12, SAG 10, CHA 13.",
         "urls": [
+            "https://www.shsforums.net/forum/418-auroras-shoes/",
             "https://github.com/Spellhold-Studios/Aurora-NPC"
         ],
         "categories": [
@@ -3267,9 +3284,7 @@
             "Sampsca"
         ],
         "team": [],
-        "notes": [
-            "Choisissez le dernier lien github pour la version EE."
-        ],
+        "notes": [],
         "translation_state": "auto",
         "safe": 2,
         "languages": [
@@ -3365,7 +3380,7 @@
     {
         "id": 92,
         "name": "AutoDescription",
-        "description": "AutoDescription est un mod, pour BG2, BGT, BGEE, BG2EE et EET, développé sur La Couronne de Cuivre, qui génère et remplace automatiquement la description \"technique\" des objets et des sortilèges.||Cela comporte plusieurs avantages:|- Les descriptions sont normalisées, ce qui les rend plus facile à lire- La description s'adapte aux éventuelles modifications réalisées par les mods et les harmonise avec le reste du jeu- En comparant les descriptions avant/après, on peut détecter d'éventuels bugs, erreurs ou incompatibilités entre mods et sur le jeu de base.- Si des mods non-traduits sont installés, les statistiques des objets de ces mods seront automatiquement traduites et harmonisées.||À l'origine, ce mod a été pensé pour être utilisé par les joueurs, en étant installé après tous les mods ajoutant ou altérant des objets.En effet, AutoDescription s'adapte à tous les mods installés par l'utilisateur, si les capacités de certains objets sont altérées, celles-ci seront mises à jour afin que leur description corresponde à la réalité et dans votre langue d'origine.||[En pratique, il s'avère qu'AutoDescription peut aussi être utilisé dans le développement de mods, à divers niveaux...](https://github.com/Selphira/AutoDescription/blob/master/readme.md)||Côté traducteurs, il permet de traduire automatiquement les statistiques contenues dans les descriptions de la plupart des objets, évitant ainsi une tâche souvent pénible et redondante.||Côté développeurs, il peut mettre en évidence certains problèmes, incohérences ou bugs dans les objets en traduisant les effets avec fiabilité. A cet effet, quelques erreurs et avertissements sont remontés dans un fichier de log. Le mod n'étant pas destiné à cela à la base, la liste des erreurs remontées par ce biais est encore faible, mais elle s'étoffera au fil du temps.",
+        "description": "AutoDescription est un mod qui génère et remplace automatiquement la description technique des objets et des sortilèges.||Cela comporte plusieurs avantages:|- Les descriptions sont normalisées, ce qui les rend plus facile à lire|- La description s'adapte aux éventuelles modifications réalisées par les mods et les harmonise avec le reste du jeu|- En comparant les descriptions avant/après, on peut détecter d'éventuels bugs, erreurs ou incompatibilités entre mods et sur le jeu de base.|- Si des mods non-traduits sont installés, les statistiques des objets de ces mods seront automatiquement traduites et harmonisées.||En pratique, il s'avère qu'AutoDescription peut aussi être utilisé dans le développement de mods, à divers niveaux...||Côté traducteurs, il permet d'automatiser la traduction des statistiques contenues dans la majorité des descriptions d'objets, évitant une tâche fastidieuse et répétitive.||Côté développeurs, il peut mettre en évidence certains problèmes, incohérences ou bugs dans les objets, en traduisant et harmonisant les effets.|Des erreurs et avertissements sont également consignés dans un fichier de log.",
         "urls": [
             "https://www.baldursgateworld.fr/viewtopic.php?t=33168",
             "https://www.gibberlings3.net/forums/topic/36297-autodescription/",
@@ -3402,7 +3417,7 @@
     {
         "id": 93,
         "name": "AutoRest",
-        "description": "Ce petit mod bien pratique permet de simuler un repos sans avoir besoin de dormir 8 h. Vous pouvez bien évidemment choisir la qualité du repos. Désormais, il peut aussi rendre les pj immortels.",
+        "description": "Ce petit mod bien pratique permet de simuler un repos sans avoir besoin de dormir 8 heures. Vous pouvez bien évidemment choisir la qualité du repos. Une option permet aussi de ne plus avoir à gérer la mort des joueurs.",
         "urls": [
             "https://www.baldursgateworld.fr/viewtopic.php?t=33320",
             "https://forums.beamdog.com/discussion/73318",
@@ -3548,10 +3563,10 @@
     {
         "id": 97,
         "name": "Azure NPC Romance",
-        "description": "Azure est une druidesse accompagnée de son loup, Sharo, qui la suit partout. Elle dispose d'un profil particulier, Allié de la nature. Bien qu'encore en version bêta, ce mod est déjà jouable et semble prometteur. Malheureusement, son développement est à l'arrêt depuis un moment.|FOR 13, DEX 17, CON 14, INT 11, SAG 16, CHA 16.",
+        "description": "Azure est une druidesse qui a pour compagnon un loup protecteur, Sharo, qui la suit partout où elle va. Elle dispose d'un nouveau kit : Allié de la nature. Vous la trouverez dans la zone du Bosquet des druides, mais uniquement si vous en êtes aux chapitres 2 ou 3.|FOR 13, DEX 17, CON 14, INT 11, SAG 16, CHA 16.",
         "urls": [
-            "http://balduran.blackwyrmlair.net/",
-            "http://forums.blackwyrmlair.net/index.php?showtopic=1220"
+            "https://balduran.blackwyrmlair.net",
+            "https://forums.blackwyrmlair.net?showtopic=1220"
         ],
         "categories": [
             "PNJ recrutable"
@@ -3573,8 +3588,12 @@
         "status": [
             "beta"
         ],
-        "last_update": "2005-09-01",
-        "compatibilities": {},
+        "last_update": "2005-09-08",
+        "compatibilities": {
+            "requires": [
+                "ToB"
+            ]
+        },
         "tp2": "azure"
     },
     {
@@ -3612,9 +3631,9 @@
     {
         "id": 99,
         "name": "HD GUI",
-        "description": "Inspiré par [[1020]], ce mod d'interface graphique bénéficie d'un support 16:9 indispensable et tenter de préserver autant que possible les éléments graphiques du jeu dans leur forme originale.|1. Tous les menus ont été centrés sur leur résolution d'origine de 640x480 pour toutes les vues du jeu, sauf à l'écran de jeu, où il est à 1280x720.|2. Les éléments de l'interface graphique en bas de l'écran ont été centrés et les largeurs des fenêtres de texte et de message ont été redimensionnées à 800 pixels pour une lecture plus facile.|3. Les nouvelles fenêtres de texte et de message (éléments de l'interface graphique du bas pendant la lecture) utilisent une police personnalisée, ressemblant à la police d'origine, créée à l'aide d'un générateur de bam et modifiée pour obtenir un espacement correct entre les lignes. De petits ajustements de hauteur des champs de texte qui utilisent la nouvelle police ont été effectués pour permettre au texte de s'afficher correctement dans tous les champs. Tous les autres éléments de texte du jeu sont laissés intacts et utilisent les polices d'origine.",
+        "description": "Inspiré par [[1020]], ce mod d'interface graphique bénéficie d'un support 16:9, qui faisait cruellement défaut, et s'efforce de préserver autant que possible les éléments graphiques du jeu dans leur forme originale.|1. Tous les menus ont été centrés sur leur résolution d'origine de 640x480 pour toutes les vues du jeu, sauf à l'écran de jeu, où il est à 1280x720.|2. Les éléments de l'interface graphique en bas de l'écran ont été centrés et les largeurs des fenêtres de texte et de message ont été redimensionnées à 800 pixels pour faciliter la lecture.|3. Les nouvelles fenêtres de texte et de messages (éléments de l'interface graphique du bas pendant la lecture) utilisent une police personnalisée, ressemblant à la police d'origine, créée à l'aide d'un générateur de bam et modifiée pour obtenir un interligne correct. De petits ajustements de hauteur ont été apportés aux champs de texte utilisant la nouvelle police pour permettre au texte de s'afficher correctement dans tous les champs. Tous les autres éléments de texte du jeu restent inchangés et utilisent les polices d'origine.",
         "urls": [
-            "https://www.nexusmods.com/baldursgate/mods/40/"
+            "https://www.nexusmods.com/baldursgate/mods/40"
         ],
         "categories": [
             "Interface"
@@ -3643,7 +3662,7 @@
     {
         "id": 100,
         "name": "Baldur's Gate Romantic Encounters Modification",
-        "description": "Si vous êtes peu satisfait par les interactions disponibles dans BG1, ce mod devrait vous combler. C'est le pendant de son homonyme [[1289]].|Il ajoute de nombreuses possibilités de romance passagère ou plus intense avec des personnages non recrutables du jeu, aussi bien pour les hommes que pour les femmes, avec parfois des mini-quêtes à la clé. Attention : une partie de ce mod est à contenu \"adulte\".",
+        "description": "Ce mod vise à enrichir BG1 de rencontres romantiques, de dialogues intenses, de dîners privés inattendus, de traces romantiques d'une époque révolue, ainsi que de véritables quêtes tournant toutes autour de l'amour véritable, qu'il soit comblé ou non. Il propose également des rencontres permettant au personnage de se détendre rapidement, bien sûr, que ce soit avec des compagnes rémunérées ou des inconnus consentants. Pour certaines rencontres, le personnage devra se ressaisir, car il risque de se retrouver dans l'embarras s'il ne s'arrête pas à temps.",
         "urls": [
             "https://www.gibberlings3.net/mods/npcs/bg-romantic-encounters/",
             "https://baldurs-gate.de/index.php?threads/43473/",
@@ -4300,7 +4319,7 @@
         "description": "Ce mod modifie les écrans de menu.",
         "urls": [
             "http://www.blackwyrmlair.net/~chevar/guimod1.html",
-            "http://forums.blackwyrmlair.net/index.php?showtopic=742"
+            "https://forums.blackwyrmlair.net?showtopic=742"
         ],
         "categories": [
             "Interface"
@@ -4362,8 +4381,8 @@
         "name": "BG2 Improvements",
         "description": "Ce mod ajoute 2 nouveaux profils (le Voleur fidèle et l'Homme brûlant, un profil de guerrier), un nouveau magasin (accessible à l'aide d'un parchemin que l'on trouve sur la Promenade de Waukyne), modifie plusieurs règles (caractéristiques des races, armes utilisables par tous...), améliore le Donjon d'Irenicus, ajoute quelques nouvelles rencontres et une mini-quête à la fin de SoA.",
         "urls": [
-            "http://balduran.blackwyrmlair.net/",
-            "http://forums.blackwyrmlair.net/index.php?showtopic=1219"
+            "https://balduran.blackwyrmlair.net",
+            "https://forums.blackwyrmlair.net?showtopic=1219"
         ],
         "categories": [
             "Gameplay"
@@ -6019,7 +6038,7 @@
         "name": "Bestial Animations",
         "description": "Ce très vieux mod permettait de contourner la contrainte du moteur du jeu qui disposait d'un nombre limité d'animations de créatures qu'il pouvait utiliser. Il ajoutait donc de nombreuses animations des jeux IWD, IWD2 et BG1 dans BG2. Cependant, sa nature très technique (en gros, il utilisait les armes dont les créatures étaient équipées pour modifier leur apparence) le rend difficile à utiliser.",
         "urls": [
-            "http://forums.blackwyrmlair.net/index.php?showforum=65",
+            "https://forums.blackwyrmlair.net?showforum=65",
             "http://dragonshoard.blackwyrmlair.net/bwl_mods_download.php?mod=15",
             "https://america.iegmc.com/galactygon/LC_BestialAnimP1V1.exe"
         ],
@@ -9741,7 +9760,7 @@
         "name": "Cursed Items Revision",
         "description": "Ce mod modifie légèrement les caractéristiques de certains objets maudits, en ajoute quelques-uns et modifie certaines descriptions de manière plus ou moins humoristique. L'auteur préconisant d'en révéler le moins possible, nous n'en diront pas plus...",
         "urls": [
-            "http://forums.blackwyrmlair.net/index.php?showtopic=4321"
+            "https://forums.blackwyrmlair.net?showtopic=4321"
         ],
         "categories": [
             "Objet"
@@ -13269,7 +13288,7 @@
         "name": "Enhanced Creatures for BG1Tutu",
         "description": "Ce mod a pour ambition de rendre le jeu plus difficile en augmentant les caractéristiques des créatures et en les dotant de scripts intelligents.",
         "urls": [
-            "http://forums.blackwyrmlair.net/index.php?showforum=91",
+            "https://forums.blackwyrmlair.net?showforum=91",
             "http://dragonshoard.blackwyrmlair.net/download.php"
         ],
         "categories": [
@@ -13577,7 +13596,7 @@
         "description": "Dans BG2, l'Imoen avec lequel vous commencez à jouer dans le donjon d'Irenicus n'est pas l'Imoen que vous retrouvez dans Spellhold. C'est très ennuyeux. Ce mod transporte l'Imoen du début dans Spellhold avec une mise à niveau de ses XP lors de la réintégration.",
         "urls": [
             "https://www.gibberlings3.net/forums/topic/27713-eternal-imoen/",
-            "http://forums.blackwyrmlair.net/index.php?showtopic=5272"
+            "https://forums.blackwyrmlair.net?showtopic=5272"
         ],
         "categories": [
             "PNJ (autre)"
@@ -15369,7 +15388,7 @@
         "name": "Game Over Only on Party Dead",
         "description": "CHARNAME est loin d'être votre atout le plus solide, et vous en avez ras le bol de devoir recharger chaque fois qu'il mord la poussière ? Avec ce mod, vos compagnons continueront la lutte en dépit de l'état cadavérique de l'enfant de Bhaal. La fin de la partie n'est sifflée que lorsque l'ensemble de votre groupe a été décimé par l'ennemi.|Quand le protagoniste principal est éliminé du combat (quand ses points de vie sont de 1 ou moins), tout repose sur le reste de l'équipe : soit ils gagnent la bataille, permettant au héros de les rejoindre ensuite, soit la partie prend réellement fin. Dans le premier cas, il n'est pas nécessaire de ramener le personnage principal à la vie, mais notez que sa condition physique sera critique !",
         "urls": [
-            "http://forums.blackwyrmlair.net/index.php?showtopic=4953"
+            "https://forums.blackwyrmlair.net?showtopic=4953"
         ],
         "categories": [
             "Gameplay"
@@ -17136,7 +17155,7 @@
         "description": "Ce mod ajoute des herbes permettant de faire confectionner des potions par une alchimiste de Nashkel. Les herbes peuvent également enchanter des armes.",
         "urls": [
             "http://www.blackwyrmlair.net/Mods/herbaddin.php",
-            "http://forums.blackwyrmlair.net/index.php?showtopic=155"
+            "https://forums.blackwyrmlair.net?showtopic=155"
         ],
         "categories": [
             "Forgeron et marchand"
@@ -17175,7 +17194,7 @@
         "description": "Ce mod ajoute des herbes permettant de faire confectionner des potions par une herboriste, tenant un magasin sur la Promenade de Waukyne. Les herbes peuvent également enchanter des armes.",
         "urls": [
             "http://www.blackwyrmlair.net/Mods/herbaddinbg2.php",
-            "http://forums.blackwyrmlair.net/index.php?showtopic=235"
+            "https://forums.blackwyrmlair.net?showtopic=235"
         ],
         "categories": [
             "Forgeron et marchand"
@@ -17490,7 +17509,8 @@
             "https://github.com/OlvynChuru/High-Power-Baldurs-Gate"
         ],
         "categories": [
-            "Gameplay"
+            "Sort",
+            "Objet"
         ],
         "games": [
             "BGEE",
@@ -18197,8 +18217,8 @@
         "name": "IWD Improvements",
         "description": "Ce mod modifie plusieurs règles (caractéristiques des races, armes utilisables par tous), augmente le score de connaissance des mages et augmente le multiplicateur d'attaque sournoise à x6 au niveau 26.",
         "urls": [
-            "http://balduran.blackwyrmlair.net/",
-            "http://forums.blackwyrmlair.net/index.php?showtopic=1395"
+            "https://balduran.blackwyrmlair.net",
+            "https://forums.blackwyrmlair.net?showtopic=1395"
         ],
         "categories": [
             "Gameplay"
@@ -18893,7 +18913,7 @@
         "name": "Improved Anvil",
         "description": "Contrairement à ce que son nom pourrait laisser penser, ce mod est essentiellement un mod augmentant de manière drastique la difficulté du jeu de base. Il comporte également de nouvelles quêtes, de nouveaux profils (dont le [[84]] et le [[1261]]), un randomisateur, un nouveau personnage recrutable ([[1553]]), et propose également la possibilité de forger de nombreux objets gros-bills, certes, mais nécessaires pour vaincre les ennemis tout aussi gros-bills.",
         "urls": [
-            "http://forums.blackwyrmlair.net/index.php?showforum=99",
+            "https://forums.blackwyrmlair.net?showforum=99",
             "https://github.com/critto-bg/ImprovedAnvil"
         ],
         "categories": [
@@ -23154,7 +23174,7 @@
         "name": "Lost Crossroads Spellpack",
         "description": "Ce mod améliore certains sortilèges dans le jeu, pour les rapprocher de leur version AD&D papier ou simplement leur donner plus de logique (par exemple, la Sphère d'Otiluke peut être lancée sur un allié ou le mage lui-même sans qu'il doive rater son jet de sauvegarde). Par ailleurs, il améliore considérablement leurs effets graphiques.",
         "urls": [
-            "http://forums.blackwyrmlair.net/index.php?showtopic=98&st=260#post-47135"
+            "https://forums.blackwyrmlair.net?showtopic=98&st=260#post-47135"
         ],
         "categories": [
             "Sort"
@@ -23585,7 +23605,7 @@
         "name": "Mad Lum Addition",
         "description": "Ce mod ajoute une option de triche pour utiliser la Machine de Lum le fou. La combinaison cercle-cercle-cercle offre quelques bonus, réutilisable à volonté.",
         "urls": [
-            "http://forums.blackwyrmlair.net/index.php?showtopic=5285"
+            "https://forums.blackwyrmlair.net?showtopic=5285"
         ],
         "categories": [
             "Gameplay"
@@ -26538,7 +26558,7 @@
         "name": "Never Ending Journey",
         "description": "NEJ intègre le jeu Icewind Dale sous une forme étendue et améliorée dans Baldur's Gate. Ce mod est un jeu à part entière sans aucun lien avec l'intrigue principale de BG2. En empruntant le portail situé immédiatement au nord de la zone de départ dans le donjon d'Irenicus, celui à côté de la cage de Jaheira, le groupe voyagera dans le temps et l'espace jusqu'à la ville d'Easthaven, il y a environ 100 ans, et rencontrera les héros d'Icewind Dale. Votre tâche est d'influencer le conflit entre les deux écoles de magie différentes, et ainsi de changer l'histoire future.|Jouer à NEJ est différent de jouer à BG : le personnage principal n'est pas votre protagoniste, mais Hrothgar. Ainsi, si vous voulez jouer à l'ensemble du mod, vous devez le suivre. Comme dans IWD original, l'intrigue est prédéterminée. Il n'y a pas de liberté de marche comme dans BG. Vous n'obtenez la quête suivante que si vous avez résolu la précédente. Si vous avez manqué quelque chose, vous ne pouvez pas revenir en arrière. Le seul moyen est de recharger. Bref, NEJ n'accepte qu'une seule procédure de solution et vous êtes obligé(e) de jouer ce mod d'une manière prédéterminée, ce qui ne correspond pas vraiment à l'esprit habituel des mods de BG, et vous ne pouvez pas partir avant de l'avoir terminé.",
         "urls": [
-            "http://forums.blackwyrmlair.net/index.php?showforum=79",
+            "https://forums.blackwyrmlair.net?showforum=79",
             "http://dragonshoard.blackwyrmlair.net/mods_download.php?mod=392"
         ],
         "categories": [
@@ -31563,7 +31583,7 @@
         "name": "Ribald's Genie",
         "description": "Fatigués de devoir se taper la moitié de la carte aventure et de mettre une heure pour retourner au Marché de l'Aventurier pour dépenser vos deniers chèrement gagnés ? Désormais, une fois que vous lui aurez parlé cinq fois, Ribald vous donnera une flûte qui vous permettra de convoquer un génie. Celui-ci pourra vous téléporter directement au Marché de l'Aventurier (ou convoquer Ribald) pour commercer, et vous ramener à votre destination d'origine si vous le souhaitez. Si vous le lui demandez, il pourra aussi faire venir d'autres marchands.|Le génie ne peut malheureusement pas être invoqué durant le chapitre 5 (ni à Suldanessalar ou en Enfer). Il ne peut pas non plus être invoqué dans la prison planaire d'Haer'Dalis ou dans le plan démoniaque vers lequel la Sphère planaire vous mène.",
         "urls": [
-            "http://forums.blackwyrmlair.net/index.php?showtopic=1629",
+            "https://forums.blackwyrmlair.net?showtopic=1629",
             "https://github.com/Plutonium-X/MISC_Genie"
         ],
         "categories": [
@@ -31639,7 +31659,7 @@
         "name": "Rjali Romance",
         "description": "Rjali est une clerc/voleuse amoureuse qui ne vous quittera pas. Elle acceptera vos autres amours tant que vous prendrez bien soin d'elle. Elle a une romance complète avec le PC, des flirts initiés par les joueurs/PNJ, des plaisanteries avec d'autres PNJ, un certain nombre d'interjections, de réactions de personnages et d'autres dialogues. Contenu adulte.|FOR 15, DEX 17, CON 17, INT 11, SAG 18, CHA 12.",
         "urls": [
-            "http://forums.blackwyrmlair.net/index.php?showforum=161",
+            "https://forums.blackwyrmlair.net?showforum=161",
             "https://github.com/Black-Wyrm-Lair/Rjali-Romance"
         ],
         "categories": [
@@ -33729,7 +33749,7 @@
         "name": "Sheena - The Half Dragon Tale",
         "description": "Ce mod ajoute une nouvelle PNJ un peu spéciale : Sheena est une jeune femme... demi-dragonne. Oui, vous avez bien lu. Elle est pleine de passion et d'histoires. Souhaitez-vous partager votre aventure avec elle ?|Elle a également 5 % de résistance magique, 50 % de résistance au feu et est immunisée aux sorts mentaux. Elle possède également une forme de dragon bien plus puissante. Elle a, fort heureusement, quelques inconvénients pour compenser cette puissance (notamment 10 % d'XP reçus en moins). Il s'agit d'une guerrière/mage multi-classée, neutre bonne, fort jolie (sous sa forme humaine). Vous pouvez la recruter dans le donjon de Firkraag après avoir découpé son papa en rondelles. Elle peut avoir une romance avec un PJ masculin d'alignement bon ou neutre, qui n'a pas déjà une autre romance en cours, et uniquement si Mazzy est également dans le groupe (d'ailleurs les banters entre l'immense demi-dragonne et le chevalier miniature, qui deviennent rapidement copines, sont assez drôles).|Forme humaine : FOR 16, DEX 12, CON 16, INT 15, SAG 10, CHA 15.|Forme draconique : FOR 20, DEX 12, CON 18, INT 15, SAG 10, CHA 15.",
         "urls": [
-            "http://forums.blackwyrmlair.net/index.php?showforum=98",
+            "https://forums.blackwyrmlair.net?showforum=98",
             "https://forums.beamdog.com/discussion/60784",
             "https://github.com/11jo/Sheena"
         ],
@@ -38271,7 +38291,7 @@
         "name": "The Improved Volcano! Pack",
         "description": "Ce mod ajoute le marchand Zodesak dans le village d'Amkethran, près du temple de Waukyne. Il vend des objets et des sorts puissants, le tout à un prix élevé. Comme ce mod a été écrit à la demande de joueurs passionnés, l'auteur n'était pas séduit par son caractère gros-billesque et s'en est détourné.",
         "urls": [
-            "http://forums.blackwyrmlair.net/index.php?showtopic=5525",
+            "https://forums.blackwyrmlair.net?showtopic=5525",
             "https://github.com/Black-Wyrm-Lair/Volcano_Pack"
         ],
         "categories": [
@@ -39714,7 +39734,7 @@
         "name": "Throne of Bhaal Tourist",
         "description": "Ce mini mod permet de se rendre dans les zones de SoA à partir de ToB. Pour cela, il vous suffit d'acheter un livre chez Lazarus.",
         "urls": [
-            "http://forums.blackwyrmlair.net/index.php?showtopic=5286",
+            "https://forums.blackwyrmlair.net?showtopic=5286",
             "https://github.com/Black-Wyrm-Lair/ToB-Tourist"
         ],
         "categories": [
@@ -40128,7 +40148,7 @@
         "description": "Il s'agit d'une quête d'exploration d'une tour (nouveaux graphiques selon la FAQ) qui attire certains pour les emprisonner (un peu comme l'île de glace de TotSC). Il s'adresse à des personnages de niveau 10-13, équipés d'armes assez puissantes (il faut avoir au moins une paire d'armes +3) car il y a quelques monstres assez costauds. Pour lancer l'aventure, il vous suffit d'aller voir le mage Tian à l'auberge du Crâne Tordu (portes de la ville), et lui parler. Il a une mission pour vous : récupérer un livre, caché dans une vieille tour abandonnée, la tour sans retour... Il est prêt à payer une grosse somme pour cela. Relèverez-vous le défi ?",
         "urls": [
             "http://www.blackwyrmlair.net/~valiant/",
-            "http://forums.blackwyrmlair.net/index.php?showforum=117",
+            "https://forums.blackwyrmlair.net?showforum=117",
             "https://github.com/Black-Wyrm-Lair/TowerOfDeception"
         ],
         "categories": [
@@ -40983,7 +41003,7 @@
         "name": "Ulrien of Cormyr, SagaMaster",
         "description": "Ce mod ajoute un PNJ non recrutable dans l'Auberge du Bonrepos, sur la Promenade de Waukyne. Il s'agit de Ulrien de Cormyr, un Maître des Sagas auto proclamé, qui parcourt la Côte des Épées pour partager son recueil de poésie et de prose avec quiconque aime l'écouter. Il n'a aucune notion de ce qui constitue une bonne, une mauvaise ou une histoire banale, et encore moins de sa qualité d'écriture. Attendez-vous donc à trouver tout et n'importe quoi dans son répertoire. Retrouvez-le dans l'auberge du Bonrepos sur la Promenade de Waukyne et engagez la conversation avec lui pour puiser dans son répertoire.",
         "urls": [
-            "http://forums.blackwyrmlair.net/index.php?showtopic=3074",
+            "https://forums.blackwyrmlair.net?showtopic=3074",
             "http://www.blackwyrmlair.net/~rabain/SagaMaster/Ulrien-SagaMaster.zip"
         ],
         "categories": [
@@ -42500,7 +42520,7 @@
         "name": "WTP Familiars",
         "description": "Ce mod révise le sort Familier en le rééquilibrant et en le rendant plus proche de son homologue PnP. Il ajoute des sons, des portraits et des choix de dialogue supplémentaires ainsi qu'un système de montée de niveau. Les familiers sont maintenant au nombre de neuf (nouvelle entrée : l'araignée est neutre absolu, le lapin est loyal bon) et les mages peuvent choisir entre 3 ou 4 (selon l'alignement) créatures (exception : les mages neutre absolu sont limités à l'araignée). La mort violente du familier a de graves conséquences, et les petites bestioles ne peuvent pas simplement servir de boost pour les points de vie puis être fourrées dans le sac à dos. Elles se feront entendre si vous le faites ! De plus, les familiers ont des capacités innées totalement différentes inspirées des règles PnP.",
         "urls": [
-            "http://forums.blackwyrmlair.net/index.php?showtopic=5278",
+            "https://forums.blackwyrmlair.net?showtopic=5278",
             "https://github.com/Black-Wyrm-Lair/WTPFamiliars"
         ],
         "categories": [
@@ -48849,7 +48869,7 @@
     {
         "id": 1364,
         "name": "Orelios",
-        "description": "Orelios est un moine sans kit d'Aglarond qui a longtemps combattu Thay avant d'opter pour un mode de vie plus contemplatif. C'est du moins ce qu'il prétend... Il gagne des compétences spéciales au fil des niveaux. Il possède sa propre voix.|FOR 15, DEX 18, CON 16, INT 13, SAG 17, CHA 8",
+        "description": "Version non officielle de [[82]].",
         "urls": [
             "https://github.com/PaulaMigrate/Orelios"
         ],
@@ -48862,7 +48882,7 @@
             "EET"
         ],
         "authors": [
-            "Danzig"
+            "Pop"
         ],
         "team": [],
         "notes": [],
@@ -48872,7 +48892,8 @@
             "en"
         ],
         "status": [
-            "stable"
+            "stable",
+            "hidden"
         ],
         "last_update": "2022-03-09",
         "compatibilities": {},
@@ -49737,7 +49758,7 @@
         "description": "Ce mod retire tous les effets sonores associés à la capacité Se cacher dans l'ombre.",
         "urls": [
             "https://www.shsforums.net/topic/58666-remove-hide-in-shadows-sound-effects/",
-            "https://www.nexusmods.com/baldursgate/mods/47/"
+            "https://www.nexusmods.com/baldursgate/mods/47"
         ],
         "categories": [
             "Portrait et son"
@@ -51485,7 +51506,7 @@
         "name": "Improved Anvil Tweaks",
         "description": "Ce mod est un ensemble de divers patchs pour [[530]]. Il a été conçu pour les joueurs qui souhaitent faciliter, simplifier ou personnaliser leur expérience avec IA.",
         "urls": [
-            "http://forums.blackwyrmlair.net/index.php?showforum=9",
+            "https://forums.blackwyrmlair.net?showforum=9",
             "https://github.com/critto-bg/ImprovedAnvilTweaks"
         ],
         "categories": [
@@ -52609,7 +52630,7 @@
         "description": "Ce mod propose de lever des restrictions du moteur jeu qui empêche les Paladins d'être multiclassé alors que même l'utilisation d'éditeurs de sauvegardes entraîne un plantage du jeu.",
         "urls": [
             "https://www.gibberlings3.net/forums/topic/38553-sci-dualadins/",
-            "https://www.nexusmods.com/baldursgate/mods/75/",
+            "https://www.nexusmods.com/baldursgate/mods/75",
             "https://github.com/DataForInfinity/Sword-Coast-Infinity/tree/main/SCI-Dualadins"
         ],
         "categories": [
@@ -55133,7 +55154,7 @@
         "name": "Sibel",
         "description": "Ce mod introduit le personnage Sibel Arcanis, une jeune aventurière qui demande de l'aide du protagoniste pour découvrir la vérité derrière la conspiration qui a causé la mort de ses ancêtres.|FOR 17, DEX 18, CON 16, INT 12, SAG 18, CHA 10.",
         "urls": [
-            "http://forums.blackwyrmlair.net/index.php?showtopic=5630",
+            "https://forums.blackwyrmlair.net?showtopic=5630",
             "https://github.com/critto-bg/Sibel-NPC"
         ],
         "categories": [
@@ -57857,7 +57878,7 @@
         "name": "Keldorn NPC",
         "description": "Ce mod ajoute l'amitié avec Keldorn, développe son conflit avec Anomen, ses relations avec Maria et amène le PC dans l'enclave de Keldorn et son château familial pour protéger ses terres des envahisseurs.",
         "urls": [
-            "http://forums.blackwyrmlair.net/index.php?showtopic=5305"
+            "https://forums.blackwyrmlair.net?showtopic=5305"
         ],
         "categories": [
             "PNJ (autre)"
@@ -62505,7 +62526,7 @@
         "urls": [
             "https://www.gibberlings3.net/forums/topic/39790-sod-voices-voices-extravaganza-sod-ai-dialog-voiceovers/",
             "https://forums.beamdog.com/discussion/89385",
-            "https://www.nexusmods.com/baldursgate/mods/98/",
+            "https://www.nexusmods.com/baldursgate/mods/98",
             "https://github.com/ColossusChang/VoicesVoicesExtravaganza-SOD"
         ],
         "categories": [
@@ -62611,7 +62632,7 @@
         "name": "WL House Rules",
         "description": "Ce mod ajoute de nombreux tweaks faits maison. Il ajoute également trois kits : le Grey Guard Paladin, le Knife Master Thief et le Chancer Bard. Consultez le [readme](https://www.nexusmods.com/baldursgate2ee/articles/9) pour plus d'informations.",
         "urls": [
-            "https://www.nexusmods.com/baldursgate2ee/mods/110/"
+            "https://www.nexusmods.com/baldursgate2ee/mods/110"
         ],
         "categories": [
             "Gameplay"
@@ -62643,7 +62664,7 @@
         "description": "Pack de 105 portraits dessinés par l'auteure de mangas Ryoko Kui. 21 portraits représentant des nains, des elfes, des gnomes, des petites-personnes et des humains.",
         "urls": [
             "https://forums.beamdog.com/discussion/89518",
-            "https://www.nexusmods.com/baldursgate2ee/mods/117/"
+            "https://www.nexusmods.com/baldursgate2ee/mods/117"
         ],
         "categories": [
             "Portrait et son"
@@ -62739,7 +62760,7 @@
         "name": "Lore Friendly Easy Mod BG2EE",
         "description": "Ce mod ajoute 3 capacités spéciales au joueur afin de rendre le jeu un peu plus facile : Résurrection, Sanctuaire et Soin des blessures graves. Pour obtenir ces sorts, il faut boire la potion rouge ou bleue posée dans sur la table à côté des cellules dans le donjon d'Irenicus.",
         "urls": [
-            "https://www.nexusmods.com/baldursgate2ee/mods/116/"
+            "https://www.nexusmods.com/baldursgate2ee/mods/116"
         ],
         "categories": [
             "Sort"
@@ -64142,7 +64163,7 @@
         "name": "Heroes of Amn",
         "description": "Ce mod propose des personnages pré-générés et quelques portraits.",
         "urls": [
-            "https://www.nexusmods.com/baldursgate2ee/mods/113/"
+            "https://www.nexusmods.com/baldursgate2ee/mods/113"
         ],
         "categories": [
             "Personnalisation du groupe",
@@ -67423,7 +67444,7 @@
         "description": "Maniez le pouvoir divin grâce à deux nouveaux kits de sorcier inspirés du très populaire Divine Soul de la 5e édition. Le personnage éponyme peut choisir parmi les listes de sorts du sorcier et du clerc. Cela vous semble trop puissant ? Alors préparez-vous à être paralysé par l'analyse lorsque vous tenterez de faire de la place pour le pouvoir des dieux dans votre minuscule grimoire !",
         "urls": [
             "https://www.gibberlings3.net/forums/topic/39487-sci-divine-soul/",
-            "https://www.nexusmods.com/baldursgate/mods/97/",
+            "https://www.nexusmods.com/baldursgate/mods/97",
             "https://github.com/DataForInfinity/Sword-Coast-Infinity/tree/main/SCI-Divine-Soul"
         ],
         "categories": [
@@ -67459,7 +67480,7 @@
         "description": "Composants permettant l'utilisation d'épées pour les clercs et d'arbalètes légères pour les clercs et les mages.",
         "urls": [
             "https://www.gibberlings3.net/forums/topic/38991-sci-dual-release-portraits-proficiencies/",
-            "https://www.nexusmods.com/baldursgate/mods/91/",
+            "https://www.nexusmods.com/baldursgate/mods/91",
             "https://github.com/DataForInfinity/Sword-Coast-Infinity/tree/main/SCI-Blades%2BBolts"
         ],
         "categories": [
@@ -68967,7 +68988,7 @@
         "name": "Oublek's Jobs",
         "description": "Ce mod ajoute 12 nouvelles mini-quêtes répétables et semi-aléatoires de qualité variable, disponibles auprès d'Oublek à Nashkel. Cela faisait partie d'un mod plus important sur lequel l'auteur travaillait et qui a peu de chances d'être terminé.",
         "urls": [
-            "https://www.nexusmods.com/baldursgateenhancededition/mods/7/"
+            "https://www.nexusmods.com/baldursgateenhancededition/mods/7"
         ],
         "categories": [
             "Quête"
@@ -68997,7 +69018,7 @@
         "name": "Color Armors and Helmets",
         "description": "Le marchand du carnaval de Nashkel vend 24 variantes de casques décoratifs, 6 variantes de cottes de mailles et 6 variantes d'armures complètes en couleurs.",
         "urls": [
-            "https://www.nexusmods.com/baldursgate/mods/12/"
+            "https://www.nexusmods.com/baldursgate/mods/12"
         ],
         "categories": [
             "Cosmétique"
@@ -69027,7 +69048,7 @@
         "name": "Books and Boots",
         "description": "Ce mod ajoute de nouveaux objets (principalement des bijoux, des livres et des bottes), il fait progresser les personnages grâce à des livres, plutôt que miser seulement sur les niveaux supplémentaires et l'équipement|Fossé financier : les nouveaux livres coûtent cher, ce qui donne désormais aux joueurs une raison et un endroit où dépenser leurs richesses.|Bottes de vitesse : il y en a désormais suffisamment pour tout le groupe.|Amélioration de la fluidité des connaissances et de l'avancement du poids transporté : chaque nouveau point de sagesse, d'intelligence et de force fait la différence.|Certaines femmes possèdent désormais de nouveaux bijoux (comme Silke, par exemple). Cela peut rendre certains combats un tout petit peu plus difficiles.",
         "urls": [
-            "https://www.nexusmods.com/baldursgate/mods/89/"
+            "https://www.nexusmods.com/baldursgate/mods/89"
         ],
         "categories": [
             "Objet"
@@ -69719,7 +69740,7 @@
         "name": "Facing the Shade Lord again",
         "description": "Ce mod ajoute une quête dans les collines d'Umar. Une nouvelle secte a fait son apparition et il faut s'y infiltrer.",
         "urls": [
-            "http://forums.blackwyrmlair.net/index.php?showtopic=1900",
+            "https://forums.blackwyrmlair.net?showtopic=1900",
             "https://www.shsforums.net/topic/45601-missing-mods/page-2#entry492860"
         ],
         "categories": [
@@ -69813,7 +69834,7 @@
         "name": "Facing the Shade Lord again",
         "description": "Ce mod ajoute des objets liés à la quête dans les collines d'Umar.",
         "urls": [
-            "http://forums.blackwyrmlair.net/index.php?showtopic=1900",
+            "https://forums.blackwyrmlair.net?showtopic=1900",
             "https://www.shsforums.net/topic/45601-missing-mods/page-2#entry492860"
         ],
         "categories": [
@@ -70877,7 +70898,7 @@
         "name": "Vlad's Compilation",
         "description": "Ce mod regroupe les 'dernières' versions de [[153]], [[1118]] et [[1281]], ainsi que de nombreux composants de l'auteur : Third Path, Slavers in Action, Improved Copper Coronet, Semi-Multiple Strongholds, Restored Twisted Rune et d'autres fixes (amélioration de la classe de moine, nouveaux profiles pour les PNJ, nouveaux objets...).",
         "urls": [
-            "http://forums.blackwyrmlair.net/index.php?showtopic=5381"
+            "https://forums.blackwyrmlair.net?showtopic=5381"
         ],
         "categories": [
             "Gameplay",
@@ -70918,7 +70939,7 @@
         "name": "RJPSTEEMods",
         "description": "Voici une sélection de mods pour PSTEE. Ces composants peuvent être sélectionnés individuellement et ne dépendent pas les uns des autres. Faites votre choix !",
         "urls": [
-            "http://forums.blackwyrmlair.net/index.php?showtopic=5409"
+            "https://forums.blackwyrmlair.net?showtopic=5409"
         ],
         "categories": [
             "Gameplay"
