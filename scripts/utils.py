@@ -187,6 +187,10 @@ def minify_url(url: str) -> str:
         url = shs_net.sub(r"\1l", url)
     elif url.startswith("https://trow.cc/board/index.php?"):
         url = url.replace("https://trow.cc/board/index.php?", "https://trow.cc/board/")
+    elif url.startswith("https://forums.blackwyrmlair.net/index.php?"):
+        url = url.replace(
+            "https://forums.blackwyrmlair.net/index.php?", "https://forums.blackwyrmlair.net?"
+        )
 
     return url.removesuffix("/")
 
