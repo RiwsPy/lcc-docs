@@ -1441,10 +1441,10 @@
     },
     {
         "id": 105,
-        "description": "This mod provides character interaction on a par with Baldur's Gate II. Due to the different technical capabilities of Baldur's Gate and its little brother, the mod can only work with Baldur's Gate II, making it mandatory to install BG1Tutu or [[148]] in order to enjoy it, or an EE game.|It develops relationships between the main character and his teammates or between members of the party for all Baldur's Gate joinable characters, as well as romances for Ajantis, Branwen, Coran, Dynahéir, Shar-Teel and Xan. To take full advantage of this, you'll also need to download and install the [[106]] mod (to be installed after BG1 NPC Project).",
+        "description": "This mod expands on the depth of character and levels of interaction with the NPCs from the BG game. When BG2 was released, one of the major improvements in many peoples' eyes was the increased level of interaction one could have with the party members. This mod was developed to allow BG players a similar experience. NPCs in your party now have banters with the PC, with each other, and small side-quests of their own. He also includes romances for Ajantis, Branwen, Coran, Dynaheir, Shar-Teel and Xan. To take full advantage of this, you'll also need to download and install the [[106]] mod (to be installed after BG1 NPC Project).",
         "description_meta": {
-            "status": "needs_review",
-            "source": "Ce mod apporte une interaction des personnages tout à fait comparable à celle de Baldur's Gate II. En raison des différences de capacités techniques de Baldur's Gate et de son petit frère, le mod ne peut fonctionner qu'avec Baldur's Gate II, ce qui rend obligatoire l'installation de BG1Tutu ou de [[148]] afin d'en profiter, ou d'un jeu EE.|Il développe les relations entre le personnage principal et ses équipiers ou entre membres du groupe pour tous les personnages recrutables de Baldur's Gate, ainsi que des romances pour Ajantis, Branwen, Coran, Dynahéir, Shar-Teel et Xan. Certains personnages ont aussi une quête personnelle à accomplir, et tous ajoutent aussi leur grain de sel dans les discussions avec les personnages que le groupe rencontre.|Pour en bénéficier pleinement, il vous faudra également télécharger et installer le mod [[106]] (à installer après BG1 NPC Project)."
+            "status": "done",
+            "source": "Ce mod enrichit la profondeur des personnages et les niveaux d'interaction avec les PNJ du jeu BG. À la sortie de BG2, l'une des principales améliorations aux yeux de nombreux joueurs était le niveau accru d'interaction possible avec les membres du groupe. Ce mod a été développé pour offrir aux joueurs de BG une expérience similaire. Les PNJ de votre groupe ont désormais des échanges avec le personnage principal, entre eux, et disposent de leurs propres petites quêtes secondaires. Il ajoute également des romances pour Ajantis, Branwen, Coran, Dynahéir, Shar-Teel et Xan.|Pour en bénéficier pleinement, il vous faudra également télécharger et installer le mod [[106]] (à installer après BG1 NPC Project)."
         },
         "notes": [],
         "notes_meta": {
@@ -1454,10 +1454,10 @@
     },
     {
         "id": 106,
-        "description": "This mod adds music associated with exchanges and romances with [[105]] characters. It offers two versions for each musics: long (original) or short.",
+        "description": "This mod adds musical soundtracks to unvoiced dialog in [[105]]. It offers two versions for each soundtrack: original or short.",
         "description_meta": {
             "status": "needs_review",
-            "source": "Ce mod ajoute des musiques associées aux échanges et aux romances avec les personnages du [[105]]. Il propose deux versions pour les musiques : une version longue (originale) ou courte."
+            "source": "Ce mod ajoute des musiques associées aux échanges et aux romances avec les personnages du [[105]]. Il propose deux versions pour les musiques : une version originale ou courte."
         },
         "notes": [],
         "notes_meta": {
@@ -1467,23 +1467,10 @@
     },
     {
         "id": 107,
-        "description": "This mod brings together 11 NPCs far from the direct route to Nashkel (Ajantis, Alora, Coran, Eldoth, Faldorn, Kivan, Quayle, Safana, Shar-Teel, Tiax, Viconia) to make it easier to recruit them at the start of the game, so as to increase team variety. More details can be found [here](https://www.anomaly-studios.fr/mods/bg1npcbeg/lisezmoi.html).|If you wish to install [[25]], [[1011]] and/or [[1141]], please install these modules before BG1 NPCs at Beginning. This will prevent the latter from offering to move NPCs that have already been moved by one of these 3 mods before it, if you have chosen to do so.",
-        "description_meta": {
-            "status": "needs_review",
-            "source": "Ce mod rapproche 11 PNJ éloignés de la route directe vers Nashkel (Ajantis, Alora, Coran, Eldoth, Faldorn, Kivan, Quayle, Safana, Shar-Teel, Tiax, Viconia) pour faciliter leur recrutement au début du jeu afin de pouvoir davantage varier les équipes. Vous trouverez plus de détails [ici](https://www.anomaly-studios.fr/mods/bg1npcbeg/lisezmoi.html).|Si vous souhaitez installer [[25]], [[1011]] et/ou [[1141]], veuillez installer ces modules avant BG1 NPCs at Beginning. Cela évitera à ce dernier de vous proposer de déplacer des PNJ qui ont déjà été déplacés par un de ces 3 mods avant lui, si vous avez choisi de le faire."
-        },
-        "notes": [],
-        "notes_meta": {
-            "status": "done",
-            "source": []
-        }
-    },
-    {
-        "id": 108,
-        "description": "",
+        "description": "Baldur's Gate has many NPCs available for recruit (as many as 25), but some of them are very far from the roads or can only join the group really late without real reasons, and because of that they are rarely used ; players already got their well-rounded party when they meet them.|BG1 NPCs at Beginning is a mod for Baldur's Gate designed to move many NPCs that are far away from the main road to Nashkel to allow them to join the party at the early stage of the game, except of course NPCs that are prisonners.|The 11 moved NPCs are : Quayle, Kivan, Viconia, Ajantis, Faldorn, Alora, Tiax, Eldoth, Safana, Coran, Shar-Teel.|The mod also takes care of altering the joining dialogue if the original dialogue cannot fit with its new location or the knowledge of the PC at that stage of the game. It also takes care of the timed quests, making sure they are still doable by increasing the allowed delay or pausing the timer until PC seems to be far enough in the game to do the quest.",
         "description_meta": {
             "status": "done",
-            "source": ""
+            "source": "Baldur's Gate comporte de nombreux PNJs disponibles au recrutement (25 au total), mais certains sont très éloignés sans vraie raison, ce qui fait qu'ils sont rarement pris parce qu'au moment où on les rencontre on a déjà son équipe idéale.|BG1 NPCs at Beginning est un mod pour Baldur's Gate dont le rôle est de rapprocher l'ensemble des PNJs éloignés de la route directe vers Nashkel pour faciliter leur recrutement au début du jeu, à l'exception des PNJs prisonniers.|Les 11 PNJs affectés sont : Quayle, Kivan, Viconia, Ajantis, Faldorn, Alora, Tiax, Eldoth, Safana, Coran, Shar-Teel.|Le mod prend également en charge le fait de modifier les dialogues de recrutement des PNJs s'ils ne sont pas adaptés au nouveau lieu ou à la connaissance actuelle du PJ de l'intrigue. Il s'arrange également que les quêtes liées à une limite de temps restent faisables en rallongeant le délai ou en suspendant le compte-à-rebours quelques temps."
         },
         "notes": [],
         "notes_meta": {
@@ -1493,10 +1480,10 @@
     },
     {
         "id": 109,
-        "description": "This mod allows you to play Baldur's Gate with the improved engine of the second one (high resolution, choice of kits...).|It implies having Baldur's Gate 1 (optional, Tales of the Sword Coast) and Baldur's Gate 2 installed on your hard disk. The mod adapts to the language of Baldur's Gate 1 and is therefore in French if your Baldur's Gate game is in French. Only a few elements added by the mod will be in English. Works with or without Throne of Bhaal.",
+        "description": "BG1Tutu is a project which brings the content from Baldur’s Gate (or Tales of the Sword Coast) into the Baldur’s Gate II engine. This allows BG1 to enjoy all the benefits of BG2 such as higher resolution, new races, classes and kits, dual-wielding, and much more!|It implies having Baldur's Gate 1 (optional, Tales of the Sword Coast) and Baldur's Gate 2 installed on your hard disk. The mod adapts to the language of Baldur's Gate 1 and is therefore in French if your Baldur's Gate game is in French. Only a few elements added by the mod will be in English.",
         "description_meta": {
             "status": "needs_review",
-            "source": "Ce mod permet de jouer à Baldur's Gate avec le moteur amélioré du second (haute résolution, choix de kits...).|Il implique d'avoir Baldur's Gate 1 (en option, Tales of the Sword Coast) et Baldur's Gate 2 installés sur votre disque dur. Le mod s'adapte à la langue de Baldur's Gate 1 et est donc en français si votre jeu Baldur's Gate est en français. Seuls quelques éléments ajoutés par le mod seront en anglais. Fonctionne avec ou sans Throne of Bhaal."
+            "source": "BG1Tutu est un projet qui intègre le contenu de Baldur’s Gate (ou Tales of the Sword Coast) dans le moteur de Baldur’s Gate II. Cela permet à BG1 de bénéficier de tous les avantages de BG2, tels qu'une résolution plus élevée, de nouvelles races, classes et kits, le maniement de deux armes, et bien plus encore !|Il implique d'avoir Baldur's Gate 1 (en option, Tales of the Sword Coast) et Baldur's Gate 2 installés sur votre disque dur. Le mod s'adapte à la langue de Baldur's Gate 1 et est donc en français si votre jeu Baldur's Gate est en français. Seuls quelques éléments ajoutés par le mod seront en anglais."
         },
         "notes": [
             "Don't forget to download the [[110]] patch: it's mandatory!",
@@ -1525,13 +1512,13 @@
     },
     {
         "id": 111,
-        "description": "This mod allowed you to make a thousand and one small adjustments to the game. You could make purely aesthetic changes (such as masking helmets on avatars, using Icewind Dale's visual incantations...) or rule changes (removing the XP limit, changing experience tables, casting spells in armor) and make certain game mechanics more flexible (unlimited ammo stacking...).",
+        "description": "This mod offers several components:|- `Alternate Portraits`: This replaces the original portraits of Edwin, Minsc, Imoen, Jaheira and Viconia with the Baldur's Gate 2 portraits.|- `Tweaked Drizzt`: This replaces the Drizzt creature file. I removed the creature only items he had, which were over kill and replaced them with what should be his own like using his own swords. Also his stats are on par with his according to the AD&D stats in the `Heroe's Lorebook`.|- `Happy Party`: This is an adjustment so the NPCs are not complaining when you are too evil or good, depending on their alignment.|- `Level 50 rules`: This installs the Level 50 rules set.|- `Mage & Bard Spell Progression`: If their intelligence is equal to or greater than 14, they now have a 100% chance to learn a spell from a scroll. They now will be able to learn all spells at each level.|- `Maximum Hit Point`: You will now get the maximum hit points per level as you advance up.|- `Higher Ammo and Potion Stacks`: All ammo and potion stacks have been bumped up to 999.",
         "description_meta": {
-            "status": "needs_review",
-            "source": "Ce mod permettait de faire mille et un petits ajustements au jeu. Vous pouviez faire des changements purement esthétiques (comme masquer les casques sur les avatars, utiliser les incantations visuelles d'Icewind Dale...) ou de règles (suppression de la limite d'XP, changement des tables d'expériences, lancement de sorts en armures) et assouplir certains mécanismes du jeu (empilement illimité de munitions...)."
+            "status": "done",
+            "source": "Ce mod propose plusieurs composants :|- `Alternate Portraits` : cela remplace les portraits originaux d'Edwin, Minsc, Imoen, Jaheira et Viconia par ceux de Baldur's Gate 2.|- `Tweaked Drizzt` : cette option remplace le fichier de créature de Drizzt. J'ai supprimé les objets qui n'étaient pas propres à sa créature, ce qui était excessif, et je les ai remplacés par ce qui devrait lui appartenir, comme l'utilisation de ses propres épées. De plus, ses caractéristiques sont désormais conformes à celles indiquées dans le `Heroe's Lorebook` selon les règles d'AD&D.|- `Happy Party` : Il s'agit d'un ajustement pour que les PNJ ne se plaignent pas lorsque vous êtes trop maléfique ou trop bon, selon leur alignement.|- `Règles du niveau 50` : Cela installe l'ensemble des règles du niveau 50.|- `Mage & Bard Spell Progression` : Si leur intelligence est égale ou supérieure à 14, ils ont désormais 100 % de chances d'apprendre un sort à partir d'un parchemin. Ils pourront désormais apprendre tous les sorts à chaque niveau.|- `Maximum Hit Point` : vous obtiendrez désormais le nombre maximal de points de vie par niveau à mesure que vous progresserez.|- `Higher Ammo and Potion Stacks` : toutes les piles de munitions et de potions ont été augmentées à 999."
         },
         "notes": [
-            "Overwrites game files. Now obsolete, it has been replaced by [[1141]]."
+            "Overwrites game files."
         ],
         "notes_meta": {
             "status": "needs_review",
@@ -1542,27 +1529,23 @@
     },
     {
         "id": 112,
-        "description": "Like the mod of the same name for Baldur's Gate II, this mod fills a number of gaps or unfinished elements in the original game. It reintroduces a number of quests, items and characters that were in the original game, but were either unused or unfinished (in particular, the reactions of joinable characters). These include the second level of BG1's Ice Island, making Branwen recognize Tranzig, giving a use to the mysterious potion found in the mines, and so on. It also fixes a number of bugs.",
+        "description": "Like the mod [[1157]] for Baldur's Gate II, this mod is designed to restore many of the cut items, quests, and encounters from the original Baldur's Gate game's final release, as well as try to tie up some of the loose ends.|These include the restauration of second level of Ice Island, making Branwen recognize Tranzig, giving a use to the mysterious vial that you find in the Nashkel Mines. It also fixes a number of bugs.",
         "description_meta": {
-            "status": "needs_review",
-            "source": "À l'instar du mod du même nom pour Baldur's Gate II, ce mod vient combler un certain nombre d'oublis ou d'éléments inachevés dans le jeu d'origine. Il réintroduit donc dans le jeu un certain nombre de quêtes, d'objets, de personnages... qui figuraient dans le jeu, mais n'étaient pas exploités ou inachevés (en particulier des réactions des personnages recrutables). Vous trouverez notamment le deuxième niveau de l'île des Glaces de BG1, faire que Branwen reconnaisse Tranzig, donner un usage à la potion mystérieuse trouvée dans les mines, etc. Il corrige également certains bugs."
+            "status": "done",
+            "source": "À l'instar du mod [[1157]] pour Baldur's Gate II, ce mod a pour but de réintroduire de nombreux objets, quêtes et rencontres qui avaient été supprimés de la version finale du jeu Baldur's Gate original, ainsi que de tenter de répondre à certaines questions restées en suspens.|Parmi ces ajouts, on trouve notamment la restauration du deuxième niveau de l'Île de Glace, le fait que Branwen reconnaisse Tranzig, ou l'ajout d'une utilité à la mystérieuse fiole que l'on trouve dans les mines de Nashkel. Il corrige également un certain nombre de bugs."
         },
-        "notes": [
-            "It must be installed before [[372]]."
-        ],
+        "notes": [],
         "notes_meta": {
-            "status": "needs_review",
-            "source": [
-                "Il doit être installé avant [[372]]."
-            ]
+            "status": "done",
+            "source": []
         }
     },
     {
         "id": 113,
-        "description": "3 voice packs (in English) for men and women, taken from BG1.",
+        "description": "Here are 3 standard (English) voice sets for Male and Female, taken from BG1.",
         "description_meta": {
-            "status": "needs_review",
-            "source": "3 packs de voix (en anglais) pour homme et femmes, tirés de BG1."
+            "status": "done",
+            "source": "Voici trois packs de voix (en anglais) pour les personnages masculins et féminins, issus de BG1."
         },
         "notes": [],
         "notes_meta": {
@@ -1572,27 +1555,23 @@
     },
     {
         "id": 114,
-        "description": "The BG engine uses variables to store various events, and their number is limited. New global variables and timers that exceed this limit are simply ignored. The game won't crash, but you'll run into serious difficulties and the plot will grind to a halt. BG+TotSC manages only 1024 global variables, and BG without TotSC is even more limited, with only 512 global variables. If you play with more than one quest mod, difficulties arise late in the game (usually in chapter 5 or later).|To avoid this problem, this mod extends the GLOBAL variable limit to 4096 by modifying the EXE file by one byte.",
+        "description": "The BG1 engine uses variables for various events memorization and the count of variables is limited. New global variables and timers above the limit are just ignored. The game doesn't crash but you have serious difficulties and the plot is stopped. BG1+TotSC handles global variables only up to 1024, and BG1 without TotSC is even more limited, with only 512 global variables. If you play with more than one quest mod, the difficulties occur late in the game (usually Chapter 5 or above).|Technically it extends the limit of GLOBAL variables to 4096 by the modification of 1 byte in the EXE file.",
         "description_meta": {
-            "status": "needs_review",
-            "source": "Ce petit mod est essentiel car il vous permet de terminer BG avec des mods de quête en évitant de sérieuses difficultés.|Le moteur de BG utilise des variables pour la mémorisation de divers évènements et leur nombre est limité. Les nouvelles variables globales et les timers qui dépassent cette limite sont simplement ignorés. Le jeu ne plante pas, mais vous rencontrez de sérieuses difficultés et l'intrigue est arrêtée. BG+TotSC gère seulement 1024 variables globales, et BG sans TotSC est encore plus limité, avec seulement 512 variables globales. Si vous jouez avec plus d'un mod de quête, les difficultés surviennent tard dans le jeu (généralement au chapitre 5 ou plus).|Pour éviter ce problème, ce mod étend la limite des variables GLOBALES à 4096 par la modification d'un octet dans le fichier EXE."
+            "status": "done",
+            "source": "Le moteur de BG1 utilise des variables pour la mémorisation de divers évènements et leur nombre est limité. Au-delà de cette limite, les nouvelles variables globales et les timers sont tout simplement ignorés. Le jeu ne plante pas, mais vous rencontrez de sérieuses difficultés et l'intrigue est bloquée. BG1+TotSC ne gère que 1024 variables globales au maximum, et BG sans TotSC est encore plus limité, avec seulement 512 variables globales. Si vous jouez avec plus d'un mod de quête, les difficultés surviennent tard dans le jeu (généralement à partir du chapitre 5).|Techniquement, ce mod étend la limite des variables GLOBALES à 4096 en modifiant un octet dans le fichier EXE."
         },
-        "notes": [
-            "To be used only for an original BG game, without Tutu or BGT."
-        ],
+        "notes": [],
         "notes_meta": {
-            "status": "needs_review",
-            "source": [
-                "À n'utiliser que pour un jeu BG original, sans Tutu ni BGT."
-            ]
+            "status": "done",
+            "source": []
         }
     },
     {
         "id": 115,
-        "description": "This mod provides a partial alternative soundtrack to Baldur's Gate II: Shadows of Amn and replaces the music of the main SoA maps.",
+        "description": "This mod provides an partial alternate soundtrack to Baldur's Gate II: Shadows of Amn and will add a custom music track for the following areas: City Gates, Temple of Helm, Umar Hills, Slums, Slums at Night, Brynnlaw, Docks, Underdark, Demon Plane (in the sphere quest).",
         "description_meta": {
-            "status": "needs_review",
-            "source": "Ce mod fournit une bande-son alternative partielle à Baldur's Gate II: Shadows of Amn et remplace la musique des principales cartes de SoA."
+            "status": "done",
+            "source": "Ce mod propose une bande-son alternative partielle pour Baldur's Gate II : Shadows of Amn et ajoute un morceau de musique personnalisé pour les zones suivantes : Portes de la ville, Temple de Heaume, les collines d'Umar, les Bas-Quartiers, les Bas-Quartiers de nuit, Brynnlaw, les Docks, l'Ombreterre et le plan des démons (lors de la quête de la sphère planaire)."
         },
         "notes": [],
         "notes_meta": {
@@ -1607,22 +1586,18 @@
             "status": "needs_review",
             "source": "Ce mod fourni un portrait à de nombreux personnages."
         },
-        "notes": [
-            "Check out [[444]] instead, which is its sequel."
-        ],
+        "notes": [],
         "notes_meta": {
-            "status": "needs_review",
-            "source": [
-                "Allez plutôt voir [[444]] qui est sa continuation."
-            ]
+            "status": "done",
+            "source": []
         }
     },
     {
         "id": 117,
-        "description": "The BG2 FixPack is the most complete fixpack to date. It fixes all the bugs fixed by [[2017]] plus a million more, ensuring a perfectly clean game. This is the unofficial fixpack you should always install unless you have an excellent reason to install another one instead. Note that some mods require it to be installed.",
+        "description": "The BG2 Fixpack is a WeiDU compilation of fixes for Baldur's Gate II. It includes all of the fixes addressed by [[2017]] and several hundred new bugfixes, ensuring a perfectly clean game.",
         "description_meta": {
-            "status": "needs_review",
-            "source": "Le BG2 FixPack est le fixpack le plus complet à ce jour. Il corrige tous les bugs corrigés par [[2017]] plus un million de bugs supplémentaires, vous assurant d'avoir un jeu parfaitement propre. C'est le fixpack non officiel que vous devriez toujours installer sauf si vous avez une excellente raison d'en installer un autre à la place. Notez que certains mods exigent son installation."
+            "status": "done",
+            "source": "Le BG2 Fixpack est une compilation WeiDU de correctifs pour Baldur's Gate II. Il comprend tous les correctifs publiés par [[2017]] ainsi que plusieurs centaines de nouveaux correctifs, garantissant ainsi un jeu parfaitement fonctionnel."
         },
         "notes": [],
         "notes_meta": {
@@ -1632,10 +1607,10 @@
     },
     {
         "id": 118,
-        "description": "This mod modifies menu screens.",
+        "description": "This mod alters the menu screens (inventory, character profile, loading screens, etc.) and moves a few buttons or slots around.",
         "description_meta": {
             "status": "needs_review",
-            "source": "Ce mod modifie les écrans de menu."
+            "source": "Ce mod modifie les écrans de menu (inventaire, fiche de personnage, chargement etc...) et déplace quelques boutons ou emplacements."
         },
         "notes": [],
         "notes_meta": {
@@ -1645,10 +1620,10 @@
     },
     {
         "id": 119,
-        "description": "This mod is a real gem: it adds new functionalities and greatly improves the display of information in the original game.|Among other things, you'll be able to : display the quick loot panel (as in the EE games) - in particular, group identical items together and retrieve them with a single click, highlight in green spell scrolls not retranscribed in the spell book, not display the \"Retranscribe\" button on scrolls of spells already known or from opposition schools, display hit points above the party and NPCs, display TAC0 and damage information in the inventory screen, grey out characters' portraits when dragging an item they can't use, fold and unfold quest descriptions in the journal, display the map in grayscale when the game is paused, allow weapon or shield equipment in the secondary hand (experimental), display an NPC's active effects with the right-click, specify TAC0 and damage messages, don't erase drained spells, display hit points and current action on the character's portrait...",
+        "description": "This mod is a collection of GUI/sound/engine improvements and tweaks to make Baldur's Gate II more friendly and easy to play. Many GUI components were backported from Beamdog's Baldur's Gate I/II: Enhanced Edition.|Among other things, you'll be able to : display the quick loot panel (as in the EE games) - in particular, group identical items together and retrieve them with a single click, colorize icon of not memorized scrolls, hide the 'Write magic' button for already known spells and for opposition schools, show hit points on the party and NPCs when pressed TAB key, display THAC0 and damage info on inventory screen, grey out on party when dragging not allowed items, fold/unfold quests in the journal, grayscale background on Pause, smart Hand off slot, show NPC's active effects on right mouse click, extended roll/damage combat text, do not clear drained spells slots, show hit points/action Portrait...",
         "description_meta": {
             "status": "needs_review",
-            "source": "Ce mod est une véritable perle : il ajoute de nouvelles fonctionnalités et améliore grandement l'affichage des informations dans le jeu original.|Vous pourrez entre autres : afficher le panneau de butin rapide (comme dans les jeux EE) - notamment regrouper les objets identiques et les récupérer en un seul clic, surligner en vert les parchemins de sorts non retranscrits dans le livre de sorts, ne pas afficher le bouton \"Retranscrire\" sur les parchemins de sorts déjà connus ou d'écoles d'opposition, afficher les points de vie au-dessus du groupe et des PNJ, afficher les informations sur le TAC0 et les dégâts dans l'écran d'inventaire, griser le portrait des personnages quand on fait glisser un objet qu'ils ne peuvent pas utiliser, plier et déplier la description des quêtes dans le journal, afficher la carte en niveaux de gris quand le jeu est en pause, autoriser l'équipement d'arme ou de bouclier dans la main secondaire (expérimental), afficher les effets actifs d'un PNJ avec le clic droit, préciser les messages de TAC0 et de dégâts, ne pas effacer les sorts draines, afficher les points de vie et l'action en cours sur le portrait du personnage..."
+            "source": "Ce mod regroupe des améliorations et des ajustements apportés à l'interface graphique, du son et du moteur de jeu, visant à rendre Baldur's Gate II plus convivial et plus facile à jouer. De nombreux éléments de l'interface graphique ont été repris de l'édition Baldur's Gate I/II : Enhanced Edition de Beamdog.|Vous pourrez notamment : afficher le panneau de butin rapide (comme dans les jeux EE) – en particulier, regrouper les objets identiques et les récupérer d'un simple clic, colorer l'icône des parchemins non mémorisés, masquer le bouton « Retranscire » pour les sorts déjà connus et ceux des écoles adverses, afficher les points de vie des membres du groupe et des PNJ en appuyant sur la touche TAB, afficher les informations TAC0 et les dégâts sur l'écran d'inventaire, griser les membres du groupe lorsque vous faites glisser des objets non autorisés, plier/déplier les quêtes dans le journal, griser l'arrière-plan en mode Pause, utiliser l'emplacement main secondaire intelligent, afficher les effets actifs des PNJ lors d'un clic droit, afficher le texte de combat détaillé (lancers de dés et dégâts), ne pas vider les emplacements de sorts épuisés, afficher les points de vie et les actions sur le portrait..."
         },
         "notes": [],
         "notes_meta": {
@@ -1658,10 +1633,10 @@
     },
     {
         "id": 120,
-        "description": "This mod adds 2 new kits (the Faithful Thief and the Burning Man, a fighter kit), a new store (accessible via a scroll found on the Waukeen's Promenade), modifies several rules (race characteristics, weapons usable by all...), improves the Irenicus Dungeon, adds a few new encounters and a mini-quest at the end of SoA.",
+        "description": "This mod adds 2 new kits (the Faithful Rogue and the Burning Man, a fighter kit), a new store (accessible via a scroll found on the Waukeen's Promenade), modifies several rules (race characteristics, weapons usable by all...), improves the Irenicus Dungeon, adds a few new encounters and a mini-quest at the end of SoA.|- `Faithful Rogue` (thief): This is a thief who has kept his sense for goodness and devotes his prayers to Lathander. In exchange for his faith, the god grants him innate powers, similar to those of a priest.|- `Burning Man` (fighter): This human had traveled to strange places in the Multiverse and had had even stranger encounters with creatures who taught him how to control one of the elements, fire, for his benefit. He is now completely immune to fire and can even become shrouded with flames at will, thus insuring himself great powers.",
         "description_meta": {
             "status": "needs_review",
-            "source": "Ce mod ajoute 2 nouveaux profils (le Voleur fidèle et l'Homme brûlant, un profil de guerrier), un nouveau magasin (accessible à l'aide d'un parchemin que l'on trouve sur la Promenade de Waukyne), modifie plusieurs règles (caractéristiques des races, armes utilisables par tous...), améliore le Donjon d'Irenicus, ajoute quelques nouvelles rencontres et une mini-quête à la fin de SoA."
+            "source": "Ce mod ajoute 2 nouveaux profils (le Voleur fidèle et l'Homme brûlant, un profil de guerrier), un nouveau magasin (accessible à l'aide d'un parchemin que l'on trouve sur la Promenade de Waukyne), modifie plusieurs règles (caractéristiques des races, armes utilisables par tous...), améliore le Donjon d'Irenicus, ajoute quelques nouvelles rencontres et une mini-quête à la fin de SoA.|- `Voleur Fidèle` (voleur): un voleur qui a gardé sa foi et dédie ses prières à Lathandre. En échange de sa foi, le Dieu lui accorde des pouvoirs inné, similaire aux sorts des prêtre.|- `Homme Brûlant` (guerrier): cet humain a voyagé dans d'étranges places à travers le Multivers et a eu d'étranges rencontres avec des créatures qui lui ont appris à contrôler un des éléments, le feu, à son propre avantage. Il est maintenant complétement immunisé contre le feu et peut s'enflammer à volonté, ce qui lui apporte de grands pouvoirs."
         },
         "notes": [],
         "notes_meta": {
@@ -4236,14 +4211,10 @@
             "status": "needs_review",
             "source": "Ce mod ajoute des monstres (avec des rencontres scénarisées et un clin d'œil assez amusant avec les \"Hammer Brothers\" - pour ceux qui connaissent Nintendo... ce mod est fait avec humour), des sorts, des scripts, des objets, 2 magasins et une nouvelle quête, plus une nouvelle auberge à explorer à Athkatla. Bref, une nouvelle expérience de jeu sous le signe du fun."
         },
-        "notes": [
-            "Note: previously hosted on Chosen of Mystra, this mod is no longer supported by its creator, as it is now part of the mod [[1092]], available on the same site. We have, however, received permission from the site administrator to keep a copy here."
-        ],
+        "notes": [],
         "notes_meta": {
-            "status": "needs_review",
-            "source": [
-                "Note : auparavant hébergé sur Chosen of Mystra, ce mod n'est plus soutenu par son concepteur, car il fait désormais partie du mod [[1092]], disponible sur le même site. Nous avons cependant reçu l'accord de l'administrateur du site pour en garder une copie ici."
-            ]
+            "status": "done",
+            "source": []
         }
     },
     {
@@ -20888,14 +20859,12 @@
             "source": "Ninafer est une elfe guerrière/mage loyal neutre disponible à la Couronne de Cuivre et créée dans la forge chosenofmystra.|Elle dispose d'un anneau magique innamovible très puissant ainsi qu'une épée performante.|Elle dispose de peu de banters et est entièrement vocalisée en anglais.|Ce mod ajoute également deux marchands, l'un dans le quartier du Temple, l'autre à Franc-Marché.|FOR 15, DEX 19, CON 12, INT 18, SAG 9, CHA 11."
         },
         "notes": [
-            "Only the github link is compatible with EE versions.",
-            "It is also available in the mod [[1092]]."
+            "Only the github link is compatible with EE versions."
         ],
         "notes_meta": {
             "status": "needs_review",
             "source": [
-                "Seul le lien github est compatible avec les versions EE.",
-                "Elle est également disponible dans le mod [[1092]]."
+                "Seul le lien github est compatible avec les versions EE."
             ]
         }
     },
@@ -31668,6 +31637,97 @@
         "description_meta": {
             "status": "needs_review",
             "source": "Une table de rééquilibrage des maîtrises d'armes."
+        },
+        "notes": [],
+        "notes_meta": {
+            "status": "done",
+            "source": []
+        }
+    },
+    {
+        "id": 2388,
+        "description": "This mod provides a different soundset for Xan NPC in Baldur's Gate I, the one recorded for [[1233]]. It is available in English only.",
+        "description_meta": {
+            "status": "done",
+            "source": "Ce mod propose un pack de voix pour le PNJ Xan dans Baldur's Gate I, celui qui a été enregistré pour [[1233]]. Il n'est disponible qu'en anglais."
+        },
+        "notes": [],
+        "notes_meta": {
+            "status": "done",
+            "source": []
+        }
+    },
+    {
+        "id": 2389,
+        "description": "This mod changes Xan's soundset into Polish one. Those audio files are from BG1. I did not recorded them myself. However, this mod does not change sounds that are in dialogues (PC dialogues, banters, interjections etc.)",
+        "description_meta": {
+            "status": "done",
+            "source": "Ce mod remplace la voix de Xan par une version polonaise. Ces fichiers audio proviennent de BG1. Je ne les ai pas enregistrés moi-même. Cependant, ce mod ne modifie pas les sons présents dans les dialogues (dialogues du personnage principal, répliques humoristiques, interjections, etc.)."
+        },
+        "notes": [],
+        "notes_meta": {
+            "status": "done",
+            "source": []
+        }
+    },
+    {
+        "id": 2390,
+        "description": "This mod provides a different soundset for Xan BG2 NPC: the original voicing by Jeff Bennett for Baldur's Gate I. It is available in English only.",
+        "description_meta": {
+            "status": "done",
+            "source": "Ce mod propose un pack de voix différent pour [[1233]] : les voix originales enregistrées par Jeff Bennett pour Baldur's Gate I. Il est disponible uniquement en anglais."
+        },
+        "notes": [],
+        "notes_meta": {
+            "status": "done",
+            "source": []
+        }
+    },
+    {
+        "id": 2391,
+        "description": "To find Bruce, visit Hendak after you have rid the Copper Coronet of Lehtinan.He's a chaotic neutral kitless fighter.|Bruce is quite light on content. He has:|- Two banters (Aerie and Nalia, in SOA)|- Three 'lovetalks' in SOA with a female PC (any race/class)|- Ascension advice|- A Volo biography|- A fate spirit summoner that might work|STR 18/17, DEX 15, CON 16, INT 9, WIS 6, CHA 9.",
+        "description_meta": {
+            "status": "done",
+            "source": "Pour retrouver Bruce, allez voir Hendak après avoir débarrassé la Courrone de Cuivre de Lehtinan. C'est un combattant d'alignement chaotique neutre sans kit.|Bruce n'offre pas beaucoup de contenu. Il dispose de :|- Deux répliques d'humour (Aerie et Nalia, dans SOA)|- Trois 'conversations amoureuses' dans SOA avec un personnage joueur féminin (n'importe quelle race/classe)|- Des conseils pour l'Ascension|- Une biographie de Volo|- Un invocateur d'esprit du destin qui pourrait fonctionner|FOR 18/17, RÉP 15, CON 16, INT 9, SAG 6, CHAR 9."
+        },
+        "notes": [],
+        "notes_meta": {
+            "status": "done",
+            "source": []
+        }
+    },
+    {
+        "id": 2392,
+        "description": "Mod by Ironmodder4 based on the theme `A Broken Promise`.|It adds a friendly encounter. Head on over to the Bridge District to the dock area.",
+        "description_meta": {
+            "status": "done",
+            "source": "Mod issu du Ironmodder4 sur le thème `A Broken Promise`.|Il ajoute une rencontre amicale. Rendez-vous du district du Pont aux Docks."
+        },
+        "notes": [],
+        "notes_meta": {
+            "status": "done",
+            "source": []
+        }
+    },
+    {
+        "id": 2393,
+        "description": "Mod by Ironmodder4 based on the theme `A Broken Promise`.|The quest begins to the area of De' Arnise Keep. A dryad should appear and speak to you. You must be carrying the acorns from Irenicus dungeon.",
+        "description_meta": {
+            "status": "done",
+            "source": "Mod issu du Ironmodder4 sur le thème `A Broken Promise`.|La quête commence à l'extérieur du château de'Arnise. Une dryade devrait apparaître et vous parler. Vous devez avoir sur vous les glands d'Ilyich récupérés dans le donjon d'Irenicus."
+        },
+        "notes": [],
+        "notes_meta": {
+            "status": "done",
+            "source": []
+        }
+    },
+    {
+        "id": 2394,
+        "description": "Mod by Ironmodder4 based on the theme `A Broken Promise`.|These pairs banter in this mod: Mazzy & Jaheira, Valygar & Edwin, Nalia & Haer'Dalis, and Imoen & Jan. To see the Mazzy/Jaheira banter, CHARNAME must not be in a committed romance with Jaheira and the Shade Lord must be dead. To see the Valygar/Edwin banter, Lavok must be dead.",
+        "description_meta": {
+            "status": "done",
+            "source": "Mod issu du Ironmodder4 sur le thème `A Broken Promise`.|Les dialogues humoristiques suivants sont disponibles dans ce mod : Mazzy & Jaheira, Valygar & Edwin, Nalia & Haer'Dalis, et Imoen & Jan. Pour voir les dialogues entre Mazzy et Jaheira, CHARNAME ne doit pas être engagé dans une relation amoureuse avec Jaheira et le Seigneur de l'Ombre doit être mort. Pour voir les dialogues entre Valygar et Edwin, Lavok doit être mort."
         },
         "notes": [],
         "notes_meta": {

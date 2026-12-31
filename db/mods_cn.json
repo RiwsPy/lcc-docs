@@ -1474,8 +1474,8 @@
         "id": 105,
         "description": "这个模组为《博德之门》带来了与《博德之门II》完全相当的角色互动体验。由于《博德之门》与其续作在技术能力上的差异，该模组只能在《博德之门II》上运行，因此必须安装BG1Tutu或[[148]]（即EET）才能使用，或者直接使用增强版（EE）游戏。|它扩展了主角与队友之间、以及队友彼此之间的人际关系，涵盖所有《博德之门》的可招募角色，并为阿詹提斯（Ajantis）、布朗温（Branwen）、科朗（Coran）、戴娜黑（Dynahéir）、莎儿-蒂尔（Shar-Teel）和撒恩（Xan）添加了恋爱线。某些角色还拥有个人任务，并且所有角色都会在队伍遇到其他NPC时加入插话。|为获得完整体验，你还需要下载并安装[[106]]模组（需在BG1 NPC Project之后安装）。",
         "description_meta": {
-            "status": "done",
-            "source": "Ce mod apporte une interaction des personnages tout à fait comparable à celle de Baldur's Gate II. En raison des différences de capacités techniques de Baldur's Gate et de son petit frère, le mod ne peut fonctionner qu'avec Baldur's Gate II, ce qui rend obligatoire l'installation de BG1Tutu ou de [[148]] afin d'en profiter, ou d'un jeu EE.|Il développe les relations entre le personnage principal et ses équipiers ou entre membres du groupe pour tous les personnages recrutables de Baldur's Gate, ainsi que des romances pour Ajantis, Branwen, Coran, Dynahéir, Shar-Teel et Xan. Certains personnages ont aussi une quête personnelle à accomplir, et tous ajoutent aussi leur grain de sel dans les discussions avec les personnages que le groupe rencontre.|Pour en bénéficier pleinement, il vous faudra également télécharger et installer le mod [[106]] (à installer après BG1 NPC Project)."
+            "status": "needs_review",
+            "source": "Ce mod enrichit la profondeur des personnages et les niveaux d'interaction avec les PNJ du jeu BG. À la sortie de BG2, l'une des principales améliorations aux yeux de nombreux joueurs était le niveau accru d'interaction possible avec les membres du groupe. Ce mod a été développé pour offrir aux joueurs de BG une expérience similaire. Les PNJ de votre groupe ont désormais des échanges avec le personnage principal, entre eux, et disposent de leurs propres petites quêtes secondaires. Il ajoute également des romances pour Ajantis, Branwen, Coran, Dynahéir, Shar-Teel et Xan.|Pour en bénéficier pleinement, il vous faudra également télécharger et installer le mod [[106]] (à installer après BG1 NPC Project)."
         },
         "notes": [],
         "notes_meta": {
@@ -1487,8 +1487,8 @@
         "id": 106,
         "description": "这个模组为与[[105]]模组中角色的对话和恋爱内容添加了背景音乐。音乐提供两个版本：长版（原版）或短版。",
         "description_meta": {
-            "status": "done",
-            "source": "Ce mod ajoute des musiques associées aux échanges et aux romances avec les personnages du [[105]]. Il propose deux versions pour les musiques : une version longue (originale) ou courte."
+            "status": "needs_review",
+            "source": "Ce mod ajoute des musiques associées aux échanges et aux romances avec les personnages du [[105]]. Il propose deux versions pour les musiques : une version originale ou courte."
         },
         "notes": [],
         "notes_meta": {
@@ -1500,21 +1500,8 @@
         "id": 107,
         "description": "此模组将11个远离通往那西凯直接路线的NPC（阿詹提斯、阿罗拉、科朗、亚多士、法多、齐冯、奎里、莎法娜、莎儿-蒂尔、提亚斯、维康妮亚）移近，以便在游戏开始时更容易招募他们，从而能更多样化地组建队伍。您可以在[此处](https://www.anomaly-studios.fr/mods/bg1npcbeg/lisezmoi.html)找到更多详细信息。|如果您想安装[[25]]、[[1011]]和/或[[1141]]，请先安装这些模组，然后再安装博德之门NPC在游戏开始。如果您选择让后者移动NPC，这样可以避免它提议移动已被这三个模组之一移动过的NPC。",
         "description_meta": {
-            "status": "done",
-            "source": "Ce mod rapproche 11 PNJ éloignés de la route directe vers Nashkel (Ajantis, Alora, Coran, Eldoth, Faldorn, Kivan, Quayle, Safana, Shar-Teel, Tiax, Viconia) pour faciliter leur recrutement au début du jeu afin de pouvoir davantage varier les équipes. Vous trouverez plus de détails [ici](https://www.anomaly-studios.fr/mods/bg1npcbeg/lisezmoi.html).|Si vous souhaitez installer [[25]], [[1011]] et/ou [[1141]], veuillez installer ces modules avant BG1 NPCs at Beginning. Cela évitera à ce dernier de vous proposer de déplacer des PNJ qui ont déjà été déplacés par un de ces 3 mods avant lui, si vous avez choisi de le faire."
-        },
-        "notes": [],
-        "notes_meta": {
-            "status": "done",
-            "source": []
-        }
-    },
-    {
-        "id": 108,
-        "description": "",
-        "description_meta": {
-            "status": "done",
-            "source": ""
+            "status": "needs_review",
+            "source": "Baldur's Gate comporte de nombreux PNJs disponibles au recrutement (25 au total), mais certains sont très éloignés sans vraie raison, ce qui fait qu'ils sont rarement pris parce qu'au moment où on les rencontre on a déjà son équipe idéale.|BG1 NPCs at Beginning est un mod pour Baldur's Gate dont le rôle est de rapprocher l'ensemble des PNJs éloignés de la route directe vers Nashkel pour faciliter leur recrutement au début du jeu, à l'exception des PNJs prisonniers.|Les 11 PNJs affectés sont : Quayle, Kivan, Viconia, Ajantis, Faldorn, Alora, Tiax, Eldoth, Safana, Coran, Shar-Teel.|Le mod prend également en charge le fait de modifier les dialogues de recrutement des PNJs s'ils ne sont pas adaptés au nouveau lieu ou à la connaissance actuelle du PJ de l'intrigue. Il s'arrange également que les quêtes liées à une limite de temps restent faisables en rallongeant le délai ou en suspendant le compte-à-rebours quelques temps."
         },
         "notes": [],
         "notes_meta": {
@@ -1526,8 +1513,8 @@
         "id": 109,
         "description": "此模组允许使用第二部的增强引擎（高分辨率、宗派选择等）来玩博德之门。|它要求您的硬盘上已安装博德之门Ⅰ（可选，剑湾传奇）和博德之门Ⅱ。该模组会适应博德之门Ⅰ的语言，因此如果您的博德之门游戏是法文，它也是法文的。只有模组添加的少数元素会是英文的。可与或无巴尔王座一起使用。",
         "description_meta": {
-            "status": "done",
-            "source": "Ce mod permet de jouer à Baldur's Gate avec le moteur amélioré du second (haute résolution, choix de kits...).|Il implique d'avoir Baldur's Gate 1 (en option, Tales of the Sword Coast) et Baldur's Gate 2 installés sur votre disque dur. Le mod s'adapte à la langue de Baldur's Gate 1 et est donc en français si votre jeu Baldur's Gate est en français. Seuls quelques éléments ajoutés par le mod seront en anglais. Fonctionne avec ou sans Throne of Bhaal."
+            "status": "needs_review",
+            "source": "BG1Tutu est un projet qui intègre le contenu de Baldur’s Gate (ou Tales of the Sword Coast) dans le moteur de Baldur’s Gate II. Cela permet à BG1 de bénéficier de tous les avantages de BG2, tels qu'une résolution plus élevée, de nouvelles races, classes et kits, le maniement de deux armes, et bien plus encore !|Il implique d'avoir Baldur's Gate 1 (en option, Tales of the Sword Coast) et Baldur's Gate 2 installés sur votre disque dur. Le mod s'adapte à la langue de Baldur's Gate 1 et est donc en français si votre jeu Baldur's Gate est en français. Seuls quelques éléments ajoutés par le mod seront en anglais."
         },
         "notes": [
             "别忘了下载补丁 [[110]]：这是强制性的！",
@@ -1558,8 +1545,8 @@
         "id": 111,
         "description": "此模组可以对游戏进行一千零一个小调整。您可以进行纯粹的美观性更改（例如在头像上隐藏头盔，使用冰风谷的法术视觉效果……）或规则性更改（移除经验值上限，更改经验值表，穿着盔甲施法），并放宽游戏的某些机制（弹药无限堆叠……）。",
         "description_meta": {
-            "status": "done",
-            "source": "Ce mod permettait de faire mille et un petits ajustements au jeu. Vous pouviez faire des changements purement esthétiques (comme masquer les casques sur les avatars, utiliser les incantations visuelles d'Icewind Dale...) ou de règles (suppression de la limite d'XP, changement des tables d'expériences, lancement de sorts en armures) et assouplir certains mécanismes du jeu (empilement illimité de munitions...)."
+            "status": "needs_review",
+            "source": "Ce mod propose plusieurs composants :|- `Alternate Portraits` : cela remplace les portraits originaux d'Edwin, Minsc, Imoen, Jaheira et Viconia par ceux de Baldur's Gate 2.|- `Tweaked Drizzt` : cette option remplace le fichier de créature de Drizzt. J'ai supprimé les objets qui n'étaient pas propres à sa créature, ce qui était excessif, et je les ai remplacés par ce qui devrait lui appartenir, comme l'utilisation de ses propres épées. De plus, ses caractéristiques sont désormais conformes à celles indiquées dans le `Heroe's Lorebook` selon les règles d'AD&D.|- `Happy Party` : Il s'agit d'un ajustement pour que les PNJ ne se plaignent pas lorsque vous êtes trop maléfique ou trop bon, selon leur alignement.|- `Règles du niveau 50` : Cela installe l'ensemble des règles du niveau 50.|- `Mage & Bard Spell Progression` : Si leur intelligence est égale ou supérieure à 14, ils ont désormais 100 % de chances d'apprendre un sort à partir d'un parchemin. Ils pourront désormais apprendre tous les sorts à chaque niveau.|- `Maximum Hit Point` : vous obtiendrez désormais le nombre maximal de points de vie par niveau à mesure que vous progresserez.|- `Higher Ammo and Potion Stacks` : toutes les piles de munitions et de potions ont été augmentées à 999."
         },
         "notes": [
             "它会覆盖游戏文件。"
@@ -1576,25 +1563,21 @@
         "local_name": "BG1未竟的事业",
         "description": "与博德之门Ⅱ中同名的模组一样，此模组弥补了原游戏中的一些遗漏或未完成的内容。因此，它将一些任务、物品、角色……重新引入游戏中，这些内容在游戏中本已存在，但未被利用或未完成（特别是可招募角色的反应）。您将特别能找到博德之门Ⅰ中冰岛的第二个层级，让布朗温认出特兰齐格，给在矿坑中找到的神秘药剂一个用途，等等。它还修复了一些错误。",
         "description_meta": {
-            "status": "done",
-            "source": "À l'instar du mod du même nom pour Baldur's Gate II, ce mod vient combler un certain nombre d'oublis ou d'éléments inachevés dans le jeu d'origine. Il réintroduit donc dans le jeu un certain nombre de quêtes, d'objets, de personnages... qui figuraient dans le jeu, mais n'étaient pas exploités ou inachevés (en particulier des réactions des personnages recrutables). Vous trouverez notamment le deuxième niveau de l'île des Glaces de BG1, faire que Branwen reconnaisse Tranzig, donner un usage à la potion mystérieuse trouvée dans les mines, etc. Il corrige également certains bugs."
+            "status": "needs_review",
+            "source": "À l'instar du mod [[1157]] pour Baldur's Gate II, ce mod a pour but de réintroduire de nombreux objets, quêtes et rencontres qui avaient été supprimés de la version finale du jeu Baldur's Gate original, ainsi que de tenter de répondre à certaines questions restées en suspens.|Parmi ces ajouts, on trouve notamment la restauration du deuxième niveau de l'Île de Glace, le fait que Branwen reconnaisse Tranzig, ou l'ajout d'une utilité à la mystérieuse fiole que l'on trouve dans les mines de Nashkel. Il corrige également un certain nombre de bugs."
         },
-        "notes": [
-            "它必须安装在[[372]]之前。"
-        ],
+        "notes": [],
         "notes_meta": {
             "status": "done",
-            "source": [
-                "Il doit être installé avant [[372]]."
-            ]
+            "source": []
         }
     },
     {
         "id": 113,
         "description": "来自《博德之门1》的3组语音包（英语），适用于男性和女性。",
         "description_meta": {
-            "status": "done",
-            "source": "3 packs de voix (en anglais) pour homme et femmes, tirés de BG1."
+            "status": "needs_review",
+            "source": "Voici trois packs de voix (en anglais) pour les personnages masculins et féminins, issus de BG1."
         },
         "notes": [],
         "notes_meta": {
@@ -1606,25 +1589,21 @@
         "id": 114,
         "description": "这个小模组至关重要，因为它让您能够完成带有任务模组的博德之门游戏，同时避免严重的困难。|博德之门的引擎使用变量来存储各种事件，且其数量是有限的。超出此限制的新全局变量和计时器会被直接忽略。游戏不会崩溃，但您会遇到严重的困难，并且剧情会中断。博德之门+剑湾传奇仅管理1024个全局变量，而没有剑湾传奇的博德之门限制更少，只有512个全局变量。如果您使用一个以上的任务模组，困难会在游戏后期出现（通常在第5章或之后）。|为避免此问题，此模组通过修改EXE文件中的一个字节，将全局变量的限制扩展到4096。",
         "description_meta": {
-            "status": "done",
-            "source": "Ce petit mod est essentiel car il vous permet de terminer BG avec des mods de quête en évitant de sérieuses difficultés.|Le moteur de BG utilise des variables pour la mémorisation de divers évènements et leur nombre est limité. Les nouvelles variables globales et les timers qui dépassent cette limite sont simplement ignorés. Le jeu ne plante pas, mais vous rencontrez de sérieuses difficultés et l'intrigue est arrêtée. BG+TotSC gère seulement 1024 variables globales, et BG sans TotSC est encore plus limité, avec seulement 512 variables globales. Si vous jouez avec plus d'un mod de quête, les difficultés surviennent tard dans le jeu (généralement au chapitre 5 ou plus).|Pour éviter ce problème, ce mod étend la limite des variables GLOBALES à 4096 par la modification d'un octet dans le fichier EXE."
+            "status": "needs_review",
+            "source": "Le moteur de BG1 utilise des variables pour la mémorisation de divers évènements et leur nombre est limité. Au-delà de cette limite, les nouvelles variables globales et les timers sont tout simplement ignorés. Le jeu ne plante pas, mais vous rencontrez de sérieuses difficultés et l'intrigue est bloquée. BG1+TotSC ne gère que 1024 variables globales au maximum, et BG sans TotSC est encore plus limité, avec seulement 512 variables globales. Si vous jouez avec plus d'un mod de quête, les difficultés surviennent tard dans le jeu (généralement à partir du chapitre 5).|Techniquement, ce mod étend la limite des variables GLOBALES à 4096 en modifiant un octet dans le fichier EXE."
         },
-        "notes": [
-            "仅适用于原始的 BG 游戏，不适用于 Tutu 或 BGT。"
-        ],
+        "notes": [],
         "notes_meta": {
             "status": "done",
-            "source": [
-                "À n'utiliser que pour un jeu BG original, sans Tutu ni BGT."
-            ]
+            "source": []
         }
     },
     {
         "id": 115,
         "description": "此模组为博德之门Ⅱ：安姆阴影提供了部分替代原声音乐，并替换了安姆阴影主要地图的音乐。",
         "description_meta": {
-            "status": "done",
-            "source": "Ce mod fournit une bande-son alternative partielle à Baldur's Gate II: Shadows of Amn et remplace la musique des principales cartes de SoA."
+            "status": "needs_review",
+            "source": "Ce mod propose une bande-son alternative partielle pour Baldur's Gate II : Shadows of Amn et ajoute un morceau de musique personnalisé pour les zones suivantes : Portes de la ville, Temple de Heaume, les collines d'Umar, les Bas-Quartiers, les Bas-Quartiers de nuit, Brynnlaw, les Docks, l'Ombreterre et le plan des démons (lors de la quête de la sphère planaire)."
         },
         "notes": [],
         "notes_meta": {
@@ -1639,14 +1618,10 @@
             "status": "done",
             "source": "Ce mod fourni un portrait à de nombreux personnages."
         },
-        "notes": [
-            "请转而查看 [[444]]，它是该模组的续作。"
-        ],
+        "notes": [],
         "notes_meta": {
             "status": "done",
-            "source": [
-                "Allez plutôt voir [[444]] qui est sa continuation."
-            ]
+            "source": []
         }
     },
     {
@@ -1656,8 +1631,8 @@
         ],
         "description": "BG2 FixPack 是迄今为止最全面的修复包。它修复了 [[2017]] 所修复的所有错误，外加大量其他错误，确保您拥有一个完美干净的游戏。除非您有极佳的理由去安装另一个修复包，否则这个非官方修复包应是您始终要安装的。请注意，某些模组要求安装它。",
         "description_meta": {
-            "status": "done",
-            "source": "Le BG2 FixPack est le fixpack le plus complet à ce jour. Il corrige tous les bugs corrigés par [[2017]] plus un million de bugs supplémentaires, vous assurant d'avoir un jeu parfaitement propre. C'est le fixpack non officiel que vous devriez toujours installer sauf si vous avez une excellente raison d'en installer un autre à la place. Notez que certains mods exigent son installation."
+            "status": "needs_review",
+            "source": "Le BG2 Fixpack est une compilation WeiDU de correctifs pour Baldur's Gate II. Il comprend tous les correctifs publiés par [[2017]] ainsi que plusieurs centaines de nouveaux correctifs, garantissant ainsi un jeu parfaitement fonctionnel."
         },
         "notes": [],
         "notes_meta": {
@@ -1669,8 +1644,8 @@
         "id": 118,
         "description": "此模组修改了菜单界面。",
         "description_meta": {
-            "status": "done",
-            "source": "Ce mod modifie les écrans de menu."
+            "status": "needs_review",
+            "source": "Ce mod modifie les écrans de menu (inventaire, fiche de personnage, chargement etc...) et déplace quelques boutons ou emplacements."
         },
         "notes": [],
         "notes_meta": {
@@ -1682,8 +1657,8 @@
         "id": 119,
         "description": "此模组是一颗真正的明珠：它添加了新功能，并极大地改进了原游戏中的信息显示。|您还可以：显示快速战利品面板（如同增强版游戏中的）——特别是将相同物品分组并一键拾取，在法术书中用绿色突出显示尚未抄录的法术卷轴，不在已知法术卷轴或对立学派法术卷轴上显示“抄录”按钮，在队伍和NPC上方显示生命值，在物品栏界面显示关于攻击等级和伤害的信息，当拖动他们无法使用的物品时，将角色肖像变灰，折叠和展开日志中的任务描述，当游戏暂停时以灰度显示地图，允许在副手装备武器或盾牌（实验性），右键单击显示NPC的当前效果，明确攻击等级和伤害的信息，不清除吸取法术，在角色肖像上显示生命值和当前动作……",
         "description_meta": {
-            "status": "done",
-            "source": "Ce mod est une véritable perle : il ajoute de nouvelles fonctionnalités et améliore grandement l'affichage des informations dans le jeu original.|Vous pourrez entre autres : afficher le panneau de butin rapide (comme dans les jeux EE) - notamment regrouper les objets identiques et les récupérer en un seul clic, surligner en vert les parchemins de sorts non retranscrits dans le livre de sorts, ne pas afficher le bouton \"Retranscrire\" sur les parchemins de sorts déjà connus ou d'écoles d'opposition, afficher les points de vie au-dessus du groupe et des PNJ, afficher les informations sur le TAC0 et les dégâts dans l'écran d'inventaire, griser le portrait des personnages quand on fait glisser un objet qu'ils ne peuvent pas utiliser, plier et déplier la description des quêtes dans le journal, afficher la carte en niveaux de gris quand le jeu est en pause, autoriser l'équipement d'arme ou de bouclier dans la main secondaire (expérimental), afficher les effets actifs d'un PNJ avec le clic droit, préciser les messages de TAC0 et de dégâts, ne pas effacer les sorts draines, afficher les points de vie et l'action en cours sur le portrait du personnage..."
+            "status": "needs_review",
+            "source": "Ce mod regroupe des améliorations et des ajustements apportés à l'interface graphique, du son et du moteur de jeu, visant à rendre Baldur's Gate II plus convivial et plus facile à jouer. De nombreux éléments de l'interface graphique ont été repris de l'édition Baldur's Gate I/II : Enhanced Edition de Beamdog.|Vous pourrez notamment : afficher le panneau de butin rapide (comme dans les jeux EE) – en particulier, regrouper les objets identiques et les récupérer d'un simple clic, colorer l'icône des parchemins non mémorisés, masquer le bouton « Retranscire » pour les sorts déjà connus et ceux des écoles adverses, afficher les points de vie des membres du groupe et des PNJ en appuyant sur la touche TAB, afficher les informations TAC0 et les dégâts sur l'écran d'inventaire, griser les membres du groupe lorsque vous faites glisser des objets non autorisés, plier/déplier les quêtes dans le journal, griser l'arrière-plan en mode Pause, utiliser l'emplacement main secondaire intelligent, afficher les effets actifs des PNJ lors d'un clic droit, afficher le texte de combat détaillé (lancers de dés et dégâts), ne pas vider les emplacements de sorts épuisés, afficher les points de vie et les actions sur le portrait..."
         },
         "notes": [],
         "notes_meta": {
@@ -1695,8 +1670,8 @@
         "id": 120,
         "description": "此模组添加了2个新职业（忠诚的盗贼和燃烧者，一个战士职业），一个新商店（可通过在渥金商场找到的一张卷轴进入），修改了多项规则（种族特性、所有角色可使用的武器……），改进了艾瑞尼卡斯的地牢，添加了一些新的遭遇，以及在安姆阴影结束时增加了一个小任务。",
         "description_meta": {
-            "status": "done",
-            "source": "Ce mod ajoute 2 nouveaux profils (le Voleur fidèle et l'Homme brûlant, un profil de guerrier), un nouveau magasin (accessible à l'aide d'un parchemin que l'on trouve sur la Promenade de Waukyne), modifie plusieurs règles (caractéristiques des races, armes utilisables par tous...), améliore le Donjon d'Irenicus, ajoute quelques nouvelles rencontres et une mini-quête à la fin de SoA."
+            "status": "needs_review",
+            "source": "Ce mod ajoute 2 nouveaux profils (le Voleur fidèle et l'Homme brûlant, un profil de guerrier), un nouveau magasin (accessible à l'aide d'un parchemin que l'on trouve sur la Promenade de Waukyne), modifie plusieurs règles (caractéristiques des races, armes utilisables par tous...), améliore le Donjon d'Irenicus, ajoute quelques nouvelles rencontres et une mini-quête à la fin de SoA.|- `Voleur Fidèle` (voleur): un voleur qui a gardé sa foi et dédie ses prières à Lathandre. En échange de sa foi, le Dieu lui accorde des pouvoirs inné, similaire aux sorts des prêtre.|- `Homme Brûlant` (guerrier): cet humain a voyagé dans d'étranges places à travers le Multivers et a eu d'étranges rencontres avec des créatures qui lui ont appris à contrôler un des éléments, le feu, à son propre avantage. Il est maintenant complétement immunisé contre le feu et peut s'enflammer à volonté, ce qui lui apporte de grands pouvoirs."
         },
         "notes": [],
         "notes_meta": {
@@ -4319,14 +4294,10 @@
             "status": "done",
             "source": "Ce mod ajoute des monstres (avec des rencontres scénarisées et un clin d'œil assez amusant avec les \"Hammer Brothers\" - pour ceux qui connaissent Nintendo... ce mod est fait avec humour), des sorts, des scripts, des objets, 2 magasins et une nouvelle quête, plus une nouvelle auberge à explorer à Athkatla. Bref, une nouvelle expérience de jeu sous le signe du fun."
         },
-        "notes": [
-            "注意：此mod之前托管于“密斯特拉之选”，但其作者已不再支持它，因为它现在已成为同一网站上可用的mod [[1092]]的一部分。不过，我们已获得网站管理员的同意，在此保留一份副本。"
-        ],
+        "notes": [],
         "notes_meta": {
             "status": "done",
-            "source": [
-                "Note : auparavant hébergé sur Chosen of Mystra, ce mod n'est plus soutenu par son concepteur, car il fait désormais partie du mod [[1092]], disponible sur le même site. Nous avons cependant reçu l'accord de l'administrateur du site pour en garder une copie ici."
-            ]
+            "source": []
         }
     },
     {
@@ -21270,14 +21241,12 @@
             "source": "Ninafer est une elfe guerrière/mage loyal neutre disponible à la Couronne de Cuivre et créée dans la forge chosenofmystra.|Elle dispose d'un anneau magique innamovible très puissant ainsi qu'une épée performante.|Elle dispose de peu de banters et est entièrement vocalisée en anglais.|Ce mod ajoute également deux marchands, l'un dans le quartier du Temple, l'autre à Franc-Marché.|FOR 15, DEX 19, CON 12, INT 18, SAG 9, CHA 11."
         },
         "notes": [
-            "只有 github 链接与 EE 版本兼容。",
-            "该模组在 [[1092]] 中也可用。"
+            "只有 github 链接与 EE 版本兼容。"
         ],
         "notes_meta": {
             "status": "done",
             "source": [
-                "Seul le lien github est compatible avec les versions EE.",
-                "Elle est également disponible dans le mod [[1092]]."
+                "Seul le lien github est compatible avec les versions EE."
             ]
         }
     },
@@ -32143,6 +32112,97 @@
         "description_meta": {
             "status": "done",
             "source": "Une table de rééquilibrage des maîtrises d'armes."
+        },
+        "notes": [],
+        "notes_meta": {
+            "status": "done",
+            "source": []
+        }
+    },
+    {
+        "id": 2388,
+        "description": "",
+        "description_meta": {
+            "status": "todo",
+            "source": "Ce mod propose un pack de voix pour le PNJ Xan dans Baldur's Gate I, celui qui a été enregistré pour [[1233]]. Il n'est disponible qu'en anglais."
+        },
+        "notes": [],
+        "notes_meta": {
+            "status": "done",
+            "source": []
+        }
+    },
+    {
+        "id": 2389,
+        "description": "",
+        "description_meta": {
+            "status": "todo",
+            "source": "Ce mod remplace la voix de Xan par une version polonaise. Ces fichiers audio proviennent de BG1. Je ne les ai pas enregistrés moi-même. Cependant, ce mod ne modifie pas les sons présents dans les dialogues (dialogues du personnage principal, répliques humoristiques, interjections, etc.)."
+        },
+        "notes": [],
+        "notes_meta": {
+            "status": "done",
+            "source": []
+        }
+    },
+    {
+        "id": 2390,
+        "description": "",
+        "description_meta": {
+            "status": "todo",
+            "source": "Ce mod propose un pack de voix différent pour [[1233]] : les voix originales enregistrées par Jeff Bennett pour Baldur's Gate I. Il est disponible uniquement en anglais."
+        },
+        "notes": [],
+        "notes_meta": {
+            "status": "done",
+            "source": []
+        }
+    },
+    {
+        "id": 2391,
+        "description": "",
+        "description_meta": {
+            "status": "todo",
+            "source": "Pour retrouver Bruce, allez voir Hendak après avoir débarrassé la Courrone de Cuivre de Lehtinan. C'est un combattant d'alignement chaotique neutre sans kit.|Bruce n'offre pas beaucoup de contenu. Il dispose de :|- Deux répliques d'humour (Aerie et Nalia, dans SOA)|- Trois 'conversations amoureuses' dans SOA avec un personnage joueur féminin (n'importe quelle race/classe)|- Des conseils pour l'Ascension|- Une biographie de Volo|- Un invocateur d'esprit du destin qui pourrait fonctionner|FOR 18/17, RÉP 15, CON 16, INT 9, SAG 6, CHAR 9."
+        },
+        "notes": [],
+        "notes_meta": {
+            "status": "done",
+            "source": []
+        }
+    },
+    {
+        "id": 2392,
+        "description": "",
+        "description_meta": {
+            "status": "todo",
+            "source": "Mod issu du Ironmodder4 sur le thème `A Broken Promise`.|Il ajoute une rencontre amicale. Rendez-vous du district du Pont aux Docks."
+        },
+        "notes": [],
+        "notes_meta": {
+            "status": "done",
+            "source": []
+        }
+    },
+    {
+        "id": 2393,
+        "description": "",
+        "description_meta": {
+            "status": "todo",
+            "source": "Mod issu du Ironmodder4 sur le thème `A Broken Promise`.|La quête commence à l'extérieur du château de'Arnise. Une dryade devrait apparaître et vous parler. Vous devez avoir sur vous les glands d'Ilyich récupérés dans le donjon d'Irenicus."
+        },
+        "notes": [],
+        "notes_meta": {
+            "status": "done",
+            "source": []
+        }
+    },
+    {
+        "id": 2394,
+        "description": "",
+        "description_meta": {
+            "status": "todo",
+            "source": "Mod issu du Ironmodder4 sur le thème `A Broken Promise`.|Les dialogues humoristiques suivants sont disponibles dans ce mod : Mazzy & Jaheira, Valygar & Edwin, Nalia & Haer'Dalis, et Imoen & Jan. Pour voir les dialogues entre Mazzy et Jaheira, CHARNAME ne doit pas être engagé dans une relation amoureuse avec Jaheira et le Seigneur de l'Ombre doit être mort. Pour voir les dialogues entre Valygar et Edwin, Lavok doit être mort."
         },
         "notes": [],
         "notes_meta": {
