@@ -1,0 +1,59 @@
+<section id="homediv">
+    <div class="content">
+        <h2 class="background">{{ _(trans["introduction"]) }}</h2>
+        <div class="intro">
+            {% for intro in trans["intros"] %}
+                <p>{{ _(intro) }}</p>
+            {% endfor %}
+            <div class="language-block">
+                <div class="language-content">
+                    <p>Select a flag to acces the list in your language</p>
+                    <nav class="language-picker">
+                        {% for language_url, flag in language_flags.items() %}
+                            <a class="button" href="{{ home_page }}{{ language_url }}/" title="{{ language_url }}">{{ flag }}</a>
+                        {% endfor %}
+                    </nav>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="content">
+        <h2 class="background">Some Stats</h2>
+        <div class="stats">
+            <article>
+                <p>{{ _(trans["mod_nb"]) }}</p>
+                <h4>{{ mod_length }}</h4>
+            </article>
+            <article>
+                <p>WeiDU Mods</p>
+                <h4>{{ tp2_nb }}</h4>
+            </article>
+            <article>
+                <p>{{ _(trans["authors"]) }}</p>
+                <h4>{{ authors_nb }}</h4>
+            </article>
+            <article>
+                <p>{{ _(trans["translators"]) }}</p>
+                <h4>{{ team_nb }}</h4>
+            </article>
+            <article>
+                <p>Translations</p>
+                <h4>{{ translation_count }}</h4>
+            </article>
+            <article>
+                <p>Urls</p>
+                <h4>{{ url_count }}</h4>
+            </article>
+        </div>
+        <div class="stats">
+            <h3>Mod per game</h3>
+            {% for game, count in mod_per_game.items() %}
+                <article>
+                    <img src="{{ static }}img/ie_games_{{ game.lower() }}.avif" height="66" alt="{{ game }}" title="{{ game }}"/>
+                    <h4>{{ count }}</h4>
+                </article>
+            {% endfor %}
+        </div>
+    </div>
+</section>
+{% for category, mods in categories.items() %}<section class="table">{% include "category.html" %}</section>{% endfor %}
